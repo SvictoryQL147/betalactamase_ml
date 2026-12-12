@@ -1,0 +1,15 @@
+{
+  "n_sequences": 29445,
+  "v1_positives": 4321,
+  "v2_positives": 3861,
+  "v2_positives_pct": 13.11,
+  "v2_oxa51pos_positives": 4240,
+  "classB_positives": 3468,
+  "family_match_positives": 715,
+  "both_conditions": 322,
+  "family_only": 393,
+  "weak_oxa_excluded": 379,
+  "labels_changed_v1_to_v2": 492,
+  "removed_vs_v1": 476,
+  "added_vs_v1": 16
+}

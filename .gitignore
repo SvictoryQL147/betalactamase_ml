@@ -1,0 +1,22 @@
+# ---- large data, not redistributed (fetch from Zenodo 10.5281/zenodo.14743325)
+data/
+*.npy
+*.parquet
+*.joblib
+
+# ---- withdrawn analysis, kept locally for provenance only
+archive_withdrawn_2026-06/
+
+# ---- python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- os
+.DS_Store
+Thumbs.db
+
+# ---- manuscript, kept local until submission
+manuscript/

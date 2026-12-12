@@ -1,0 +1,1515 @@
+rows: 29445
+columns: 82
+
+=== ALL COLUMNS (name :: arrow type :: kind) ===
+#name :: string :: scalar
+seq :: string :: scalar
+length :: int64 :: scalar
+filename :: string :: scalar
+bla_class :: string :: scalar
+protein_name :: string :: scalar
+protein_family_filename :: string :: scalar
+superfamily :: string :: scalar
+protein_family :: string :: scalar
+top_fam :: string :: scalar
+seq_id :: string :: scalar
+ambler_class :: string :: scalar
+alternative_protein_name :: string :: scalar
+subfamily :: string :: scalar
+genpept_id :: string :: scalar
+genbank_id :: string :: scalar
+pubmed_id :: string :: scalar
+seq_url :: string :: scalar
+pdb_structures :: double :: scalar
+mutants :: double :: scalar
+phenotype :: string :: scalar
+functional_info :: string :: scalar
+source :: string :: scalar
+bitscore :: double :: scalar
+Domain :: string :: scalar
+Phylum :: string :: scalar
+Class :: string :: scalar
+Order :: string :: scalar
+Family :: string :: scalar
+Genus :: string :: scalar
+Species :: string :: scalar
+phylo_group :: string :: scalar
+phylo_group_genus :: string :: scalar
+phylo_group_sp :: string :: scalar
+bla_subclass :: string :: scalar
+esm1b :: list<element: double> :: array
+esm2_650m :: list<element: double> :: array
+esm2_3b :: list<element: double> :: array
+carp :: list<element: float> :: array
+t5xlu50 :: list<element: float> :: array
+molecular_weight :: double :: scalar
+aromaticity :: double :: scalar
+instability :: double :: scalar
+gravy :: double :: scalar
+isoelectric_point :: double :: scalar
+entropy :: double :: scalar
+helix :: double :: scalar
+turn :: double :: scalar
+sheet :: double :: scalar
+pass_the_filter :: string :: scalar
+is_clust_rep_30 :: string :: scalar
+is_clust_rep_60 :: string :: scalar
+is_clust_rep_90 :: string :: scalar
+has_af2_model :: string :: scalar
+model :: string :: scalar
+mean_plddt :: double :: scalar
+resid_plddt :: string :: scalar
+entryId :: string :: scalar
+gene :: string :: scalar
+uniprotAccession :: string :: scalar
+uniprotId :: string :: scalar
+uniprotDescription :: string :: scalar
+taxId :: double :: scalar
+organismScientificName :: string :: scalar
+uniprotStart :: double :: scalar
+uniprotEnd :: double :: scalar
+modelCreatedDate :: string :: scalar
+latestVersion :: double :: scalar
+allVersions :: list<element: int64> :: array
+isReviewed :: bool :: scalar
+isReferenceProteome :: bool :: scalar
+cifUrl :: string :: scalar
+bcifUrl :: string :: scalar
+pdbUrl :: string :: scalar
+paeImageUrl :: string :: scalar
+paeDocUrl :: string :: scalar
+dup_entry :: string :: scalar
+secondary_structure :: string :: scalar
+frec_turn :: double :: scalar
+frec_helix :: double :: scalar
+frec_beta :: double :: scalar
+simple_secondary_structure :: string :: scalar
+
+=== VALUE PROFILES (scalar columns, top 20 each) ===
+
+--- #name ---
+dtype=str  non-null=29445  unique=29445
+          1  QOI11476.1|AAK-1| class A beta-lactamase AAK-1
+          1  gi|5596421|emb|CAB51471.1|ACI-1| class A extended-spectrum beta-lactamase ACI-1
+          1  WP_247239681.1|ACI-10| ACI family class A beta-lactamase
+          1  WP_296333831.1|ACI-11| ACI family class A beta-lactamase
+          1  WP_279133745.1|ACI-12| ACI family class A beta-lactamase
+          1  WP_277302127.1|ACI-13| ACI family class A beta-lactamase
+          1  WP_295245257.1|ACI-14| ACI family class A beta-lactamase
+          1  WP_302156336.1|ACI-15| ACI family class A beta-lactamase
+          1  WP_303702580.1|ACI-16| ACI family class A beta-lactamase
+          1  WP_307987025.1|ACI-17| ACI family class A beta-lactamase
+          1  WP_127007574.1|ACI-18| ACI family class A beta-lactamase
+          1  WP_149190052.1|ACI-19| ACI family class A beta-lactamase
+          1  AHN92697.1|ACI-2| beta-lactamase [uncultured bacterium DCM005Carb03]
+          1  EHO64028.1|ACI-3| ACI family class A beta-lactamase
+          1  AHN92696.1|ACI-4| beta-lactamase [uncultured bacterium DCM004Carb02]
+          1  AMP55835.1|ACI-5| classA [uncultured bacterium]
+          1  WP_019542800.1|ACI-6| 
+          1  APO33744.1|ACI-7| Beta-lactamase enzyme family [uncultured bacterium]
+          1  WP_149171978.1|ACI-8| ACI family class A beta-lactamase
+          1  WP_295252591.1|ACI-9| ACI family class A beta-lactamase
+
+--- seq ---
+dtype=str  non-null=29445  unique=29156
+          2  MCGRRFRLSAAWLRWRAWSLPCAAERLHRWSRPENRSSQSGTLWLERQRDARKAGNMPLNLRPRRTLACLAAFAVSACVGTVVPASVPPQTRSPTVSPRPVPAPAPAQREDRKPLTLPAS...
+          2  MTLLAAALCACGHDTSRHLTLIPAAAVRPPYQVVVPVPPPTPRPVPPRAPEALVANVTALGRNFNGRVGIAVRSIDQGWTVSSNGDARLPQQSVSKLWVAMTVLDYRDSGRLTLDDPITL...
+          2  MGMLSRRQVLKGMALGVAAGALRTVPVRAASLASALHAQFARIESQTGGRLGVAMLDTHNRIAAGYRANQRFPVCSTWKLLAVAALLRQVDEGHENLDRRIRFSASELVVYSPVTKDHVD...
+          2  MSISATRRSLTFGLPLLLGLGATAARAANEVSLADVERRHGGRLGVFAIDTGSGRTLAHRADERFLMCSTFKGLLAAQVLARVDAGKEDPGRLVRYTEKDLVFTSPVTKAHVAEGAMPVG...
+          2  MEYDAEVSVSVVEPGGAEPFGFHHTERRGFASTIKAVIAAAAFAQLSADERDETVTWTREKVSLSGYSPVTSEHFDDGLTLSELIEASVRYSDNTATNLVLQRIGGPDVVNEALAALGDD...
+          2  MGEMVFMKQKTIMRWGVLVLSVLVFSIAAWEISENRSSEKELKAEATPQINSVNERLEVLENKYHAKLGVYAANGNEKVKYNAQERFAYTSTYKAIISGLLLKNRTEEELQKKIFFSKED...
+          2  MGEMVFMKQKTIMRWGVLVLSVLVFSIAAWEISENRSSEKELKAEATPQTNSVNERLEVLENKYHAKLGVYAANGNEKVKYNAQERFAYTSTYKAIISGLLLKNRTEEELQKKIFFSKED...
+          2  MKKKVLARWGILVLGVLVFCIAIWGISENRHSRNELKAEATPQINSVSEKLEVLENKYNAKLGVYATDGNEKIKYHSRERFAYTSTYKAIISGLLLKNRTEEELQKTIFFSKEDLVDYSP...
+          2  MPHSALLRPADGLTRRAALIGAALIACVTRGAAAAEDAAARLAQLERRDGGTLGVEVRDTATGRRFGHRADERFPMCSTFKALAAAAVLARADQGKEDLNRRISYGRDDLLSYAPVTAKH...
+          2  MSHPALLQPGLTRRAALIGTALAACAVRSAAAAEDATARLAQLERRDGGMLGVEVRDTATGRRFGHRADERFPLCSTFKAIAAAAVLARVDKGRDDLNRRISYGRDALLSYAPVTSKHVE...
+          2  MSHIALPQPGLTRRAALIGTALAACAVRSAAAAEDAAAKLAQLERRDGGRLGVEVRDTATGRRFGHRADERFPMCSTFKAIAAAAVLARADKGQDDLDRRIAYGRDALLSYAPVTSKNVE...
+          2  MIRILCAAVLLVQALQAAPPASRTPRPAVQAARSAPARLAALEARAGGRLGVAALDTGTGRRIAHRGEERFPMCSTFKVLLAGAVLARVEKGQERLDRPIAYTKSDLLEYAPVAAARLAE...
+          2  MTNLLRTFGVAATRRRFCLGLVAAAAAPGPARAAAADRLAALERSAGGRLGVAVLDTSSGETLLRRADERFPMCSTFKLIAAAAVLKRVDAGQETLTRFVPYRQADLLGYAPVTKAQVDA...
+          2  MSVTRRSALAALAAGTALLPLRAAHAAERPKAERLRLAAERLAGLEAGGGGRLGVAILDTADGTYLGRRADQRFALCSTFKLLAAAAVLQRVDDGAERLDRRIAFTAQDLDAYAPVTKKH...
+          2  MLTRRTALAAALAVGATAAEAAADDPRAADAALADLEQRHGGRLGVVIWRPADGLRIARRADERFAMCSTFKTLAAAAVLARVDRGREDLERRVVFGKDQVVTYSPVTGPRVGGDGMTLA...
+          2  MQRRVFSLALTAGLAAMAARATASDLSRPDGTGDLKAALQRIEQASGGRLGVCMLDTASGRRIGYRAAERFPMCSTFKLLAAARVLHRVDAGQEELARAVTVARADIVPHSPLTEPHVGG...
+          2  MTGRRALLGGTLALAAGRPAAARGFEPLPAALQRIERESGGRLGFVMLESGSGGGAAHRPAERFPMCSTFKLLAAAAVLARVDAGQERLERRVRFGRAALVPYSPITEQQAEGEGMTLAA...
+          2  MRTKERNSGIAKKFRHIVLLVLFCLCLSCSMGMAESPEQPAYLHELEDLEQQYQAVVGVYAIDTETGRTIAYHEDKRFSYCSTHKALLAGAILQHFSLADLNEVIHYSADDILSYAPVTK...
+          2  MRNLEQRFDARVGVSAFDTETGATMSYRGSERFGFASTLKAFAAAEFLRQTSTEDRDELVRWTRSDIDRAGYSPVTTENLDTGLTAAELAEAAVRESDNTALNLVLDRIGGPEGLDDALE...
+          2  MSHVLRTALVASSLVTLTLSTGCSPQAADTGEPSSDRPSSSSRALDADEQFSALEDRFDARLGVHAVDTGSGDTVGWREDERFAYASTIKALAVGALLDSKGVEVMQEEVAVEEADILEH...
+
+--- length ---
+dtype=int64  non-null=29445  unique=296
+       2129  377
+        993  286
+        962  312
+        784  297
+        726  291
+        628  293
+        620  381
+        619  257
+        563  397
+        558  294
+        556  295
+        540  292
+        528  274
+        525  383
+        524  296
+        423  254
+        422  290
+        409  315
+        398  310
+        395  304
+
+--- filename ---
+dtype=str  non-null=29445  unique=29445
+          1  A-AAK-1-prot.fasta
+          1  A-ACI-1-prot.fasta
+          1  A-ACI-10-prot.fasta
+          1  A-ACI-11-prot.fasta
+          1  A-ACI-12-prot.fasta
+          1  A-ACI-13-prot.fasta
+          1  A-ACI-14-prot.fasta
+          1  A-ACI-15-prot.fasta
+          1  A-ACI-16-prot.fasta
+          1  A-ACI-17-prot.fasta
+          1  A-ACI-18-prot.fasta
+          1  A-ACI-19-prot.fasta
+          1  A-ACI-2-prot.fasta
+          1  A-ACI-3-prot.fasta
+          1  A-ACI-4-prot.fasta
+          1  A-ACI-5-prot.fasta
+          1  A-ACI-6-prot.fasta
+          1  A-ACI-7-prot.fasta
+          1  A-ACI-8-prot.fasta
+          1  A-ACI-9-prot.fasta
+
+--- bla_class ---
+dtype=str  non-null=29445  unique=7
+      14667  class_a
+       6758  class_c
+       4536  class_d
+       1723  class_b3
+       1263  class_b1
+        482  class_b2
+         16  other
+
+--- protein_name ---
+dtype=str  non-null=29445  unique=29444
+          2  PEDO-3
+          1  AAK-1
+          1  ACI-1
+          1  ACI-10
+          1  ACI-11
+          1  ACI-12
+          1  ACI-13
+          1  ACI-14
+          1  ACI-15
+          1  ACI-16
+          1  ACI-17
+          1  ACI-18
+          1  ACI-19
+          1  ACI-2
+          1  ACI-3
+          1  ACI-4
+          1  ACI-5
+          1  ACI-6
+          1  ACI-7
+          1  ACI-8
+
+--- protein_family_filename ---
+dtype=str  non-null=29445  unique=4688
+       4156  OXA
+       2282  EC
+        607  PDC
+        583  BcI
+        514  BmIII
+        462  ADC
+        447  CTX-M
+        441  BcIII
+        432  TEM
+        428  CphA
+        364  SHV
+        276  ACT
+        243  CMY
+        233  BAA
+        218  PC1
+        201  PenB
+        196  KPC
+        196  BcII
+        183  CGA
+        158  PenF
+
+--- superfamily ---
+dtype=str  non-null=29445  unique=3
+      25961  SBL
+       3468  MBL
+         16  Unknown
+
+--- protein_family ---
+dtype=str  non-null=29445  unique=335
+      12832  Unknown
+       4156  OXA
+       2282  EC
+        607  PDC
+        583  BcI
+        462  ADC
+        447  CTX-M
+        441  BcIII
+        432  TEM
+        428  CphA
+        365  SHV
+        276  ACT
+        243  CMY
+        229  L2
+        218  PC1
+        201  PenB
+        196  KPC
+        196  BcII
+        183  CGA
+        158  PenF
+
+--- top_fam ---
+dtype=str  non-null=29445  unique=97
+      12832  Unknown
+       4156  OXA
+       2282  EC
+       1905  No top
+        607  PDC
+        583  BcI
+        462  ADC
+        447  CTX-M
+        441  BcIII
+        432  TEM
+        428  CphA
+        365  SHV
+        276  ACT
+        243  CMY
+        229  L2
+        218  PC1
+        201  PenB
+        196  KPC
+        196  BcII
+        183  CGA
+
+--- seq_id ---
+dtype=str  non-null=29445  unique=29445
+          1  bldb_000001
+          1  bldb_000002
+          1  bldb_000003
+          1  bldb_000004
+          1  bldb_000005
+          1  bldb_000006
+          1  bldb_000007
+          1  bldb_000008
+          1  bldb_000009
+          1  bldb_000010
+          1  bldb_000011
+          1  bldb_000012
+          1  bldb_000013
+          1  bldb_000014
+          1  bldb_000015
+          1  bldb_000016
+          1  bldb_000017
+          1  bldb_000018
+          1  bldb_000019
+          1  bldb_000020
+
+--- ambler_class ---
+dtype=str  non-null=7556  unique=6
+       3732  C
+       1715  A
+       1202  D
+        583  B1
+        300  B3
+         24  B2
+
+--- alternative_protein_name ---
+dtype=str  non-null=7556  unique=236
+       7313  unknown
+          4  CMT-type
+          3  IRS
+          2  KLUA-1
+          2  IRT-2
+          2  IRT-6
+          1  BlaY
+          1  BA2997
+          1  BcI-P3
+          1  BcI-P4
+          1  BcI-3
+          1  BcI-4
+          1  YEREN
+          1  MT2128
+          1  BlaP
+          1  BLI-1
+          1  PSE-4
+          1  RTG-4
+          1  PSE-5
+          1  RTG-5
+
+--- subfamily ---
+dtype=str  non-null=7556  unique=150
+       4852  unknown
+        379  OXA-51-like
+        311  ADC-1-like
+        209  SHV-like
+        175  CMY-2-like
+        133  CTX-M-1-like
+         78  CTX-M-9-like
+         60  OXA-50-like
+         57  OXA-48-like
+         56  LEN-like SHV-like
+         56  OXA-10-like
+         50  OXA-213-like
+         49  OXA-61-like
+         48  OXA-270-like
+         48  OXA-23-like
+         43  VIM-2-like
+         39  OXA-184-like
+         38  VIM-1-like
+         34  CTX-M-2-like
+         32  CARB-17-like
+
+--- genpept_id ---
+dtype=str  non-null=7556  unique=7460
+         70  —
+         27  Assigned
+          2  AJP77076
+          1  QOI11476
+          1  CAB51471
+          1  AAC09015
+          1  AAR97884
+          1  APY23733
+          1  APY23841
+          1  APY23844
+          1  APY23838
+          1  APY23862
+          1  APY23865
+          1  AAG44836
+          1  QWJ89340
+          1  ATG32091
+          1  AXM44138
+          1  AXM44139
+          1  QEJ74006.1
+          1  QEJ80833.1
+
+--- genbank_id ---
+dtype=str  non-null=7556  unique=7416
+         96  —
+         28  unknown
+          3  CP001699
+          2  CP023401
+          2  CP074169
+          2  CP011010
+          2  APQN01000012
+          2  APQO01000006
+          2  CP002177
+          2  CP021654
+          2  CP026226
+          2  CP000826
+          2  CP016023
+          2  PJMA01000002
+          2  MCJH01000002
+          2  CP023746
+          2  MAGZ01000015
+          2  KP109679
+          2  CP000302
+          1  MW042819
+
+--- pubmed_id ---
+dtype=str  non-null=7556  unique=963
+       5810  unknown
+        102  —(—)
+         50  31266860 (DOI)
+         49  24277043 (DOI)
+         36  29983287 (DOI)
+         21  23587957 (DOI)
+         16  16304190 (DOI)
+         16  19272757 (DOI)
+         16  25501887 (DOI)
+         16  20571954 (DOI)
+         14  26248364 (DOI)
+         13  29020980 (DOI)
+         12  19029333 (DOI)
+         12  10858348 (DOI)
+         11  19075063 (DOI)
+         11  17850339 (DOI)
+         11  30247543 (DOI)
+          9  19128913 (DOI)
+          9  16048960
+          9  26318191 (DOI)
+
+--- seq_url ---
+dtype=str  non-null=7556  unique=1
+       7556  view
+
+--- pdb_structures ---
+dtype=float64  non-null=7556  unique=29
+       7363  0.0
+         85  1.0
+         32  2.0
+         13  3.0
+         10  4.0
+         10  5.0
+          8  6.0
+          5  9.0
+          3  7.0
+          2  8.0
+          2  25.0
+          2  44.0
+          2  17.0
+          2  30.0
+          2  90.0
+          2  11.0
+          1  61.0
+          1  31.0
+          1  29.0
+          1  69.0
+
+--- mutants ---
+dtype=float64  non-null=7556  unique=11
+       7533  0.0
+          6  1.0
+          4  3.0
+          4  2.0
+          2  8.0
+          2  4.0
+          1  14.0
+          1  15.0
+          1  29.0
+          1  5.0
+          1  20.0
+
+--- phenotype ---
+dtype=str  non-null=7556  unique=24
+       6297  unknown
+        339  2be
+        191  3a
+        168  1 and 1e
+        119  2df
+        116  1
+         74  2f
+         67  ?
+         53  2b
+         44  2br
+         33  2d
+         19  2de
+         11  2ber
+          6  10.1128/mSphere.00117-17
+          4  2c
+          4  2e
+          3  ?2be
+          2  2def
+          1  2b + CAZ
+          1  2a
+
+--- functional_info ---
+dtype=str  non-null=7556  unique=13
+       5344  unknown
+       1139  Carbapenemase
+        779  ESBL
+        256  broad spectrum
+         12  Carbapenemase view
+          7  ESBL view
+          7  view
+          5  narrow spectrum
+          2  ESBL + IRT
+          2  narrow spectrum view
+          1  broad spectrum + CAZ
+          1  NOTE: Difference in position 2 compared with the sequence published in journal
+          1  Narrow
+
+--- source ---
+dtype=str  non-null=7556  unique=3341
+       1539  A
+        506  N (Pseudomonas aeruginosa)
+        500  N (Acinetobacter baumannii)
+        200  N (Klebsiella pneumoniae)
+        192  N (Escherichia coli)
+        125  N (uncultured bacterium)
+         91  unknown
+         81  N (Campylobacter jejuni)
+         67  N (Enterobacter cloacae)
+         67  N (Acinetobacter pittii)
+         61  N (Citrobacter freundii)
+         49  N (Klebsiella oxytoca)
+         35  N (Burkholderia multivorans)
+         34  N (Acinetobacter calcoaceticus)
+         28  N (Aeromonas caviae)
+         26  N (Elizabethkingia meningoseptica)
+         25  N (Stenotrophomonas maltophilia)
+         23  N (Achromobacter xylosoxidans)
+         22  N (Acinetobacter bereziniae)
+         20  N (Chryseobacterium indologenes)
+
+--- bitscore ---
+dtype=float64  non-null=29445  unique=654
+        316  555.0
+        308  573.0
+        305  556.0
+        301  577.0
+        300  575.0
+        295  553.0
+        288  558.0
+        280  570.0
+        273  578.0
+        272  566.0
+        271  572.0
+        266  580.0
+        263  565.0
+        262  551.0
+        252  583.0
+        250  561.0
+        248  535.0
+        244  568.0
+        244  563.0
+        240  585.0
+
+--- Domain ---
+dtype=str  non-null=29445  unique=2
+      29440  Bacteria
+          5  Archaea
+
+--- Phylum ---
+dtype=str  non-null=29445  unique=35
+      18096  Proteobacteria
+       2870  Firmicutes
+       2762  Actinobacteriota
+       2246  Bacteroidota
+       1396  Unknown
+        952  Campylobacterota
+        459  Firmicutes_A
+        159  Acidobacteriota
+         99  Spirochaetota
+         74  Cyanobacteria
+         73  Verrucomicrobiota
+         63  Firmicutes_C
+         51  Myxococcota
+         39  Desulfobacterota_I
+         36  Bdellovibrionota
+         18  Chlamydiota
+          6  Desulfobacterota
+          6  Armatimonadota
+          5  Fusobacteriota
+          5  Gemmatimonadota
+
+--- Class ---
+dtype=str  non-null=29445  unique=65
+      14813  Gammaproteobacteria
+       3195  Alphaproteobacteria
+       2870  Bacilli
+       2758  Actinomycetia
+       2190  Bacteroidia
+       1528  Unknown
+        952  Campylobacteria
+        459  Clostridia
+         81  Leptospirae
+         71  Cyanobacteriia
+         65  Verrucomicrobiae
+         65  Acidobacteriae
+         64  Blastocatellia
+         63  Negativicutes
+         39  Desulfovibrionia
+         31  Myxococcia
+         21  Vicinamibacteria
+         18  Polyangia
+         18  Chlamydiia
+         16  Bdellovibrionia
+
+--- Order ---
+dtype=str  non-null=29445  unique=171
+       7256  Enterobacterales
+       3193  Pseudomonadales
+       2779  Burkholderiales
+       2273  Bacillales
+       2241  Unknown
+       1680  Rhizobiales
+       1188  Mycobacteriales
+       1113  Flavobacteriales
+       1006  Streptomycetales
+        952  Campylobacterales
+        906  Sphingomonadales
+        738  Xanthomonadales
+        582  Bacteroidales
+        344  Actinomycetales
+        197  Caulobacterales
+        193  Legionellales
+        187  Cytophagales
+        182  Peptostreptococcales
+        168  Lachnospirales
+        156  Streptosporangiales
+
+--- Family ---
+dtype=str  non-null=29445  unique=354
+       4592  Enterobacteriaceae
+       3463  Unknown
+       2632  Burkholderiaceae
+       1752  Bacillaceae_G
+       1517  Pseudomonadaceae
+       1439  Moraxellaceae
+       1004  Streptomycetaceae
+        934  Rhizobiaceae
+        918  Campylobacteraceae
+        916  Weeksellaceae
+        902  Sphingomonadaceae
+        825  Aeromonadaceae
+        747  Mycobacteriaceae
+        630  Xanthomonadaceae
+        474  Xanthobacteraceae
+        453  Bacillaceae
+        374  Vibrionaceae
+        356  Bacteroidaceae
+        264  Microbacteriaceae
+        252  Pseudonocardiaceae
+
+--- Genus ---
+dtype=str  non-null=29445  unique=1233
+       4146  Unknown
+       2282  Escherichia
+       1752  Bacillus_A
+       1405  Acinetobacter
+       1242  Burkholderia
+        942  Streptomyces
+        894  Campylobacter_D
+        824  Aeromonas
+        726  Pseudomonas
+        711  Pseudomonas_E
+        614  Chryseobacterium
+        447  Bacillus
+        434  Mycobacterium
+        397  Bradyrhizobium
+        390  Enterobacter
+        371  Rhizobium
+        359  Stenotrophomonas
+        315  Sphingomonas
+        267  Bacteroides
+        251  Mesorhizobium
+
+--- Species ---
+dtype=str  non-null=29445  unique=3749
+      20599  Unknown
+        665  Pseudomonas aeruginosa
+        541  Campylobacter_D coli
+        415  Acinetobacter baumannii
+         69  Pectobacterium zantedeschiae
+         59  Burkholderia multivorans
+         52  Klebsiella aerogenes
+         51  Campylobacter_D helveticus
+         49  Mycobacterium tuberculosis
+         45  Burkholderia mallei
+         38  Bacteroides fragilis
+         37  Rathayibacter sp002930885
+         35  Pseudomonas_E sp009932725
+         32  Achromobacter ruhlandii
+         31  Burkholderia gladioli
+         30  Achromobacter xylosoxidans
+         29  Burkholderia vietnamiensis
+         28  Peribacillus frigoritolerans
+         25  Elizabethkingia meningoseptica
+         24  Xanthomonas campestris
+
+--- phylo_group ---
+dtype=str  non-null=29445  unique=7
+      25344  Unknown
+       1353  C
+       1346  E
+        528  A
+        369  D
+        367  F
+        138  B
+
+--- phylo_group_genus ---
+dtype=str  non-null=29445  unique=7
+      21864  Unknown
+       2430  D
+       1359  F
+       1205  A
+       1089  E
+        821  C
+        677  B
+
+--- phylo_group_sp ---
+dtype=str  non-null=29445  unique=7
+      28893  Unknown
+        133  A
+        132  F
+         95  C
+         81  D
+         81  E
+         30  B
+
+--- bla_subclass ---
+dtype=str  non-null=29445  unique=4
+      25210  Unknown
+       3573  A1
+        528  A2
+        134  C2
+
+--- molecular_weight ---
+dtype=float64  non-null=29396  unique=27262
+         23  41502.005900000004
+         15  30076.432500000017
+         13  41521.095400000006
+         11  41486.0065
+         11  30046.406500000012
+         11  30074.459600000017
+         11  30074.419900000015
+         11  30012.39030000002
+         10  41585.088
+          9  31173.261500000015
+          9  31224.594400000035
+          9  31268.64700000003
+          9  41500.033
+          9  41561.11610000001
+          8  41487.979300000006
+          8  41519.122500000005
+          8  41488.022300000004
+          8  41475.96860000001
+          8  41533.2301
+          8  30032.37990000002
+
+--- aromaticity ---
+dtype=float64  non-null=29396  unique=3598
+       1496  0.10344827586206896
+        462  0.0906801007556675
+        365  0.10079575596816975
+        362  0.09124087591240876
+        337  0.14785992217898833
+        334  0.09842519685039369
+        333  0.048109965635738834
+        321  0.045454545454545456
+        273  0.06293706293706294
+        238  0.06666666666666667
+        226  0.0641025641025641
+        210  0.09711286089238845
+        201  0.06060606060606061
+        200  0.1
+        174  0.060897435897435896
+        163  0.09448818897637795
+        159  0.10610079575596817
+        152  0.10507246376811594
+        151  0.06962025316455697
+        150  0.10966057441253264
+
+--- instability ---
+dtype=float64  non-null=29396  unique=24418
+         77  25.182568093385207
+         63  35.51488063660475
+         42  36.327347480106084
+         42  33.90108695652172
+         34  35.876949602122
+         32  35.9559946949602
+         29  40.25664335664335
+         28  37.59685314685315
+         27  40.73671328671327
+         26  27.172852233676966
+         26  36.14408060453398
+         21  28.791808873720136
+         21  36.02575596816974
+         21  35.00400530503977
+         21  36.25811671087531
+         19  27.30515463917525
+         19  24.852217898832677
+         19  36.98559259259258
+         18  36.10214854111404
+         18  38.29206896551723
+
+--- gravy ---
+dtype=float64  non-null=29396  unique=25110
+         25  -0.26653696498054474
+         18  -0.17612732095490732
+         17  -0.17506631299734762
+         15  -0.17745358090185698
+         15  -0.27626459143968873
+         15  -0.2649805447470817
+         14  -0.1862068965517243
+         14  -0.16790450928381978
+         13  -0.16843501326259966
+         13  -0.17267904509283838
+         13  -0.16923076923076946
+         13  -0.2571984435797665
+         13  -0.2704280155642023
+         12  -0.17055702917771906
+         12  -0.2688715953307393
+         12  -0.2680933852140077
+         11  -0.1795755968169763
+         11  -0.18169761273209573
+         11  -0.16737400530503996
+         11  -0.187267904509284
+
+--- isoelectric_point ---
+dtype=float64  non-null=29396  unique=14691
+        244  8.90464725494385
+        237  9.061950111389159
+        183  9.198236274719239
+        147  8.648965644836426
+        131  8.954868125915528
+        126  7.756101036071779
+        123  9.118102073669434
+        120  8.904324913024901
+        103  5.954816627502441
+         98  5.694607734680175
+         93  7.701421928405763
+         93  8.894654655456542
+         87  9.084771919250489
+         80  8.34067783355713
+         70  9.252389717102048
+         68  9.380552864074708
+         63  8.807944679260256
+         62  9.27656536102295
+         60  9.047122383117674
+         57  9.073103141784667
+
+--- entropy ---
+dtype=float64  non-null=29396  unique=27140
+         17  4.141251426108554
+         16  4.040642441724431
+         14  4.138765159855442
+         12  3.9862256401978735
+         11  4.025149958636666
+         11  4.020632460617336
+         11  4.14139529563155
+         11  3.986385593941545
+         11  3.9858745614609727
+         11  3.9930627562691514
+         10  3.9857805632010175
+          9  4.138138426565931
+          9  3.984198145654636
+          9  3.9870670751043216
+          9  3.980392162629059
+          9  3.9821547019622265
+          8  4.138351360725238
+          8  4.139669885748799
+          8  4.140144049858352
+          8  4.139073961306674
+
+--- helix ---
+dtype=float64  non-null=29396  unique=5029
+        506  0.30769230769230765
+        412  0.31034482758620685
+        301  0.28967254408060455
+        272  0.3129973474801061
+        258  0.2902097902097902
+        246  0.3183023872679045
+        214  0.3138686131386861
+        202  0.37354085603112835
+        190  0.31564986737400524
+        184  0.27884615384615385
+        179  0.2646048109965636
+        175  0.27564102564102566
+        154  0.30183727034120733
+        153  0.25
+        152  0.2867132867132867
+        151  0.3175182481751825
+        133  0.31853785900783294
+        128  0.30503978779840846
+        126  0.28321678321678323
+        125  0.27936507936507937
+
+--- turn ---
+dtype=float64  non-null=29396  unique=4766
+        448  0.24668435013262602
+        299  0.24137931034482757
+        284  0.2222222222222222
+        234  0.25
+        232  0.19455252918287938
+        202  0.2062937062937063
+        202  0.24403183023872682
+        194  0.24933687002652521
+        159  0.2413793103448276
+        157  0.19930069930069927
+        150  0.23425692695214106
+        148  0.23872679045092837
+        148  0.2283464566929134
+        140  0.22992700729927007
+        124  0.23607427055702918
+        117  0.23342175066312998
+        115  0.2536231884057971
+        109  0.2027972027972028
+        107  0.23357664233576642
+        106  0.2317380352644836
+
+--- sheet ---
+dtype=float64  non-null=29396  unique=5920
+        386  0.2519893899204244
+        366  0.24933687002652521
+        281  0.2546419098143236
+        215  0.2572944297082228
+        196  0.25
+        195  0.26848249027237353
+        186  0.24668435013262596
+        162  0.3356643356643357
+        153  0.26459143968871596
+        147  0.25547445255474455
+        136  0.29974811083123426
+        131  0.3321678321678322
+        126  0.3022670025188917
+        118  0.32167832167832167
+        117  0.23188405797101447
+        113  0.24803149606299213
+        112  0.30584192439862545
+        110  0.3333333333333333
+        107  0.26666666666666666
+        103  0.33916083916083917
+
+--- pass_the_filter ---
+dtype=str  non-null=29445  unique=2
+      28644  yes
+        801  no
+
+--- is_clust_rep_30 ---
+dtype=str  non-null=29445  unique=2
+      29359  no
+         86  yes
+
+--- is_clust_rep_60 ---
+dtype=str  non-null=29445  unique=2
+      27533  no
+       1912  yes
+
+--- is_clust_rep_90 ---
+dtype=str  non-null=29445  unique=2
+      22526  no
+       6919  yes
+
+--- has_af2_model ---
+dtype=str  non-null=29445  unique=2
+      16757  no
+      12688  yes
+
+--- model ---
+dtype=str  non-null=12688  unique=12494
+          2  AF-A0A160TNA0-F1-model_v4.pdb
+          2  AF-T1B9L8-F1-model_v4.pdb
+          2  AF-W7B1Z1-F1-model_v4.pdb
+          2  AF-A0A0J6T0T2-F1-model_v4.pdb
+          2  AF-A0A179S0S6-F1-model_v4.pdb
+          2  AF-A0A2U8WQH1-F1-model_v4.pdb
+          2  AF-A0A366FRM0-F1-model_v4.pdb
+          2  AF-A0A1G2W7J1-F1-model_v4.pdb
+          2  AF-A0A126ZLY4-F1-model_v4.pdb
+          2  AF-A0A327ML67-F1-model_v4.pdb
+          2  AF-A0A414NZB9-F1-model_v4.pdb
+          2  AF-A0A161VQY2-F1-model_v4.pdb
+          2  AF-A0A0U4D7H5-F1-model_v4.pdb
+          2  AF-A0A4Q5TJ04-F1-model_v4.pdb
+          2  AF-A0A0S9R4Y0-F1-model_v4.pdb
+          2  AF-A0A4R6ZSJ9-F1-model_v4.pdb
+          2  AF-A0A3N9U8Z1-F1-model_v4.pdb
+          2  AF-W7C5H9-F1-model_v4.pdb
+          2  AF-W7BK79-F1-model_v4.pdb
+          2  AF-A0A4R6ZHN1-F1-model_v4.pdb
+
+--- mean_plddt ---
+dtype=float64  non-null=12688  unique=12469
+          3  93.64824742268041
+          2  91.12566757493188
+          2  92.16215946843855
+          2  88.98760655737705
+          2  92.3999331103679
+          2  92.95286195286195
+          2  92.77683501683502
+          2  92.7568707482993
+          2  92.82996551724138
+          2  92.22657627118643
+          2  93.03799307958478
+          2  90.8000668896321
+          2  95.44935849056604
+          2  90.18051779935274
+          2  88.85334415584416
+          2  88.42524429967428
+          2  88.7670684039088
+          2  91.97709570957096
+          2  87.81362068965518
+          2  93.306734006734
+
+--- resid_plddt ---
+dtype=str  non-null=12688  unique=12494
+          2  {1: 40.06, 2: 36.06, 3: 33.88, 4: 35.75, 5: 36.06, 6: 34.66, 7: 37.41, 8: 37.44, 9: 36.88, 10: 36.91, 11: 40.91, 12: 36....
+          2  {1: 37.28, 2: 33.12, 3: 39.62, 4: 41.38, 5: 44.34, 6: 43.59, 7: 40.75, 8: 39.56, 9: 44.78000000000001, 10: 36.88, 11: 34...
+          2  {1: 43.12, 2: 37.06, 3: 36.84, 4: 42.16, 5: 40.38, 6: 37.22, 7: 39.16, 8: 41.0, 9: 31.75, 10: 32.47, 11: 37.34, 12: 39.9...
+          2  {1: 37.94, 2: 55.78000000000001, 3: 46.0, 4: 43.47, 5: 48.69, 6: 46.34, 7: 51.22, 8: 43.94, 9: 44.5, 10: 49.53, 11: 54.3...
+          2  {1: 43.78, 2: 40.25, 3: 40.62, 4: 48.96999999999999, 5: 51.16, 6: 46.38, 7: 48.94, 8: 53.53, 9: 52.94, 10: 56.28, 11: 56...
+          2  {1: 44.75, 2: 39.91, 3: 43.59, 4: 45.91, 5: 48.66, 6: 43.94, 7: 44.12, 8: 54.12, 9: 51.839999999999996, 10: 54.03, 11: 5...
+          2  {1: 37.16, 2: 36.03, 3: 33.28, 4: 38.47, 5: 36.59, 6: 38.22, 7: 39.19, 8: 36.84, 9: 36.16, 10: 39.53000000000001, 11: 41...
+          2  {1: 46.47, 2: 38.19, 3: 45.71999999999999, 4: 45.78, 5: 45.28, 6: 50.46999999999999, 7: 43.66, 8: 42.28, 9: 45.53, 10: 4...
+          2  {1: 37.12, 2: 44.0, 3: 39.66, 4: 47.53, 5: 45.75, 6: 46.59, 7: 40.91, 8: 43.22, 9: 41.78, 10: 50.25, 11: 42.589999999999...
+          2  {1: 41.75, 2: 42.910000000000004, 3: 38.53, 4: 42.25, 5: 42.78, 6: 43.38, 7: 44.19, 8: 44.41, 9: 38.91, 10: 39.19, 11: 4...
+          2  {1: 42.38, 2: 36.44, 3: 38.94, 4: 40.97, 5: 42.38, 6: 42.84, 7: 36.22, 8: 41.47, 9: 33.41, 10: 37.31, 11: 34.56, 12: 35....
+          2  {1: 95.12, 2: 96.12000000000002, 3: 97.69, 4: 98.19, 5: 98.5, 6: 98.25, 7: 98.31, 8: 98.31, 9: 98.38, 10: 98.44, 11: 98....
+          2  {1: 36.25, 2: 37.94, 3: 38.12, 4: 39.56, 5: 38.84, 6: 38.59, 7: 57.339999999999996, 8: 39.589999999999996, 9: 42.0899999...
+          2  {1: 37.09, 2: 39.34, 3: 42.72, 4: 50.59, 5: 47.88, 6: 39.56, 7: 54.69, 8: 42.06, 9: 45.12, 10: 42.09, 11: 43.56, 12: 45....
+          2  {1: 34.88, 2: 37.62, 3: 34.78, 4: 37.47, 5: 39.19, 6: 52.410000000000004, 7: 44.56, 8: 39.62, 9: 36.06, 10: 39.38, 11: 3...
+          2  {1: 44.28, 2: 35.28, 3: 35.38, 4: 39.34, 5: 45.84, 6: 44.34, 7: 40.59, 8: 37.09, 9: 36.47, 10: 39.56, 11: 39.16, 12: 37....
+          2  {1: 40.28, 2: 36.81, 3: 37.19, 4: 37.84, 5: 41.56, 6: 46.12, 7: 42.06, 8: 44.69, 9: 39.88, 10: 43.69, 11: 38.03, 12: 42....
+          2  {1: 33.16, 2: 32.75, 3: 30.279999999999998, 4: 31.12, 5: 30.42, 6: 31.75, 7: 37.56, 8: 35.72, 9: 39.38, 10: 37.16, 11: 3...
+          2  {1: 42.25, 2: 34.03, 3: 38.47, 4: 37.62, 5: 42.0, 6: 43.78000000000001, 7: 42.589999999999996, 8: 43.84, 9: 43.62, 10: 5...
+          2  {1: 41.53, 2: 35.22, 3: 39.53000000000001, 4: 41.75, 5: 39.25, 6: 44.22, 7: 38.59, 8: 38.12, 9: 35.5, 10: 38.25, 11: 41....
+
+--- entryId ---
+dtype=str  non-null=12688  unique=12494
+          2  AF-A0A160TNA0-F1
+          2  AF-T1B9L8-F1
+          2  AF-W7B1Z1-F1
+          2  AF-A0A0J6T0T2-F1
+          2  AF-A0A179S0S6-F1
+          2  AF-A0A2U8WQH1-F1
+          2  AF-A0A366FRM0-F1
+          2  AF-A0A1G2W7J1-F1
+          2  AF-A0A126ZLY4-F1
+          2  AF-A0A327ML67-F1
+          2  AF-A0A414NZB9-F1
+          2  AF-A0A161VQY2-F1
+          2  AF-A0A0U4D7H5-F1
+          2  AF-A0A4Q5TJ04-F1
+          2  AF-A0A0S9R4Y0-F1
+          2  AF-A0A4R6ZSJ9-F1
+          2  AF-A0A3N9U8Z1-F1
+          2  AF-W7C5H9-F1
+          2  AF-W7BK79-F1
+          2  AF-A0A4R6ZHN1-F1
+
+--- gene ---
+dtype=str  non-null=12688  unique=7534
+       1158  Unknown
+        843  bla
+        546  ampC
+        500  blaOXA
+        383  blaPDC
+        179  blaCTX-M
+         85  blaADC
+         63  blaTEM
+         58  penP
+         55  blaKPC
+         47  blaL2
+         46  blaOXA-48-like
+         45  blaSHV
+         41  blaZ
+         41  blaP
+         38  blaL1
+         36  per1
+         36  penA
+         36  blaCMY
+         36  blaEC
+
+--- uniprotAccession ---
+dtype=str  non-null=12688  unique=12494
+          2  A0A160TNA0
+          2  T1B9L8
+          2  W7B1Z1
+          2  A0A0J6T0T2
+          2  A0A179S0S6
+          2  A0A2U8WQH1
+          2  A0A366FRM0
+          2  A0A1G2W7J1
+          2  A0A126ZLY4
+          2  A0A327ML67
+          2  A0A414NZB9
+          2  A0A161VQY2
+          2  A0A0U4D7H5
+          2  A0A4Q5TJ04
+          2  A0A0S9R4Y0
+          2  A0A4R6ZSJ9
+          2  A0A3N9U8Z1
+          2  W7C5H9
+          2  W7BK79
+          2  A0A4R6ZHN1
+
+--- uniprotId ---
+dtype=str  non-null=12688  unique=12494
+          2  A0A160TNA0_9ZZZZ
+          2  T1B9L8_9ZZZZ
+          2  W7B1Z1_9LIST
+          2  A0A0J6T0T2_9HYPH
+          2  A0A179S0S6_9HYPH
+          2  A0A2U8WQH1_9HYPH
+          2  A0A366FRM0_9HYPH
+          2  A0A1G2W7J1_9CAUL
+          2  A0A126ZLY4_9BURK
+          2  A0A327ML67_9PROT
+          2  A0A414NZB9_9FIRM
+          2  A0A161VQY2_9NOCA
+          2  A0A0U4D7H5_9ACTN
+          2  A0A4Q5TJ04_9ACTO
+          2  A0A0S9R4Y0_9ACTN
+          2  A0A4R6ZSJ9_9LIST
+          2  A0A3N9U8Z1_9LIST
+          2  W7C5H9_9LIST
+          2  W7BK79_9LIST
+          2  A0A4R6ZHN1_9LIST
+
+--- uniprotDescription ---
+dtype=str  non-null=12688  unique=953
+       9579  Beta-lactamase
+        185  Metallo-beta-lactamase class B
+        164  B2 metallo-beta-lactamase
+        141  Lactamase_B domain-containing protein
+        141  Subclass B3 metallo-beta-lactamase
+        135  Class D beta-lactamase
+        104  Class A beta-lactamase
+         92  Serine hydrolase
+         89  Transpeptidase domain-containing protein
+         89  HARLDQ motif MBL-fold protein
+         63  Beta-lactamase class A
+         49  Metallo-beta-lactamase
+         48  Uncharacterized protein
+         44  Class A beta-lactamase, subclass A2
+         42  Penicillinase
+         39  Metallo-beta-lactamase L1
+         34  Subclass B1 metallo-beta-lactamase
+         33  L1 family class B beta-lactamase
+         31  Beta-lactamase class D
+         30  BJP_beta_lactamase
+
+--- taxId ---
+dtype=float64  non-null=12688  unique=5564
+        758  77133.0
+        710  287.0
+        534  562.0
+        477  470.0
+        476  573.0
+        150  550.0
+        146  40324.0
+         93  197.0
+         89  546.0
+         62  571.0
+         61  48296.0
+         57  584.0
+         53  164851.0
+         49  1396.0
+         47  1890302.0
+         47  615.0
+         36  85698.0
+         35  101571.0
+         35  1871066.0
+         33  1405.0
+
+--- organismScientificName ---
+dtype=str  non-null=12688  unique=5564
+        758  uncultured bacterium
+        710  Pseudomonas aeruginosa
+        534  Escherichia coli
+        477  Acinetobacter baumannii
+        476  Klebsiella pneumoniae
+        150  Enterobacter cloacae
+        146  Stenotrophomonas maltophilia
+         93  Campylobacter jejuni
+         89  Citrobacter freundii
+         62  Klebsiella oxytoca
+         61  Acinetobacter pittii
+         57  Proteus mirabilis
+         53  uncultured soil bacterium
+         49  Bacillus cereus
+         47  Bacillus wiedmannii
+         47  Serratia marcescens
+         36  Alcaligenes xylosoxydans xylosoxydans
+         35  Burkholderia ubonensis
+         35  Mesorhizobium sp
+         33  Bacillus mycoides
+
+--- uniprotStart ---
+dtype=float64  non-null=12688  unique=1
+      12688  1.0
+
+--- uniprotEnd ---
+dtype=float64  non-null=12688  unique=254
+        588  286.0
+        496  291.0
+        429  397.0
+        390  381.0
+        369  293.0
+        360  274.0
+        305  297.0
+        284  296.0
+        281  294.0
+        280  292.0
+        276  295.0
+        251  290.0
+        235  383.0
+        200  299.0
+        194  312.0
+        183  301.0
+        183  300.0
+        175  266.0
+        168  289.0
+        168  298.0
+
+--- modelCreatedDate ---
+dtype=str  non-null=12688  unique=1
+      12688  2022-06-01
+
+--- latestVersion ---
+dtype=float64  non-null=12688  unique=1
+      12688  4.0
+
+--- isReviewed ---
+dtype=object  non-null=12688  unique=2
+      12585  False
+        103  True
+
+--- isReferenceProteome ---
+dtype=object  non-null=12688  unique=2
+       8000  True
+       4688  False
+
+--- cifUrl ---
+dtype=str  non-null=12688  unique=12494
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A160TNA0-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-T1B9L8-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-W7B1Z1-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0J6T0T2-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A179S0S6-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A2U8WQH1-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A366FRM0-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A1G2W7J1-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A126ZLY4-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A327ML67-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A414NZB9-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A161VQY2-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0U4D7H5-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4Q5TJ04-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0S9R4Y0-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZSJ9-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A3N9U8Z1-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-W7C5H9-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-W7BK79-F1-model_v4.cif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZHN1-F1-model_v4.cif
+
+--- bcifUrl ---
+dtype=str  non-null=12688  unique=12494
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A160TNA0-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-T1B9L8-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-W7B1Z1-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0J6T0T2-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A179S0S6-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A2U8WQH1-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A366FRM0-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A1G2W7J1-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A126ZLY4-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A327ML67-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A414NZB9-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A161VQY2-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0U4D7H5-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4Q5TJ04-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0S9R4Y0-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZSJ9-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A3N9U8Z1-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-W7C5H9-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-W7BK79-F1-model_v4.bcif
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZHN1-F1-model_v4.bcif
+
+--- pdbUrl ---
+dtype=str  non-null=12688  unique=12494
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A160TNA0-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-T1B9L8-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-W7B1Z1-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0J6T0T2-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A179S0S6-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A2U8WQH1-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A366FRM0-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A1G2W7J1-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A126ZLY4-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A327ML67-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A414NZB9-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A161VQY2-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0U4D7H5-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4Q5TJ04-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0S9R4Y0-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZSJ9-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A3N9U8Z1-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-W7C5H9-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-W7BK79-F1-model_v4.pdb
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZHN1-F1-model_v4.pdb
+
+--- paeImageUrl ---
+dtype=str  non-null=12688  unique=12494
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A160TNA0-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-T1B9L8-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-W7B1Z1-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0J6T0T2-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A179S0S6-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A2U8WQH1-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A366FRM0-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A1G2W7J1-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A126ZLY4-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A327ML67-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A414NZB9-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A161VQY2-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0U4D7H5-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4Q5TJ04-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0S9R4Y0-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZSJ9-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A3N9U8Z1-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-W7C5H9-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-W7BK79-F1-predicted_aligned_error_v4.png
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZHN1-F1-predicted_aligned_error_v4.png
+
+--- paeDocUrl ---
+dtype=str  non-null=12688  unique=12494
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A160TNA0-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-T1B9L8-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-W7B1Z1-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0J6T0T2-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A179S0S6-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A2U8WQH1-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A366FRM0-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A1G2W7J1-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A126ZLY4-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A327ML67-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A414NZB9-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A161VQY2-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0U4D7H5-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4Q5TJ04-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A0S9R4Y0-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZSJ9-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A3N9U8Z1-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-W7C5H9-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-W7BK79-F1-predicted_aligned_error_v4.json
+          2  https://alphafold.ebi.ac.uk/files/AF-A0A4R6ZHN1-F1-predicted_aligned_error_v4.json
+
+--- dup_entry ---
+dtype=str  non-null=12688  unique=12494
+          2  A0A160TNA0
+          2  T1B9L8
+          2  W7B1Z1
+          2  A0A0J6T0T2
+          2  A0A179S0S6
+          2  A0A2U8WQH1
+          2  A0A366FRM0
+          2  A0A1G2W7J1
+          2  A0A126ZLY4
+          2  A0A327ML67
+          2  A0A414NZB9
+          2  A0A161VQY2
+          2  A0A0U4D7H5
+          2  A0A4Q5TJ04
+          2  A0A0S9R4Y0
+          2  A0A4R6ZSJ9
+          2  A0A3N9U8Z1
+          2  W7C5H9
+          2  W7BK79
+          2  A0A4R6ZHN1
+
+--- secondary_structure ---
+dtype=str  non-null=12688  unique=8903
+        234  --------------------------------HHHHHHHHHHHHHHH----EEEEEEE--EEEEEE--HHHHH-EE--HHHHHHHHHHHHHH---------E---------HHH---E-H...
+        203  ------------------------HHHHHHHHHHHH--EEEEEEEE-----E-EEE----EEE-HHHHHHHHHHHHHHHHH--------EE---HHH-------HHH-----EEHHHHHH...
+        168  -------------------------HHHHHHHHHHHHH--EEEEEEEE-----E-EEE----EEE-HHHHHHHHHHHHHHHHH--------EE---HHH-------HHH-----EEHHHH...
+        144  -----------------------------HHHHHHHHHHHHHHHHHHH----EEEEEEEE--EEEEEEEEE-------E-----EEE-HHHHHHHHHHHHHHHHH--------EHHH--H...
+         68  ------------------------HHHHHHHHHHHHHHHHHH----EEEEEEEE--EEEEEEEEE-E----EE-----EEE-HHHHHHHHHHHHHHHHH--------EHHHH------HH...
+         67  ------------------------HHHHHHHHHHHHHHHHHH----EEEEEEEE--EEEEEEEEE-E----EE-----EEE-HHHHHHHHHHHHHHHHH--------EHHH-------HH...
+         62  -----------------------HHHHHHHHHHHHHHHHHHHHH-EEEEEEEEE-----EEEE----EEE-HHHHHHHHHHHHHHHH-----HHH-EEEE-HHH-------HHHH--EEE...
+         55  -----------------------HHHHHHHHHHHHHHHHHHHHH-EEEEEEEEE-----EEEE----EEE-HHHHHHHHHHHHHHHHHH---HHH-EEEE-HHH-------HHHH--EEE...
+         46  ------------------------HHHHHHHHHHHHHHHHHH----EEEEEEEE--EEEEEEEEE-E----EE-----EEE-HHHHHHHHHHHHHHHHH--------EHHH-------HH...
+         43  ------------------------HHHHHHHHHHHH--EEEEEEEE-----E-EEE----EEE-HHHHHHHHHHHHHHHHH--------EE---HHH-------HHHH----EEHHHHHH...
+         42  -----------------------------HHHHHHHHHHHHHHHHHHH----EEEEEEEE--EEEEEEEEE-------E-----EEE-HHHHHHHHHHHHHHHHH--------EHHH--H...
+         39  --------------EEE-HHHHHHHH-----EEEEEEE----EEEE--HHHH---E--HHHHHHHHHHHHHH----------E---------HHH---E-HHHHHH---HHHHHHHHHHH...
+         36  --------------------------HHHHHHHHHHHHH-HHHHHH----EEEEEEEE--EEEEEEEEE-E----EE-----EEE-HHHHHHHHHHHHHHHHH--------EHHH--HHH...
+         35  -----------------------------HHHHHHHHHHHHHHHHHHH----EEEEEEEE--EEEEEEEEE-------E-----EEE-HHHHHHHHHHHHHHHHH--------EHHH--H...
+         35  -----------------------------HHHHHHHHHHHHHHHHHHH----EEEEEEEE--EEEEEEEEE-------E-----EEE-HHHHHHHHHHHHHHHHH--------EHHH--H...
+         34  ------------------------HHHHHHHHHHHHHH--EEEEEEEE-----E-EEE----EEE-HHHHHHHHHHHHHHHHH--------EE---HHH-------HHH-----EEHHHH...
+         34  -----------------------------------HHH-----EEEEE-E--EEEEEEEEEE--EEEEEEEEEEEE--EEEEE-----HHHHHHHHHHHHHH---EE-EEE-----HHHH...
+         33  -------------------------EEEE-E--EEEEEEEEEE---EEEEEEEEEEEE--EEEEE-----HHHHHHHHHHHH----EE-EEE-----HHHH--HHHHHH----EEEEHHH...
+         30  ------------------------HHHHHHHHHHHHHHHHHH----EEEEEEEE--EEEEEEEEE-E----EE-----EEE-HHHHHHHHHHHHHHHHH--------EHHHH------HH...
+         28  ----------------------------------HHHHHHH--E---EE-E--EEE--E-----EEEEE--EEEEE-------HHHHHHHHHH----HHHE-EEE-----HHHH--HHHH...
+
+--- frec_turn ---
+dtype=float64  non-null=12688  unique=3510
+        236  0.4233576642335766
+        217  0.43356643356643354
+        210  0.4370629370629371
+        160  0.4156171284634761
+        123  0.4225721784776903
+        100  0.39862542955326463
+         88  0.3917525773195876
+         88  0.4105793450881612
+         84  0.4251968503937008
+         60  0.5
+         52  0.42857142857142855
+         52  0.4281984334203655
+         51  0.4444444444444444
+         50  0.4
+         48  0.41309823677581864
+         45  0.43006993006993005
+         45  0.45454545454545453
+         43  0.4308093994778068
+         42  0.41732283464566927
+         42  0.4153225806451613
+
+--- frec_helix ---
+dtype=float64  non-null=12688  unique=3509
+        255  0.3905109489051095
+        225  0.40559440559440557
+        210  0.4020979020979021
+        208  0.3979848866498741
+        124  0.3753280839895013
+        114  0.422680412371134
+         99  0.40302267002518893
+         94  0.41580756013745707
+         88  0.37270341207349084
+         71  0.381201044386423
+         61  0.4
+         57  0.4090909090909091
+         54  0.36466165413533835
+         53  0.3333333333333333
+         52  0.38642297650130547
+         52  0.41237113402061853
+         51  0.3838120104438642
+         47  0.3911290322580645
+         46  0.3805774278215223
+         45  0.4005037783375315
+
+--- frec_beta ---
+dtype=float64  non-null=12688  unique=2172
+        487  0.16083916083916083
+        346  0.2020997375328084
+        272  0.18639798488664988
+        268  0.18613138686131386
+        251  0.18556701030927836
+        115  0.17869415807560138
+        110  0.19143576826196473
+         97  0.18798955613577023
+         87  0.16025641025641027
+         86  0.20159151193633953
+         82  0.2
+         78  0.16666666666666666
+         77  0.18681318681318682
+         74  0.16161616161616163
+         66  0.24812030075187969
+         64  0.18493150684931506
+         62  0.1906005221932115
+         61  0.17770034843205576
+         57  0.19112627986348124
+         55  0.16723549488054607
+
+--- simple_secondary_structure ---
+dtype=str  non-null=12688  unique=2121
+        912  -H-E-E-E-H-E-H-H-EH-H-H-H-EH-H-H-E-E-E-H-
+        751  -H-E-E-E-H-H-E-H-H-EH-H-H-H-EH-H-H-E-E-E-H-
+        689  -H-E-E-E-E-H-E-H-H-EH-H-H-H-EH-H-H-E-E-E-H-
+        494  -H-E-E-E-H-H-E-H-H-EH-H-H-E-H-EH-H-H-E-E-E-H-
+        391  -H-E-E-E-E-H-EH-H-H-EH-H-E-H-H-H-E-HE-E-H-E-H-EH-H-H-E-E-E-E-H-H-E-E-E-E-EH-E-E-H-
+        368  -H-E-E-E-E-E-H-EH-H-EH-H-E-H-H-H-E-HE-E-E-H-E-H-H-H-E-E-E-E-H-H-E-E-E-E-EH-E-E-H-
+        348  -H-E-E-H-E-H-E-H-E-H-H-H-H-EH-HE-E-E-E-E-H-
+        242  -H-E-E-E-H-E-H-H-EH-H-H-E-H-EH-H-H-E-E-E-H-
+        168  -H-E-E-E-H-E-H-H-EH-H-H-E-H-H-E-H-H-E-E-E-E-E-E-H-
+        149  -H-H-E-E-E-E-E-H-EH-H-H-EH-H-E-H-H-H-E-H-E-E-E-H-EH-H-H-E-E-E-H-H-E-E-E-EH-E-E-H-
+        136  -H-E-E-E-H-H-E-H-EH-H-H-E-H-EH-H-H-E-E-E-H-
+        128  -H-E-E-E-H-E-H-H-EH-H-H-E-H-H-E-H-H-H-E-E-E-E-E-E-H-
+        110  -H-E-E-E-H-H-E-H-H-EH-H-H-E-H-EH-HE-H-H-E-E-E-H-
+        108  -H-E-E-E-H-E-H-EH-H-H-H-EH-H-H-E-E-E-H-
+        100  -H-E-E-E-H-E-H-EH-H-H-E-H-H-E-H-H-E-E-E-E-E-E-H-
+         91  -H-E-E-H-E-H-E-H-E-H-H-H-H-EH-H-E-E-E-E-E-H-
+         85  -H-E-E-E-H-E-H-H-H-EH-H-H-H-EH-H-H-E-E-E-H-
+         84  -H-E-E-E-H-E-H-H-EH-H-H-E-H-H-EH-H-E-E-E-E-E-E-H-
+         84  -E-E-E-E-E-H-E-E-H-H-EH-E-E-E-E-E-E-H-H-E-E-H-
+         81  -E-H-E-E-H-E-H-E-H-E-H-H-H-H-E-H-H-E-E-E-E-E-H-
+
+=== SCALAR COLUMNS MENTIONING A CARBAPENEM ===
+  #name: 964 rows
+      e.g. AUH52370.1|AFAM2291-1| carbapenem-hydrolyzing class A beta-lactamase
+      e.g. POZ59925.1|AFAM2291-2| carbapenem-hydrolyzing class A beta-lactamase
+      e.g. ATG32091.1|AXC-1| carbapenem-hydrolyzing class A beta-lactamase AXC-1
+  functional_info: 1151 rows
+      e.g. Carbapenemase
+      e.g. Carbapenemase
+      e.g. Carbapenemase
+  uniprotDescription: 256 rows
+      e.g. Carbapenem-hydrolyzing class A beta-lactamase
+      e.g. Carbapenem-hydrolyzing class A beta-lactamase
+      e.g. KPC family carbapenem-hydrolyzing class A beta-lactamase

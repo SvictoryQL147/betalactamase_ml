@@ -1,0 +1,61 @@
+{
+  "calibration": {
+    "threshold": 0.2,
+    "f1": 0.973,
+    "precision": 0.995,
+    "recall": 0.953,
+    "n_pairs": 2499,
+    "target_identity": 0.7,
+    "spearman": 0.98
+  },
+  "n_clusters": 3045,
+  "reduction_fold": 9.7,
+  "largest_cluster": 2282,
+  "singletons": 1528,
+  "leakage_random_split_pct": 94.3,
+  "composition": {
+    "split_random": {
+      "test": {
+        "n": 2945,
+        "pos": 386
+      },
+      "train": {
+        "n": 23556,
+        "pos": 3089
+      },
+      "val": {
+        "n": 2944,
+        "pos": 386
+      }
+    },
+    "split_cluster": {
+      "test": {
+        "n": 4711,
+        "pos": 212
+      },
+      "train": {
+        "n": 20023,
+        "pos": 3263
+      },
+      "val": {
+        "n": 4711,
+        "pos": 386
+      }
+    },
+    "split_family": {
+      "test": {
+        "n": 4711,
+        "pos": 386
+      },
+      "train": {
+        "n": 20023,
+        "pos": 3089
+      },
+      "val": {
+        "n": 4711,
+        "pos": 386
+      }
+    }
+  },
+  "n_families": 9440
+}

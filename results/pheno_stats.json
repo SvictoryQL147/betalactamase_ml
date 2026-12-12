@@ -1,0 +1,14 @@
+{
+  "functional_info": {
+    "labelled": 2183,
+    "carbapenemase": 1139,
+    "non_carbapenemase": 1044,
+    "prevalence": 0.5218,
+    "unlabelled": 27262
+  },
+  "family_rule_vs_curated": {
+    "n": 2183,
+    "agree": 1562,
+    "pct": 71.6
+  }
+}

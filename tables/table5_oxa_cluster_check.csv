@@ -1,0 +1,7 @@
+Representation,"ROC-AUC, random folds","ROC-AUC, clusters held out",Cluster 95% CI,Accuracy,Majority-class acc.
+3-mer composition,0.997,0.964,0.845–0.998,0.9549,0.9578
+CARP-640M,0.994,0.982,0.918–0.997,0.9564,0.9578
+ESM-1b,0.997,0.982,0.919–1.000,0.9578,0.9578
+ESM-2 3B,0.996,0.981,0.919–0.998,0.9549,0.9578
+ProtT5-XL-U50,0.996,0.968,0.865–1.000,0.9578,0.9578
+ESM-2 650M,0.986,0.973,0.891–0.997,0.9549,0.9578

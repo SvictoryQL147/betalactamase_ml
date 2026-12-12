@@ -1,0 +1,2184 @@
+Protein name,Family,Ambler class,BLDB functional annotation,Curated label,Family-rule label,Bush-Jacoby label
+ACI-1,ACI,class_a,ESBL,0.0,0,
+AST-1,AST,class_a,broad spectrum,0.0,0,
+AXC-1,AXC,class_a,Carbapenemase,1.0,0,
+AXC-2,AXC,class_a,Carbapenemase,1.0,0,
+AXC-3,AXC,class_a,Carbapenemase,1.0,0,
+AXC-4,AXC,class_a,Carbapenemase,1.0,0,
+AXC-5,AXC,class_a,Carbapenemase,1.0,0,
+AXC-6,AXC,class_a,Carbapenemase,1.0,0,
+AXC-7,AXC,class_a,Carbapenemase,1.0,0,
+BEL-1,BEL,class_a,ESBL,0.0,0,0.0
+BEL-2,BEL,class_a,ESBL,0.0,0,0.0
+BEL-3,BEL,class_a,ESBL,0.0,0,0.0
+BEL-4,BEL,class_a,ESBL,0.0,0,
+BES-1,BES,class_a,ESBL,0.0,0,0.0
+BIC-1,BIC,class_a,Carbapenemase,1.0,0,
+BIC-2,BIC,class_a,Carbapenemase,1.0,0,
+BKC-1,BKC,class_a,Carbapenemase,1.0,1,
+BKC-2,BKC,class_a,Carbapenemase,1.0,1,
+BlaA-1,BLAA,class_a,broad spectrum,0.0,0,
+BlaP-1,BLAP,class_a,broad spectrum,0.0,0,
+CAD-1,CAD,class_a,broad spectrum,0.0,0,
+CARB-1,CARB,class_a,broad spectrum,0.0,0,0.0
+CARB-10,CARB,class_a,ESBL,0.0,0,
+CARB-11,CARB,class_a,broad spectrum,0.0,0,
+CARB-12,CARB,class_a,broad spectrum,0.0,0,
+CARB-14,CARB,class_a,broad spectrum,0.0,0,
+CARB-16,CARB,class_a,broad spectrum,0.0,0,
+CARB-17,CARB,class_a,broad spectrum,0.0,0,
+CARB-18,CARB,class_a,broad spectrum,0.0,0,
+CARB-19,CARB,class_a,broad spectrum,0.0,0,
+CARB-2,CARB,class_a,broad spectrum,0.0,0,0.0
+CARB-20,CARB,class_a,broad spectrum,0.0,0,
+CARB-22,CARB,class_a,broad spectrum,0.0,0,
+CARB-3,CARB,class_a,broad spectrum,0.0,0,0.0
+CARB-4,CARB,class_a,broad spectrum,0.0,0,0.0
+CARB-5,CARB,class_a,broad spectrum,0.0,0,
+CARB-6,CARB,class_a,broad spectrum,0.0,0,
+CARB-7,CARB,class_a,broad spectrum,0.0,0,
+CARB-8,CARB,class_a,broad spectrum,0.0,0,
+CARB-9,CARB,class_a,broad spectrum,0.0,0,
+CGA-1,CGA,class_a,ESBL,0.0,0,0.0
+CIA-1,CIA,class_a,ESBL,0.0,0,
+CIA-2,CIA,class_a,ESBL,0.0,0,
+CIA-3,CIA,class_a,ESBL,0.0,0,
+CIA-4,CIA,class_a,ESBL,0.0,0,
+CKO-1,CKO,class_a,broad spectrum,0.0,0,
+CKO-4,CKO,class_a,broad spectrum,0.0,0,
+CKO-6,CKO,class_a,broad spectrum,0.0,0,
+CME-1,CME,class_a,ESBL,0.0,0,
+CME-2,CME,class_a,ESBL,0.0,0,
+CME-3,CME,class_a,ESBL,0.0,0,
+CRH-1,CRH,class_a,Carbapenemase,1.0,0,
+CRH-2,CRH,class_a,Carbapenemase,1.0,0,
+CRH-3,CRH,class_a,Carbapenemase,1.0,0,
+CRP-1,CRP,class_a,Carbapenemase,1.0,0,
+CSP-1,CSP,class_a,ESBL,0.0,0,
+CTX-M-1,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-10,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-100,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-101,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-102,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-103,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-104,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-105,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-110,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-111,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-112,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-113,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-114,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-116,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-117,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-12,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-121,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-122,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-123,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-125,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-126,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-127,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-129,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-13,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-130,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-131,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-132,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-134,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-136,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-137,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-138,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-139,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-140,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-141,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-142,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-143,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-144,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-146,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-147,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-148,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-15,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-150,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-151,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-153,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-154,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-155,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-156,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-157,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-158,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-159,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-16,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-160,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-161,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-162,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-163,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-164,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-165,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-166,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-167,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-168,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-169,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-17,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-170,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-171,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-172,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-173,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-174,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-175,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-176,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-177,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-178,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-179,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-180,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-181,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-182,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-183,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-184,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-186,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-187,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-188,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-189,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-19,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-190,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-191,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-192,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-193,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-194,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-195,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-196,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-197,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-198,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-199,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-2,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-20,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-200,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-201,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-202,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-203,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-204,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-206,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-207,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-208,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-209,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-21,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-210,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-211,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-212,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-214,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-215,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-216,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-217,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-218,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-219,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-22,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-220,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-221,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-222,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-223,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-224,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-225,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-226,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-227,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-228,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-229,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-23,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-230,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-231,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-232,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-233,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-234,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-235,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-236,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-237,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-238,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-239,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-24,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-240,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-241,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-242,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-243,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-244,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-245,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-246,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-25,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-251,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-252,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-253,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-254,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-255,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-256,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-257,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-258,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-259,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-26,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-260,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-261,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-262,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-263,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-264,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-265,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-266,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-267,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-268,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-269,CTX-M,class_a,ESBL,0.0,0,
+CTX-M-27,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-28,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-29,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-30,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-31,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-32,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-33,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-34,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-35,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-36,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-38,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-39,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-4,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-40,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-41,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-42,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-43,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-44,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-46,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-47,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-48,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-49,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-50,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-51,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-52,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-53,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-54,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-55,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-56,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-58,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-59,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-6,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-60,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-61,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-62,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-63,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-64,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-65,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-66,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-67,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-68,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-69,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-7,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-70,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-71,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-72,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-73,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-74,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-75,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-79,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-8,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-80,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-81,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-82,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-83,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-84,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-85,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-86,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-87,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-88,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-89,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-9,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-90,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-91,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-92,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-93,CTX-M,class_a,broad spectrum + CAZ,0.0,0,0.0
+CTX-M-94,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-96,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-97,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-98,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-99,CTX-M,class_a,ESBL,0.0,0,0.0
+CTX-M-P4,CTX-M-P4,class_a,ESBL,0.0,0,0.0
+CTX-M-P44,CTX-M-P44,class_a,ESBL,0.0,0,0.0
+CTX-M-P45,CTX-M-P45,class_a,ESBL,0.0,0,0.0
+CTX-M-P5,CTX-M-P5,class_a,ESBL,0.0,0,0.0
+CTX-M-P6,CTX-M-P6,class_a,ESBL,0.0,0,0.0
+CdiA-1,CDIA,class_a,ESBL,0.0,0,
+CepA-1,CEPA,class_a,ESBL,0.0,0,0.0
+CepA-2,CEPA,class_a,ESBL,0.0,0,
+CepA-3,CEPA,class_a,ESBL,0.0,0,
+CepA-4,CEPA,class_a,ESBL,0.0,0,
+CepA-5,CEPA,class_a,ESBL,0.0,0,
+CepA-6,CEPA,class_a,ESBL,0.0,0,
+CfxA-1,CFXA,class_a,broad spectrum,0.0,0,
+CfxA-10,CFXA,class_a,broad spectrum,0.0,0,
+CfxA-11,CFXA,class_a,broad spectrum,0.0,0,
+CfxA-2,CFXA,class_a,ESBL,0.0,0,0.0
+CfxA-3,CFXA,class_a,ESBL,0.0,0,
+CfxA-4,CFXA,class_a,ESBL,0.0,0,
+CfxA-5,CFXA,class_a,broad spectrum,0.0,0,
+CfxA-6,CFXA,class_a,ESBL,0.0,0,
+CfxA-7,CFXA,class_a,ESBL,0.0,0,
+CfxA-8,CFXA,class_a,broad spectrum,0.0,0,
+CfxA-9,CFXA,class_a,broad spectrum,0.0,0,
+CumA-1,CUMA,class_a,ESBL,0.0,0,
+CumA-3,CUMA,class_a,broad spectrum,0.0,0,0.0
+DES-1,DES,class_a,ESBL,0.0,0,
+ERP-1,ERP,class_a,ESBL,0.0,0,
+FAR-P1,FAR-P1,class_a,ESBL,0.0,0,
+FLC-1,FLC,class_a,Carbapenemase,1.0,0,
+FONA-0,FONA,class_a,broad spectrum,0.0,0,
+FONA-14,FONA,class_a,ESBL,0.0,0,
+FPH-1,FPH,class_a,Carbapenemase,1.0,0,
+FRI-1,FRI,class_a,Carbapenemase,1.0,1,
+FRI-10,FRI,class_a,Carbapenemase,1.0,1,
+FRI-11,FRI,class_a,Carbapenemase,1.0,1,
+FRI-12,FRI,class_a,Carbapenemase,1.0,1,
+FRI-2,FRI,class_a,Carbapenemase,1.0,1,
+FRI-3,FRI,class_a,Carbapenemase,1.0,1,
+FRI-4,FRI,class_a,Carbapenemase,1.0,1,
+FRI-5,FRI,class_a,Carbapenemase,1.0,1,
+FRI-6,FRI,class_a,Carbapenemase,1.0,1,
+FRI-7,FRI,class_a,Carbapenemase,1.0,1,
+FRI-8,FRI,class_a,Carbapenemase,1.0,1,
+FRI-9,FRI,class_a,Carbapenemase,1.0,1,
+GES-10,GES,class_a,ESBL,0.0,0,1.0
+GES-13,GES,class_a,ESBL,0.0,0,1.0
+GES-15,GES,class_a,Carbapenemase,1.0,0,1.0
+GES-16,GES,class_a,Carbapenemase,1.0,0,1.0
+GES-17,GES,class_a,ESBL,0.0,0,1.0
+GES-19,GES,class_a,ESBL,0.0,0,1.0
+GES-2,GES,class_a,Carbapenemase,1.0,1,1.0
+GES-20,GES,class_a,Carbapenemase,1.0,1,1.0
+GES-21,GES,class_a,Carbapenemase,1.0,0,1.0
+GES-22,GES,class_a,ESBL,0.0,0,1.0
+GES-23,GES,class_a,ESBL,0.0,0,1.0
+GES-24,GES,class_a,Carbapenemase,1.0,0,1.0
+GES-3,GES,class_a,ESBL,0.0,0,1.0
+GES-38,GES,class_a,ESBL,0.0,0,
+GES-39,GES,class_a,Carbapenemase,1.0,0,
+GES-4,GES,class_a,Carbapenemase,1.0,1,1.0
+GES-47,GES,class_a,Carbapenemase,1.0,0,
+GES-48,GES,class_a,Carbapenemase,1.0,0,
+GES-49,GES,class_a,Carbapenemase,1.0,0,
+GES-50,GES,class_a,Carbapenemase,1.0,0,
+GES-51,GES,class_a,Carbapenemase,1.0,0,
+GES-52,GES,class_a,ESBL,0.0,0,
+GES-53,GES,class_a,Carbapenemase,1.0,0,
+GES-54,GES,class_a,Carbapenemase,1.0,0,
+GES-58,GES,class_a,Carbapenemase,1.0,0,
+GES-6,GES,class_a,Carbapenemase,1.0,1,1.0
+GES-7,GES,class_a,ESBL,0.0,0,1.0
+GES-8,GES,class_a,ESBL,0.0,0,1.0
+GES-9,GES,class_a,ESBL,0.0,0,1.0
+GIL-1,GIL,class_a,broad spectrum,0.0,0,
+GPC-1,GPC,class_a,Carbapenemase,1.0,0,
+HER-1,HER,class_a,broad spectrum,0.0,0,
+HER-2,HER,class_a,broad spectrum,0.0,0,
+HER-3,HER,class_a,broad spectrum,0.0,0,
+HER-4,HER,class_a,broad spectrum,0.0,0,
+HER-5,HER,class_a,broad spectrum,0.0,0,
+HER-6,HER,class_a,broad spectrum,0.0,0,
+HER-8,HER,class_a,broad spectrum,0.0,0,
+IMI-1,IMI,class_a,Carbapenemase,1.0,1,1.0
+IMI-12,IMI,class_a,Carbapenemase,1.0,1,1.0
+IMI-13,IMI,class_a,Carbapenemase,1.0,1,
+IMI-14,IMI,class_a,Carbapenemase,1.0,1,
+IMI-15,IMI,class_a,Carbapenemase,1.0,1,
+IMI-16,IMI,class_a,Carbapenemase,1.0,1,
+IMI-17,IMI,class_a,Carbapenemase,1.0,1,
+IMI-18,IMI,class_a,Carbapenemase,1.0,1,
+IMI-19,IMI,class_a,Carbapenemase,1.0,1,
+IMI-2,IMI,class_a,Carbapenemase,1.0,1,1.0
+IMI-20,IMI,class_a,Carbapenemase,1.0,1,
+IMI-21,IMI,class_a,Carbapenemase,1.0,1,
+IMI-22,IMI,class_a,Carbapenemase,1.0,1,
+IMI-23,IMI,class_a,Carbapenemase,1.0,1,
+IMI-24,IMI,class_a,Carbapenemase,1.0,1,
+IMI-3,IMI,class_a,Carbapenemase,1.0,1,1.0
+IMI-4,IMI,class_a,Carbapenemase,1.0,1,1.0
+IMI-5,IMI,class_a,Carbapenemase,1.0,1,1.0
+IMI-6,IMI,class_a,Carbapenemase,1.0,1,1.0
+IMI-7,IMI,class_a,Carbapenemase,1.0,1,1.0
+IMI-8,IMI,class_a,Carbapenemase,1.0,1,1.0
+IMI-9,IMI,class_a,Carbapenemase,1.0,1,1.0
+KLUA-1,KLUA,class_a,ESBL,0.0,0,0.0
+KLUA-10,KLUA,class_a,ESBL,0.0,0,
+KLUA-11,KLUA,class_a,ESBL,0.0,0,
+KLUA-14,KLUA,class_a,ESBL,0.0,0,0.0
+KLUA-15,KLUA,class_a,ESBL,0.0,0,0.0
+KLUA-16,KLUA,class_a,ESBL,0.0,0,0.0
+KLUA-17,KLUA,class_a,ESBL,0.0,0,0.0
+KLUA-2,KLUA,class_a,ESBL,0.0,0,0.0
+KLUA-5,KLUA,class_a,ESBL,0.0,0,
+KLUA-6,KLUA,class_a,ESBL,0.0,0,
+KLUA-8,KLUA,class_a,ESBL,0.0,0,
+KLUA-9,KLUA,class_a,ESBL,0.0,0,
+KLUB-1,KLUB,class_a,ESBL,0.0,0,0.0
+KLUB-2,KLUB,class_a,ESBL,0.0,0,0.0
+KLUC-1,KLUC,class_a,ESBL,0.0,0,
+KLUC-2,KLUC,class_a,ESBL,0.0,0,
+KLUC-3,KLUC,class_a,ESBL,0.0,0,
+KLUC-4,KLUC,class_a,ESBL,0.0,0,
+KLUC-5,KLUC,class_a,ESBL,0.0,0,
+KLUC-6,KLUC,class_a,ESBL,0.0,0,
+KLUG-1,KLUG,class_a,ESBL,0.0,0,
+KLUG-2,KLUG,class_a,ESBL,0.0,0,
+KLUG-3,KLUG,class_a,ESBL,0.0,0,0.0
+KLUG-4,KLUG,class_a,ESBL,0.0,0,0.0
+KLUG-5,KLUG,class_a,ESBL,0.0,0,
+KLUY-1,KLUY,class_a,ESBL,0.0,0,
+KLUY-2,KLUY,class_a,ESBL,0.0,0,
+KLUY-3,KLUY,class_a,ESBL,0.0,0,
+KLUY-4,KLUY,class_a,ESBL,0.0,0,
+KLUY-5,KLUY,class_a,ESBL,0.0,0,
+KPC-10,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-100,KPC,class_a,Carbapenemase,1.0,1,
+KPC-101,KPC,class_a,Carbapenemase,1.0,1,
+KPC-102,KPC,class_a,Carbapenemase,1.0,1,
+KPC-103,KPC,class_a,Carbapenemase,1.0,1,
+KPC-104,KPC,class_a,Carbapenemase,1.0,1,
+KPC-105,KPC,class_a,Carbapenemase,1.0,1,
+KPC-106,KPC,class_a,Carbapenemase,1.0,1,
+KPC-107,KPC,class_a,Carbapenemase,1.0,1,
+KPC-108,KPC,class_a,Carbapenemase,1.0,1,
+KPC-109,KPC,class_a,Carbapenemase,1.0,1,
+KPC-11,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-112,KPC,class_a,Carbapenemase,1.0,1,
+KPC-113,KPC,class_a,Carbapenemase,1.0,1,
+KPC-114,KPC,class_a,Carbapenemase,1.0,1,
+KPC-116,KPC,class_a,Carbapenemase,1.0,1,
+KPC-117,KPC,class_a,Carbapenemase,1.0,1,
+KPC-118,KPC,class_a,Carbapenemase,1.0,1,
+KPC-119,KPC,class_a,Carbapenemase,1.0,1,
+KPC-12,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-120,KPC,class_a,Carbapenemase,1.0,1,
+KPC-121,KPC,class_a,Carbapenemase,1.0,1,
+KPC-122,KPC,class_a,Carbapenemase,1.0,1,
+KPC-123,KPC,class_a,Carbapenemase,1.0,1,
+KPC-124,KPC,class_a,Carbapenemase,1.0,1,
+KPC-125,KPC,class_a,Carbapenemase,1.0,1,
+KPC-126,KPC,class_a,Carbapenemase,1.0,1,
+KPC-127,KPC,class_a,Carbapenemase,1.0,1,
+KPC-128,KPC,class_a,Carbapenemase,1.0,1,
+KPC-13,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-130,KPC,class_a,Carbapenemase,1.0,1,
+KPC-131,KPC,class_a,Carbapenemase,1.0,1,
+KPC-133,KPC,class_a,Carbapenemase,1.0,1,
+KPC-136,KPC,class_a,Carbapenemase,1.0,1,
+KPC-138,KPC,class_a,ESBL,0.0,1,
+KPC-139,KPC,class_a,Carbapenemase,1.0,1,
+KPC-14,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-140,KPC,class_a,Carbapenemase,1.0,1,
+KPC-141,KPC,class_a,Carbapenemase,1.0,1,
+KPC-142,KPC,class_a,Carbapenemase,1.0,1,
+KPC-143,KPC,class_a,Carbapenemase,1.0,1,
+KPC-144,KPC,class_a,Carbapenemase,1.0,1,
+KPC-146,KPC,class_a,Carbapenemase,1.0,1,
+KPC-147,KPC,class_a,Carbapenemase,1.0,1,
+KPC-15,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-151,KPC,class_a,ESBL,0.0,1,
+KPC-153,KPC,class_a,ESBL,0.0,1,
+KPC-154,KPC,class_a,Carbapenemase,1.0,1,
+KPC-156,KPC,class_a,Carbapenemase,1.0,1,
+KPC-157,KPC,class_a,Carbapenemase,1.0,1,
+KPC-158,KPC,class_a,Carbapenemase,1.0,1,
+KPC-159,KPC,class_a,ESBL,0.0,1,
+KPC-16,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-160,KPC,class_a,Carbapenemase,1.0,1,
+KPC-161,KPC,class_a,Carbapenemase,1.0,1,
+KPC-162,KPC,class_a,Carbapenemase,1.0,1,
+KPC-163,KPC,class_a,Carbapenemase,1.0,1,
+KPC-164,KPC,class_a,Carbapenemase,1.0,1,
+KPC-165,KPC,class_a,Carbapenemase,1.0,1,
+KPC-166,KPC,class_a,Carbapenemase,1.0,1,
+KPC-168,KPC,class_a,Carbapenemase,1.0,1,
+KPC-17,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-170,KPC,class_a,Carbapenemase,1.0,1,
+KPC-176,KPC,class_a,Carbapenemase,1.0,1,
+KPC-18,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-180,KPC,class_a,Carbapenemase,1.0,1,
+KPC-181,KPC,class_a,Carbapenemase,1.0,1,
+KPC-182,KPC,class_a,Carbapenemase,1.0,1,
+KPC-183,KPC,class_a,Carbapenemase,1.0,1,
+KPC-184,KPC,class_a,Carbapenemase,1.0,1,
+KPC-185,KPC,class_a,ESBL,0.0,1,
+KPC-186,KPC,class_a,ESBL,0.0,1,
+KPC-189,KPC,class_a,ESBL,0.0,1,
+KPC-19,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-192,KPC,class_a,Carbapenemase,1.0,1,
+KPC-194,KPC,class_a,ESBL,0.0,1,
+KPC-195,KPC,class_a,Carbapenemase,1.0,1,
+KPC-196,KPC,class_a,Carbapenemase,1.0,1,
+KPC-197,KPC,class_a,ESBL,0.0,1,
+KPC-20,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-201,KPC,class_a,Carbapenemase,1.0,1,
+KPC-21,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-22,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-23,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-24,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-25,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-26,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-27,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-28,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-29,KPC,class_a,Carbapenemase,1.0,1,
+KPC-3,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-30,KPC,class_a,Carbapenemase,1.0,1,
+KPC-31,KPC,class_a,Carbapenemase,1.0,1,
+KPC-32,KPC,class_a,Carbapenemase,1.0,1,
+KPC-33,KPC,class_a,Carbapenemase,1.0,1,
+KPC-34,KPC,class_a,Carbapenemase,1.0,1,
+KPC-35,KPC,class_a,Carbapenemase,1.0,1,
+KPC-36,KPC,class_a,Carbapenemase,1.0,1,
+KPC-37,KPC,class_a,Carbapenemase,1.0,1,
+KPC-38,KPC,class_a,Carbapenemase,1.0,1,
+KPC-39,KPC,class_a,Carbapenemase,1.0,1,
+KPC-4,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-40,KPC,class_a,Carbapenemase,1.0,1,
+KPC-41,KPC,class_a,Carbapenemase,1.0,1,
+KPC-42,KPC,class_a,Carbapenemase,1.0,1,
+KPC-43,KPC,class_a,Carbapenemase,1.0,1,
+KPC-44,KPC,class_a,Carbapenemase,1.0,1,
+KPC-45,KPC,class_a,Carbapenemase,1.0,1,
+KPC-46,KPC,class_a,Carbapenemase,1.0,1,
+KPC-47,KPC,class_a,Carbapenemase,1.0,1,
+KPC-48,KPC,class_a,Carbapenemase,1.0,1,
+KPC-49,KPC,class_a,Carbapenemase,1.0,1,
+KPC-5,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-50,KPC,class_a,Carbapenemase,1.0,1,
+KPC-51,KPC,class_a,Carbapenemase,1.0,1,
+KPC-52,KPC,class_a,Carbapenemase,1.0,1,
+KPC-53,KPC,class_a,Carbapenemase,1.0,1,
+KPC-54,KPC,class_a,Carbapenemase,1.0,1,
+KPC-55,KPC,class_a,Carbapenemase,1.0,1,
+KPC-56,KPC,class_a,Carbapenemase,1.0,1,
+KPC-57,KPC,class_a,Carbapenemase,1.0,1,
+KPC-58,KPC,class_a,Carbapenemase,1.0,1,
+KPC-59,KPC,class_a,Carbapenemase,1.0,1,
+KPC-6,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-60,KPC,class_a,Carbapenemase,1.0,1,
+KPC-61,KPC,class_a,Carbapenemase,1.0,1,
+KPC-62,KPC,class_a,ESBL,0.0,1,
+KPC-63,KPC,class_a,ESBL,0.0,1,
+KPC-64,KPC,class_a,ESBL,0.0,1,
+KPC-65,KPC,class_a,ESBL,0.0,1,
+KPC-66,KPC,class_a,ESBL,0.0,1,
+KPC-7,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-72,KPC,class_a,ESBL,0.0,1,
+KPC-73,KPC,class_a,ESBL,0.0,1,
+KPC-74,KPC,class_a,Carbapenemase,1.0,1,
+KPC-75,KPC,class_a,Carbapenemase,1.0,1,
+KPC-78,KPC,class_a,Carbapenemase,1.0,1,
+KPC-8,KPC,class_a,Carbapenemase,1.0,1,1.0
+KPC-80,KPC,class_a,Carbapenemase,1.0,1,
+KPC-81,KPC,class_a,Carbapenemase,1.0,1,
+KPC-82,KPC,class_a,Carbapenemase,1.0,1,
+KPC-83,KPC,class_a,Carbapenemase,1.0,1,
+KPC-84,KPC,class_a,Carbapenemase,1.0,1,
+KPC-85,KPC,class_a,Carbapenemase,1.0,1,
+KPC-86,KPC,class_a,Carbapenemase,1.0,1,
+KPC-87,KPC,class_a,Carbapenemase,1.0,1,
+KPC-88,KPC,class_a,Carbapenemase,1.0,1,
+KPC-89,KPC,class_a,Carbapenemase,1.0,1,
+KPC-90,KPC,class_a,Carbapenemase,1.0,1,
+KPC-91,KPC,class_a,Carbapenemase,1.0,1,
+KPC-93,KPC,class_a,Carbapenemase,1.0,1,
+KPC-94,KPC,class_a,Carbapenemase,1.0,1,
+KPC-95,KPC,class_a,Carbapenemase,1.0,1,
+KPC-96,KPC,class_a,Carbapenemase,1.0,1,
+KPC-97,KPC,class_a,Carbapenemase,1.0,1,
+KPC-98,KPC,class_a,Carbapenemase,1.0,1,
+KPC-99,KPC,class_a,Carbapenemase,1.0,1,
+L2-1,L2,class_a,ESBL,0.0,0,0.0
+L2-2,L2,class_a,ESBL,0.0,0,
+L2-3,L2,class_a,ESBL,0.0,0,
+L2-E-10,L2-E,class_a,ESBL,0.0,0,
+LAP-1,LAP,class_a,broad spectrum,0.0,0,
+LEN-1,LEN,class_a,broad spectrum,0.0,0,
+LEN-10,LEN,class_a,broad spectrum,0.0,0,
+LEN-11,LEN,class_a,broad spectrum,0.0,0,
+LEN-12,LEN,class_a,broad spectrum,0.0,0,
+LEN-13,LEN,class_a,broad spectrum,0.0,0,
+LEN-15,LEN,class_a,broad spectrum,0.0,0,
+LEN-16,LEN,class_a,broad spectrum,0.0,0,
+LEN-18,LEN,class_a,broad spectrum,0.0,0,
+LEN-19,LEN,class_a,broad spectrum,0.0,0,
+LEN-2,LEN,class_a,broad spectrum,0.0,0,
+LEN-20,LEN,class_a,broad spectrum,0.0,0,
+LEN-21,LEN,class_a,broad spectrum,0.0,0,
+LEN-22,LEN,class_a,broad spectrum,0.0,0,
+LEN-23,LEN,class_a,broad spectrum,0.0,0,
+LEN-24,LEN,class_a,broad spectrum,0.0,0,
+LEN-25,LEN,class_a,broad spectrum,0.0,0,
+LEN-26,LEN,class_a,broad spectrum,0.0,0,
+LEN-27,LEN,class_a,broad spectrum,0.0,0,
+LEN-28,LEN,class_a,broad spectrum,0.0,0,
+LEN-31,LEN,class_a,broad spectrum,0.0,0,
+LEN-32,LEN,class_a,broad spectrum,0.0,0,
+LEN-33,LEN,class_a,broad spectrum,0.0,0,
+LEN-34,LEN,class_a,broad spectrum,0.0,0,
+LEN-35,LEN,class_a,broad spectrum,0.0,0,
+LEN-36,LEN,class_a,broad spectrum,0.0,0,
+LEN-37,LEN,class_a,broad spectrum,0.0,0,
+LEN-5,LEN,class_a,broad spectrum,0.0,0,
+LEN-7,LEN,class_a,broad spectrum,0.0,0,
+LEN-8,LEN,class_a,broad spectrum,0.0,0,
+LEN-9,LEN,class_a,broad spectrum,0.0,0,
+LEN-P5,LEN-P5,class_a,broad spectrum,0.0,0,
+LEN-P6,LEN-P6,class_a,broad spectrum,0.0,0,
+LUT-1,LUT,class_a,ESBL,0.0,0,
+LUT-2,LUT,class_a,broad spectrum,0.0,0,
+LUT-3,LUT,class_a,broad spectrum,0.0,0,
+LUT-4,LUT,class_a,broad spectrum,0.0,0,
+LUT-5,LUT,class_a,broad spectrum,0.0,0,
+LUT-6,LUT,class_a,broad spectrum,0.0,0,
+MFO-1,MFO,class_a,broad spectrum,0.0,0,
+MIN-1,MIN,class_a,broad spectrum,0.0,0,
+NmcA,NMCA,class_a,Carbapenemase,1.0,1,1.0
+OHIO-1,OHIO,class_a,ESBL,0.0,0,
+OIH-1,OIH,class_a,broad spectrum,0.0,0,
+OKP-A-1,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-10,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-11,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-12,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-13,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-14,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-15,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-16,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-17,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-19,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-2,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-21,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-3,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-4,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-5,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-6,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-7,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-8,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-A-9,OKP-A,class_a,broad spectrum,0.0,0,
+OKP-B-1,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-10,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-11,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-13,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-15,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-16,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-17,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-18,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-19,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-2,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-20,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-21,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-22,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-23,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-24,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-25,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-27,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-28,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-29,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-3,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-30,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-31,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-32,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-33,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-34,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-35,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-36,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-37,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-38,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-39,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-4,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-40,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-41,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-42,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-43,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-44,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-45,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-46,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-47,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-48,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-49,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-5,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-6,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-7,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-8,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-9,OKP-B,class_a,broad spectrum,0.0,0,
+OKP-B-P2,OKP-B-P2,class_a,broad spectrum,0.0,0,
+OKP-C-1,OKP-C,class_a,broad spectrum,0.0,0,
+OKP-D-1,OKP-D,class_a,broad spectrum,0.0,0,
+ORN-1,ORN,class_a,broad spectrum,0.0,0,0.0
+OXY-1-1,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-11,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-12,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-13,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-14,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-15,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-16,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-17,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-18,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-19,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-2,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-3,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-4,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-6,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-7,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-8,OXY-1,class_a,ESBL,0.0,0,
+OXY-1-9,OXY-1,class_a,ESBL,0.0,0,
+OXY-10-1,OXY-10,class_a,ESBL,0.0,0,
+OXY-11-1,OXY-11,class_a,ESBL,0.0,0,
+OXY-12-1,OXY-12,class_a,ESBL,0.0,0,
+OXY-12-2,OXY-12,class_a,ESBL,0.0,0,
+OXY-2-1,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-10,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-11,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-12,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-13,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-14,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-15,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-16,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-17,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-18,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-19,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-2,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-20,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-21,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-22,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-23,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-24,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-25,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-26,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-27,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-28,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-3,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-30,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-4,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-5,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-6,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-7,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-8,OXY-2,class_a,ESBL,0.0,0,
+OXY-2-9,OXY-2,class_a,ESBL,0.0,0,
+OXY-3-1,OXY-3,class_a,ESBL,0.0,0,
+OXY-3-2,OXY-3,class_a,ESBL,0.0,0,
+OXY-3-3,OXY-3,class_a,ESBL,0.0,0,
+OXY-4-1,OXY-4,class_a,ESBL,0.0,0,
+OXY-4-2,OXY-4,class_a,ESBL,0.0,0,
+OXY-4-3,OXY-4,class_a,ESBL,0.0,0,
+OXY-4-4,OXY-4,class_a,ESBL,0.0,0,
+OXY-4-5,OXY-4,class_a,ESBL,0.0,0,
+OXY-5-1,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-10,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-11,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-2,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-3,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-4,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-5,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-6,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-7,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-8,OXY-5,class_a,ESBL,0.0,0,
+OXY-5-9,OXY-5,class_a,ESBL,0.0,0,
+OXY-6-1,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-10,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-11,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-2,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-3,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-4,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-5,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-6,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-7,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-8,OXY-6,class_a,ESBL,0.0,0,
+OXY-6-9,OXY-6,class_a,ESBL,0.0,0,
+OXY-7-1,OXY-7,class_a,ESBL,0.0,0,
+OXY-8-1,OXY-8,class_a,ESBL,0.0,0,
+OXY-8-2,OXY-8,class_a,ESBL,0.0,0,
+OXY-8-3,OXY-8,class_a,ESBL,0.0,0,
+OXY-9-1,OXY-9,class_a,ESBL,0.0,0,
+PAD-1,PAD,class_a,Carbapenemase,1.0,0,
+PC1-1,PC1,class_a,narrow spectrum,0.0,0,0.0
+PER-1,PER,class_a,ESBL,0.0,0,0.0
+PER-10,PER,class_a,ESBL,0.0,0,
+PER-11,PER,class_a,ESBL,0.0,0,
+PER-12,PER,class_a,ESBL,0.0,0,
+PER-13,PER,class_a,ESBL,0.0,0,
+PER-14,PER,class_a,ESBL,0.0,0,
+PER-15,PER,class_a,ESBL,0.0,0,
+PER-16,PER,class_a,ESBL,0.0,0,
+PER-2,PER,class_a,ESBL,0.0,0,0.0
+PER-3,PER,class_a,ESBL,0.0,0,0.0
+PER-4,PER,class_a,ESBL,0.0,0,0.0
+PER-5,PER,class_a,ESBL,0.0,0,0.0
+PER-6,PER,class_a,ESBL,0.0,0,0.0
+PER-7,PER,class_a,ESBL,0.0,0,0.0
+PER-8,PER,class_a,ESBL,0.0,0,0.0
+PER-9,PER,class_a,ESBL,0.0,0,0.0
+PLA-1,PLA,class_a,broad spectrum,0.0,0,0.0
+PLA-2a,PLA-2A,class_a,broad spectrum,0.0,0,0.0
+PME-1,PME,class_a,ESBL,0.0,0,0.0
+PenA-1,PENA,class_a,Carbapenemase,1.0,0,
+PenB-1,PENB,class_a,broad spectrum,0.0,0,
+PenB-2,PENB,class_a,broad spectrum,0.0,0,
+PenB-3,PENB,class_a,broad spectrum,0.0,0,
+PenB-4,PENB,class_a,broad spectrum,0.0,0,
+PenE-1,PENE,class_a,broad spectrum,0.0,0,
+PenI-1,PENI,class_a,ESBL,0.0,0,
+PenJ-1,PENJ,class_a,ESBL,0.0,0,
+PenL-1,PENL,class_a,ESBL,0.0,0,
+PenL-2,PENL,class_a,ESBL,0.0,0,
+PenO-1,PENO,class_a,ESBL,0.0,0,
+RAA-1,RAA,class_a,ESBL,0.0,0,
+RAHN-1,RAHN,class_a,ESBL,0.0,0,
+RAHN-2,RAHN,class_a,ESBL,0.0,0,
+RAHN-3,RAHN,class_a,ESBL,0.0,0,
+RAHN-4,RAHN,class_a,ESBL,0.0,0,
+RAHN-5,RAHN,class_a,ESBL,0.0,0,
+RAHN-6,RAHN,class_a,ESBL,0.0,0,
+RASA-1,RASA,class_a,ESBL,0.0,0,
+REUT,REUT,class_a,broad spectrum,0.0,0,
+ROB-1,ROB,class_a,broad spectrum,0.0,0,
+SCO-1,SCO,class_a,broad spectrum,0.0,0,
+SDA-A-1,SDA-A,class_a,broad spectrum,0.0,0,
+SED-1,SED,class_a,broad spectrum,0.0,0,
+SFC-1,SFC,class_a,Carbapenemase,1.0,0,
+SFC-2,SFC,class_a,Carbapenemase,1.0,0,
+SFC-3,SFC,class_a,Carbapenemase,1.0,0,
+SGM-1,SGM,class_a,ESBL,0.0,0,
+SHV-1,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-102,SHV,class_a,ESBL,0.0,0,0.0
+SHV-104,SHV,class_a,ESBL,0.0,0,0.0
+SHV-105,SHV,class_a,ESBL,0.0,0,0.0
+SHV-106,SHV,class_a,ESBL,0.0,0,
+SHV-107,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-109,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-11,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-110,SHV,class_a,ESBL,0.0,0,
+SHV-115,SHV,class_a,ESBL,0.0,0,0.0
+SHV-12,SHV,class_a,ESBL,0.0,0,0.0
+SHV-128,SHV,class_a,ESBL,0.0,0,0.0
+SHV-129,SHV,class_a,ESBL,0.0,0,0.0
+SHV-13,SHV,class_a,ESBL,0.0,0,0.0
+SHV-134,SHV,class_a,ESBL,0.0,0,0.0
+SHV-14,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-141,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-145,SHV,class_a,ESBL,0.0,0,
+SHV-148,SHV,class_a,ESBL,0.0,0,
+SHV-15,SHV,class_a,ESBL,0.0,0,0.0
+SHV-16,SHV,class_a,ESBL,0.0,0,0.0
+SHV-164,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-171,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-18,SHV,class_a,ESBL,0.0,0,0.0
+SHV-183,SHV,class_a,ESBL,0.0,0,
+SHV-2,SHV,class_a,ESBL,0.0,0,0.0
+SHV-229,SHV,class_a,broad spectrum,0.0,0,
+SHV-24,SHV,class_a,ESBL,0.0,0,0.0
+SHV-25,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-26,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-27,SHV,class_a,ESBL,0.0,0,0.0
+SHV-2a,SHV-2A,class_a,ESBL,0.0,0,0.0
+SHV-3,SHV,class_a,ESBL,0.0,0,0.0
+SHV-30,SHV,class_a,ESBL,0.0,0,0.0
+SHV-31,SHV,class_a,ESBL,0.0,0,0.0
+SHV-32,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-33,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-34,SHV,class_a,ESBL,0.0,0,0.0
+SHV-38,SHV,class_a,Carbapenemase,1.0,0,0.0
+SHV-40,SHV,class_a,ESBL,0.0,0,0.0
+SHV-41,SHV,class_a,ESBL,0.0,0,0.0
+SHV-42,SHV,class_a,ESBL,0.0,0,0.0
+SHV-43,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-44,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-45,SHV,class_a,ESBL,0.0,0,0.0
+SHV-46,SHV,class_a,ESBL,0.0,0,0.0
+SHV-48,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-49,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-5,SHV,class_a,ESBL,0.0,0,0.0
+SHV-55,SHV,class_a,ESBL,0.0,0,0.0
+SHV-56,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-57,SHV,class_a,ESBL,0.0,0,0.0
+SHV-60,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-61,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-62,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-64,SHV,class_a,ESBL,0.0,0,0.0
+SHV-65,SHV,class_a,ESBL,0.0,0,
+SHV-66,SHV,class_a,ESBL,0.0,0,0.0
+SHV-67,SHV,class_a,ESBL,0.0,0,
+SHV-69,SHV,class_a,ESBL,0.0,0,
+SHV-7,SHV,class_a,ESBL,0.0,0,0.0
+SHV-70,SHV,class_a,ESBL,0.0,0,0.0
+SHV-71,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-72,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-73,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-74,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-75,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-76,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-77,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-78,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-79,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-8,SHV,class_a,ESBL,0.0,0,0.0
+SHV-80,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-81,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-82,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-85,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-86,SHV,class_a,ESBL,0.0,0,0.0
+SHV-89,SHV,class_a,broad spectrum,0.0,0,0.0
+SHV-98,SHV,class_a,ESBL,0.0,0,0.0
+SHV-99,SHV,class_a,ESBL,0.0,0,0.0
+SME-1,SME,class_a,Carbapenemase,1.0,1,1.0
+SME-2,SME,class_a,Carbapenemase,1.0,1,1.0
+SME-3,SME,class_a,Carbapenemase,1.0,1,1.0
+SME-4,SME,class_a,Carbapenemase,1.0,1,1.0
+SME-5,SME,class_a,Carbapenemase,1.0,1,1.0
+SMO-1,SMO,class_a,ESBL,0.0,0,
+SegacoprA-1,SEGACOPRA,class_a,broad spectrum,0.0,0,
+TEM-1,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-10,TEM,class_a,ESBL,0.0,0,0.0
+TEM-101,TEM,class_a,ESBL,0.0,0,0.0
+TEM-102,TEM,class_a,ESBL,0.0,0,0.0
+TEM-103,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-106,TEM,class_a,ESBL,0.0,0,0.0
+TEM-107,TEM,class_a,ESBL,0.0,0,0.0
+TEM-109,TEM,class_a,ESBL,0.0,0,0.0
+TEM-11,TEM,class_a,ESBL,0.0,0,0.0
+TEM-110,TEM,class_a,broad spectrum,0.0,0,
+TEM-112,TEM,class_a,ESBL,0.0,0,0.0
+TEM-113,TEM,class_a,ESBL,0.0,0,0.0
+TEM-114,TEM,class_a,ESBL,0.0,0,0.0
+TEM-115,TEM,class_a,ESBL,0.0,0,0.0
+TEM-116,TEM,class_a,ESBL,0.0,0,0.0
+TEM-12,TEM,class_a,ESBL,0.0,0,0.0
+TEM-120,TEM,class_a,ESBL,0.0,0,0.0
+TEM-121,TEM,class_a,ESBL,0.0,0,0.0
+TEM-122,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-123,TEM,class_a,ESBL,0.0,0,0.0
+TEM-124,TEM,class_a,ESBL,0.0,0,0.0
+TEM-125,TEM,class_a,ESBL,0.0,0,0.0
+TEM-126,TEM,class_a,ESBL,0.0,0,0.0
+TEM-127,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-128,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-129,TEM,class_a,ESBL,0.0,0,0.0
+TEM-13,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-130,TEM,class_a,ESBL,0.0,0,0.0
+TEM-131,TEM,class_a,ESBL,0.0,0,0.0
+TEM-132,TEM,class_a,ESBL,0.0,0,0.0
+TEM-133,TEM,class_a,ESBL,0.0,0,0.0
+TEM-134,TEM,class_a,ESBL,0.0,0,0.0
+TEM-135,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-136,TEM,class_a,ESBL,0.0,0,0.0
+TEM-137,TEM,class_a,ESBL,0.0,0,0.0
+TEM-138,TEM,class_a,ESBL,0.0,0,0.0
+TEM-139,TEM,class_a,ESBL,0.0,0,0.0
+TEM-141,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-143,TEM,class_a,ESBL,0.0,0,0.0
+TEM-144,TEM,class_a,ESBL,0.0,0,0.0
+TEM-145,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-147,TEM,class_a,ESBL,0.0,0,0.0
+TEM-149,TEM,class_a,ESBL,0.0,0,0.0
+TEM-15,TEM,class_a,ESBL,0.0,0,0.0
+TEM-151,TEM,class_a,ESBL,0.0,0,0.0
+TEM-152,TEM,class_a,ESBL,0.0,0,0.0
+TEM-153,TEM,class_a,ESBL,0.0,0,0.0
+TEM-154,TEM,class_a,ESBL,0.0,0,0.0
+TEM-155,TEM,class_a,ESBL,0.0,0,0.0
+TEM-157,TEM,class_a,ESBL,0.0,0,0.0
+TEM-158,TEM,class_a,ESBL,0.0,0,0.0
+TEM-159,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-16,TEM,class_a,ESBL,0.0,0,0.0
+TEM-160,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-163,TEM,class_a,broad spectrum,0.0,0,
+TEM-164,TEM,class_a,ESBL,0.0,0,0.0
+TEM-167,TEM,class_a,ESBL,0.0,0,0.0
+TEM-168,TEM,class_a,ESBL,0.0,0,
+TEM-169,TEM,class_a,ESBL,0.0,0,0.0
+TEM-17,TEM,class_a,ESBL,0.0,0,0.0
+TEM-177,TEM,class_a,ESBL,0.0,0,0.0
+TEM-178,TEM,class_a,ESBL,0.0,0,0.0
+TEM-18,TEM,class_a,ESBL,0.0,0,0.0
+TEM-182,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-183,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-184,TEM,class_a,ESBL,0.0,0,0.0
+TEM-185,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-186,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-187,TEM,class_a,ESBL,0.0,0,0.0
+TEM-188,TEM,class_a,ESBL,0.0,0,0.0
+TEM-19,TEM,class_a,ESBL,0.0,0,0.0
+TEM-197,TEM,class_a,ESBL,0.0,0,0.0
+TEM-2,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-20,TEM,class_a,ESBL,0.0,0,0.0
+TEM-204,TEM,class_a,ESBL,0.0,0,0.0
+TEM-206,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-207,TEM,class_a,ESBL,0.0,0,0.0
+TEM-21,TEM,class_a,ESBL,0.0,0,0.0
+TEM-211,TEM,class_a,ESBL,0.0,0,0.0
+TEM-22,TEM,class_a,ESBL,0.0,0,0.0
+TEM-236,TEM,class_a,ESBL,0.0,0,
+TEM-24,TEM,class_a,ESBL,0.0,0,0.0
+TEM-25,TEM,class_a,ESBL,0.0,0,0.0
+TEM-26,TEM,class_a,ESBL,0.0,0,0.0
+TEM-27,TEM,class_a,ESBL,0.0,0,0.0
+TEM-28,TEM,class_a,ESBL,0.0,0,0.0
+TEM-29,TEM,class_a,ESBL,0.0,0,0.0
+TEM-3,TEM,class_a,ESBL,0.0,0,0.0
+TEM-30,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-31,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-32,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-33,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-34,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-35,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-36,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-37,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-38,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-39,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-4,TEM,class_a,ESBL,0.0,0,0.0
+TEM-40,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-43,TEM,class_a,ESBL,0.0,0,0.0
+TEM-44,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-45,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-46,TEM,class_a,ESBL,0.0,0,0.0
+TEM-47,TEM,class_a,ESBL,0.0,0,0.0
+TEM-48,TEM,class_a,ESBL,0.0,0,0.0
+TEM-49,TEM,class_a,ESBL,0.0,0,0.0
+TEM-5,TEM,class_a,ESBL,0.0,0,0.0
+TEM-50,TEM,class_a,ESBL + IRT,0.0,0,0.0
+TEM-51,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-52,TEM,class_a,ESBL,0.0,0,0.0
+TEM-53,TEM,class_a,ESBL,0.0,0,0.0
+TEM-54,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-55,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-57,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-58,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-6,TEM,class_a,ESBL,0.0,0,0.0
+TEM-60,TEM,class_a,ESBL,0.0,0,0.0
+TEM-61,TEM,class_a,ESBL,0.0,0,0.0
+TEM-63,TEM,class_a,ESBL,0.0,0,0.0
+TEM-65,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-66,TEM,class_a,ESBL,0.0,0,0.0
+TEM-67,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-68,TEM,class_a,ESBL,0.0,0,0.0
+TEM-7,TEM,class_a,ESBL,0.0,0,0.0
+TEM-71,TEM,class_a,ESBL,0.0,0,0.0
+TEM-72,TEM,class_a,ESBL,0.0,0,0.0
+TEM-73,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-74,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-76,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-77,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-78,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-79,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-8,TEM,class_a,ESBL,0.0,0,0.0
+TEM-80,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-81,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-82,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-83,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-84,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-85,TEM,class_a,ESBL,0.0,0,0.0
+TEM-86,TEM,class_a,ESBL,0.0,0,0.0
+TEM-87,TEM,class_a,ESBL,0.0,0,0.0
+TEM-88,TEM,class_a,ESBL,0.0,0,0.0
+TEM-9,TEM,class_a,ESBL,0.0,0,0.0
+TEM-90,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-91,TEM,class_a,ESBL,0.0,0,0.0
+TEM-92,TEM,class_a,ESBL,0.0,0,0.0
+TEM-93,TEM,class_a,ESBL,0.0,0,0.0
+TEM-94,TEM,class_a,ESBL,0.0,0,0.0
+TEM-95,TEM,class_a,broad spectrum,0.0,0,0.0
+TEM-P114,TEM-P114,class_a,broad spectrum,0.0,0,0.0
+TEM-P116,TEM-P116,class_a,ESBL,0.0,0,0.0
+TEM-P117,TEM-P117,class_a,ESBL,0.0,0,0.0
+TEM-P118,TEM-P118,class_a,ESBL,0.0,0,0.0
+TEM-P120,TEM-P120,class_a,ESBL + IRT,0.0,0,0.0
+TLA-1,TLA,class_a,ESBL,0.0,0,
+TLA-3,TLA,class_a,ESBL,0.0,0,
+TLA2-1,TLA2,class_a,ESBL,0.0,0,
+VCC-1,VCC,class_a,Carbapenemase,1.0,0,
+VDA-A-1,VDA-A,class_a,broad spectrum,0.0,0,
+VDA-H-1,VDA-H,class_a,broad spectrum,0.0,0,
+VDA-H-2,VDA-H,class_a,broad spectrum,0.0,0,
+VEB-1,VEB,class_a,ESBL,0.0,0,0.0
+VEB-10,VEB,class_a,ESBL,0.0,0,0.0
+VEB-11,VEB,class_a,ESBL,0.0,0,0.0
+VEB-12,VEB,class_a,ESBL,0.0,0,0.0
+VEB-13,VEB,class_a,ESBL,0.0,0,0.0
+VEB-14,VEB,class_a,ESBL,0.0,0,0.0
+VEB-15,VEB,class_a,ESBL,0.0,0,0.0
+VEB-16,VEB,class_a,ESBL,0.0,0,0.0
+VEB-17,VEB,class_a,ESBL,0.0,0,0.0
+VEB-18,VEB,class_a,ESBL,0.0,0,
+VEB-19,VEB,class_a,ESBL,0.0,0,
+VEB-2,VEB,class_a,ESBL,0.0,0,0.0
+VEB-20,VEB,class_a,ESBL,0.0,0,
+VEB-21,VEB,class_a,ESBL,0.0,0,
+VEB-22,VEB,class_a,ESBL,0.0,0,
+VEB-23,VEB,class_a,ESBL,0.0,0,
+VEB-24,VEB,class_a,ESBL,0.0,0,
+VEB-25,VEB,class_a,ESBL,0.0,0,
+VEB-26,VEB,class_a,ESBL,0.0,0,
+VEB-27,VEB,class_a,ESBL,0.0,0,
+VEB-28,VEB,class_a,ESBL,0.0,0,
+VEB-29,VEB,class_a,ESBL,0.0,0,
+VEB-3,VEB,class_a,ESBL,0.0,0,0.0
+VEB-30,VEB,class_a,ESBL,0.0,0,
+VEB-31,VEB,class_a,ESBL,0.0,0,
+VEB-4,VEB,class_a,ESBL,0.0,0,0.0
+VEB-5,VEB,class_a,ESBL,0.0,0,0.0
+VEB-6,VEB,class_a,ESBL,0.0,0,0.0
+VEB-7,VEB,class_a,ESBL,0.0,0,0.0
+VEB-8,VEB,class_a,ESBL,0.0,0,0.0
+VEB-9,VEB,class_a,ESBL,0.0,0,0.0
+ADC-114,ADC,class_c,ESBL,0.0,0,
+ADC-115,ADC,class_c,ESBL,0.0,0,
+ADC-117,ADC,class_c,ESBL,0.0,0,
+ADC-130,ADC,class_c,ESBL,0.0,0,
+ADC-132,ADC,class_c,ESBL,0.0,0,
+ADC-135,ADC,class_c,ESBL,0.0,0,
+ADC-140,ADC,class_c,ESBL,0.0,0,
+ADC-150,ADC,class_c,ESBL,0.0,0,
+ADC-182,ADC,class_c,ESBL,0.0,0,
+ADC-186,ADC,class_c,ESBL,0.0,0,
+ADC-191,ADC,class_c,ESBL,0.0,0,
+ADC-196,ADC,class_c,ESBL,0.0,0,
+ADC-222,ADC,class_c,ESBL,0.0,0,
+ADC-226,ADC,class_c,ESBL,0.0,0,
+ADC-235,ADC,class_c,ESBL,0.0,0,
+ADC-236,ADC,class_c,ESBL,0.0,0,
+ADC-238,ADC,class_c,ESBL,0.0,0,
+ADC-239,ADC,class_c,ESBL,0.0,0,
+ADC-240,ADC,class_c,ESBL,0.0,0,
+ADC-241,ADC,class_c,ESBL,0.0,0,
+ADC-242,ADC,class_c,ESBL,0.0,0,
+ADC-243,ADC,class_c,ESBL,0.0,0,
+ADC-244,ADC,class_c,ESBL,0.0,0,
+ADC-245,ADC,class_c,ESBL,0.0,0,
+ADC-246,ADC,class_c,ESBL,0.0,0,
+ADC-247,ADC,class_c,ESBL,0.0,0,
+ADC-248,ADC,class_c,ESBL,0.0,0,
+ADC-249,ADC,class_c,ESBL,0.0,0,
+ADC-252,ADC,class_c,ESBL,0.0,0,
+ADC-255,ADC,class_c,ESBL,0.0,0,
+ADC-256,ADC,class_c,ESBL,0.0,0,
+ADC-257,ADC,class_c,ESBL,0.0,0,
+ADC-258,ADC,class_c,ESBL,0.0,0,
+ADC-259,ADC,class_c,ESBL,0.0,0,
+ADC-262,ADC,class_c,ESBL,0.0,0,
+ADC-263,ADC,class_c,ESBL,0.0,0,
+ADC-264,ADC,class_c,ESBL,0.0,0,
+ADC-266,ADC,class_c,ESBL,0.0,0,
+ADC-267,ADC,class_c,ESBL,0.0,0,
+ADC-268,ADC,class_c,ESBL,0.0,0,
+ADC-269,ADC,class_c,ESBL,0.0,0,
+ADC-270,ADC,class_c,ESBL,0.0,0,
+ADC-271,ADC,class_c,ESBL,0.0,0,
+ADC-272,ADC,class_c,ESBL,0.0,0,
+ADC-273,ADC,class_c,ESBL,0.0,0,
+ADC-274,ADC,class_c,ESBL,0.0,0,
+ADC-275,ADC,class_c,ESBL,0.0,0,
+ADC-276,ADC,class_c,ESBL,0.0,0,
+ADC-277,ADC,class_c,ESBL,0.0,0,
+ADC-278,ADC,class_c,ESBL,0.0,0,
+ADC-279,ADC,class_c,ESBL,0.0,0,
+ADC-280,ADC,class_c,ESBL,0.0,0,
+ADC-281,ADC,class_c,ESBL,0.0,0,
+ADC-282,ADC,class_c,ESBL,0.0,0,
+ADC-283,ADC,class_c,ESBL,0.0,0,
+ADC-284,ADC,class_c,ESBL,0.0,0,
+ADC-285,ADC,class_c,ESBL,0.0,0,
+ADC-286,ADC,class_c,ESBL,0.0,0,
+ADC-287,ADC,class_c,ESBL,0.0,0,
+ADC-288,ADC,class_c,ESBL,0.0,0,
+ADC-289,ADC,class_c,ESBL,0.0,0,
+ADC-290,ADC,class_c,ESBL,0.0,0,
+ADC-291,ADC,class_c,ESBL,0.0,0,
+ADC-292,ADC,class_c,ESBL,0.0,0,
+ADC-293,ADC,class_c,ESBL,0.0,0,
+ADC-294,ADC,class_c,ESBL,0.0,0,
+ADC-295,ADC,class_c,ESBL,0.0,0,
+ADC-302,ADC,class_c,ESBL,0.0,0,
+ADC-303,ADC,class_c,ESBL,0.0,0,
+ADC-304,ADC,class_c,ESBL,0.0,0,
+ADC-305,ADC,class_c,ESBL,0.0,0,
+ADC-306,ADC,class_c,ESBL,0.0,0,
+ADC-307,ADC,class_c,ESBL,0.0,0,
+ADC-308,ADC,class_c,ESBL,0.0,0,
+ADC-309,ADC,class_c,ESBL,0.0,0,
+ADC-310,ADC,class_c,ESBL,0.0,0,
+ADC-311,ADC,class_c,ESBL,0.0,0,
+ADC-312,ADC,class_c,ESBL,0.0,0,
+ADC-313,ADC,class_c,ESBL,0.0,0,
+ADC-314,ADC,class_c,ESBL,0.0,0,
+ADC-315,ADC,class_c,ESBL,0.0,0,
+ADC-316,ADC,class_c,ESBL,0.0,0,
+ADC-317,ADC,class_c,ESBL,0.0,0,
+ADC-318,ADC,class_c,ESBL,0.0,0,
+ADC-319,ADC,class_c,ESBL,0.0,0,
+ADC-320,ADC,class_c,ESBL,0.0,0,
+ADC-321,ADC,class_c,ESBL,0.0,0,
+ADC-322,ADC,class_c,ESBL,0.0,0,
+ADC-323,ADC,class_c,ESBL,0.0,0,
+ADC-324,ADC,class_c,ESBL,0.0,0,
+ADC-325,ADC,class_c,ESBL,0.0,0,
+ADC-326,ADC,class_c,ESBL,0.0,0,
+ADC-327,ADC,class_c,ESBL,0.0,0,
+ADC-328,ADC,class_c,ESBL,0.0,0,
+ADC-329,ADC,class_c,ESBL,0.0,0,
+ADC-33,ADC,class_c,ESBL,0.0,0,
+ADC-330,ADC,class_c,ESBL,0.0,0,
+ADC-331,ADC,class_c,ESBL,0.0,0,
+ADC-332,ADC,class_c,ESBL,0.0,0,
+ADC-333,ADC,class_c,ESBL,0.0,0,
+ADC-334,ADC,class_c,ESBL,0.0,0,
+ADC-335,ADC,class_c,ESBL,0.0,0,
+ADC-336,ADC,class_c,ESBL,0.0,0,
+ADC-337,ADC,class_c,ESBL,0.0,0,
+ADC-338,ADC,class_c,ESBL,0.0,0,
+ADC-339,ADC,class_c,ESBL,0.0,0,
+ADC-340,ADC,class_c,ESBL,0.0,0,
+ADC-341,ADC,class_c,ESBL,0.0,0,
+ADC-342,ADC,class_c,ESBL,0.0,0,
+ADC-343,ADC,class_c,ESBL,0.0,0,
+MOX-16,MOX,class_c,ESBL,0.0,0,
+MOX-18,MOX,class_c,ESBL,0.0,0,
+MOX-19,MOX,class_c,ESBL,0.0,0,
+MOX-20,MOX,class_c,ESBL,0.0,0,
+MOX-21,MOX,class_c,ESBL,0.0,0,
+MOX-22,MOX,class_c,ESBL,0.0,0,
+MOX-23,MOX,class_c,ESBL,0.0,0,
+MOX-24,MOX,class_c,ESBL,0.0,0,
+MOX-25,MOX,class_c,ESBL,0.0,0,
+OCH-10,OCH,class_c,ESBL,0.0,0,
+OCH-11,OCH,class_c,ESBL,0.0,0,
+OCH-12,OCH,class_c,ESBL,0.0,0,
+OCH-13,OCH,class_c,ESBL,0.0,0,
+OCH-14,OCH,class_c,ESBL,0.0,0,
+OCH-15,OCH,class_c,ESBL,0.0,0,
+OXA-10,OXA,class_d,narrow spectrum,0.0,0,0.0
+OXA-100,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1000,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1001,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1002,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1003,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1005,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1007,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1008,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1009,OXA,class_d,Carbapenemase,1.0,0,
+OXA-101,OXA,class_d,narrow spectrum,0.0,0,
+OXA-1010,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1013,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1016,OXA,class_d,Carbapenemase,1.0,1,
+OXA-103,OXA,class_d,Carbapenemase,1.0,1,
+OXA-1036,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1038,OXA,class_d,Carbapenemase,1.0,1,
+OXA-1039,OXA,class_d,Carbapenemase,1.0,1,
+OXA-104,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1040,OXA,class_d,Carbapenemase,1.0,1,
+OXA-1041,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1044,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1045,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1047,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1048,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1050,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1051,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1052,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1056,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1057,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1058,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1059,OXA,class_d,Carbapenemase,1.0,0,
+OXA-106,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1060,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1061,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1062,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1063,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1064,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1065,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1066,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1067,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1068,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1069,OXA,class_d,Carbapenemase,1.0,0,
+OXA-107,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1070,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1071,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1072,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1073,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1074,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1075,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1076,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1077,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1078,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1079,OXA,class_d,Carbapenemase,1.0,0,
+OXA-108,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1080,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1081,OXA,class_d,Carbapenemase,1.0,1,
+OXA-109,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1092,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1093,OXA,class_d,Carbapenemase,1.0,0,
+OXA-11,OXA,class_d,ESBL,0.0,0,0.0
+OXA-110,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1109,OXA,class_d,Carbapenemase,1.0,0,
+OXA-111,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1110,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1111,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1112,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1113,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1114,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1115,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1116,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1117,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1118,OXA,class_d,Carbapenemase,1.0,0,
+OXA-112,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1121,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1122,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1123,OXA,class_d,Carbapenemase,1.0,0,
+OXA-113,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1137,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1138,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1139,OXA,class_d,Carbapenemase,1.0,1,
+OXA-1144,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1145,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1149,OXA,class_d,Carbapenemase,1.0,0,
+OXA-115,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1150,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1151,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1152,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1164,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1165,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1166,OXA,class_d,Carbapenemase,1.0,0,
+OXA-117,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1176,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1178,OXA,class_d,Carbapenemase,1.0,1,
+OXA-1182,OXA,class_d,Carbapenemase,1.0,1,
+OXA-1185,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1186,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1189,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1190,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1191,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1192,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1193,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1194,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1195,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1196,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1197,OXA,class_d,Carbapenemase,1.0,0,
+OXA-120,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-1208,OXA,class_d,Carbapenemase,1.0,0,
+OXA-121,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1214,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1215,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1216,OXA,class_d,Carbapenemase,1.0,1,
+OXA-1217,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1218,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1219,OXA,class_d,Carbapenemase,1.0,0,
+OXA-122,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1220,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1222,OXA,class_d,Carbapenemase,1.0,0,
+OXA-1223,OXA,class_d,Carbapenemase,1.0,1,
+OXA-123,OXA,class_d,Carbapenemase,1.0,0,
+OXA-124,OXA,class_d,Carbapenemase,1.0,0,
+OXA-125,OXA,class_d,Carbapenemase,1.0,0,
+OXA-126,OXA,class_d,Carbapenemase,1.0,0,
+OXA-127,OXA,class_d,Carbapenemase,1.0,0,
+OXA-128,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-130,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-131,OXA,class_d,Carbapenemase,1.0,0,
+OXA-132,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-133,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-134,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-138,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-139,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-14,OXA,class_d,ESBL,0.0,0,0.0
+OXA-141,OXA,class_d,ESBL,0.0,0,0.0
+OXA-142,OXA,class_d,ESBL,0.0,0,0.0
+OXA-143,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-144,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-145,OXA,class_d,ESBL,0.0,0,0.0
+OXA-146,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-147,OXA,class_d,ESBL,0.0,0,0.0
+OXA-148,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-149,OXA,class_d,Carbapenemase,1.0,0,
+OXA-15,OXA,class_d,ESBL,0.0,0,0.0
+OXA-150,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-151,OXA,class_d,Carbapenemase,1.0,0,
+OXA-152,OXA,class_d,Carbapenemase,1.0,0,
+OXA-153,OXA,class_d,Carbapenemase,1.0,0,
+OXA-154,OXA,class_d,Carbapenemase,1.0,0,
+OXA-155,OXA,class_d,Carbapenemase,1.0,0,
+OXA-156,OXA,class_d,Carbapenemase,1.0,0,
+OXA-157,OXA,class_d,Carbapenemase,1.0,0,
+OXA-158,OXA,class_d,Carbapenemase,1.0,0,
+OXA-159,OXA,class_d,Carbapenemase,1.0,0,
+OXA-160,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-161,OXA,class_d,ESBL,0.0,0,0.0
+OXA-162,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-164,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-165,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-166,OXA,class_d,Carbapenemase,1.0,1,
+OXA-167,OXA,class_d,Carbapenemase,1.0,1,
+OXA-168,OXA,class_d,Carbapenemase,1.0,1,
+OXA-169,OXA,class_d,Carbapenemase,1.0,1,
+OXA-17,OXA,class_d,ESBL,0.0,0,0.0
+OXA-170,OXA,class_d,Carbapenemase,1.0,1,
+OXA-171,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-172,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-173,OXA,class_d,Carbapenemase,1.0,0,
+OXA-174,OXA,class_d,Carbapenemase,1.0,0,
+OXA-175,OXA,class_d,Carbapenemase,1.0,0,
+OXA-176,OXA,class_d,Carbapenemase,1.0,0,
+OXA-177,OXA,class_d,Carbapenemase,1.0,0,
+OXA-178,OXA,class_d,Carbapenemase,1.0,0,
+OXA-179,OXA,class_d,Carbapenemase,1.0,0,
+OXA-18,OXA,class_d,ESBL,0.0,0,0.0
+OXA-180,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-182,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-183,OXA,class_d,ESBL,0.0,0,
+OXA-19,OXA,class_d,ESBL,0.0,0,0.0
+OXA-194,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-195,OXA,class_d,Carbapenemase,1.0,0,
+OXA-196,OXA,class_d,Carbapenemase,1.0,0,
+OXA-197,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-198,OXA,class_d,Carbapenemase,1.0,0,
+OXA-199,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-200,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-201,OXA,class_d,Carbapenemase,1.0,0,
+OXA-202,OXA,class_d,Carbapenemase,1.0,0,
+OXA-203,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-204,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-206,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-207,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-208,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-210,OXA,class_d,ESBL,0.0,0,
+OXA-211,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-212,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-213,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-214,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-215,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-216,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-217,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-219,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-223,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-225,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-226,OXA,class_d,ESBL,0.0,0,0.0
+OXA-228,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-229,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-23,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-230,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-231,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-233,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-234,OXA,class_d,Carbapenemase,1.0,0,
+OXA-235,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-236,OXA,class_d,Carbapenemase,1.0,0,
+OXA-237,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-239,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-240,OXA,class_d,ESBL,0.0,0,
+OXA-241,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-242,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-244,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-245,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-247,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-248,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-249,OXA,class_d,Carbapenemase,1.0,0,
+OXA-25,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-250,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-253,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-254,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-255,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-257,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-259,OXA,class_d,Carbapenemase,1.0,0,
+OXA-26,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-260,OXA,class_d,Carbapenemase,1.0,0,
+OXA-261,OXA,class_d,Carbapenemase,1.0,0,
+OXA-262,OXA,class_d,Carbapenemase,1.0,0,
+OXA-263,OXA,class_d,Carbapenemase,1.0,0,
+OXA-264,OXA,class_d,Carbapenemase,1.0,0,
+OXA-265,OXA,class_d,Carbapenemase,1.0,0,
+OXA-267,OXA,class_d,Carbapenemase,1.0,0,
+OXA-268,OXA,class_d,Carbapenemase,1.0,0,
+OXA-269,OXA,class_d,Carbapenemase,1.0,0,
+OXA-27,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-270,OXA,class_d,Carbapenemase,1.0,0,
+OXA-271,OXA,class_d,Carbapenemase,1.0,0,
+OXA-272,OXA,class_d,Carbapenemase,1.0,0,
+OXA-273,OXA,class_d,Carbapenemase,1.0,0,
+OXA-274,OXA,class_d,Carbapenemase,1.0,0,
+OXA-275,OXA,class_d,Carbapenemase,1.0,0,
+OXA-276,OXA,class_d,Carbapenemase,1.0,0,
+OXA-277,OXA,class_d,Carbapenemase,1.0,0,
+OXA-278,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-28,OXA,class_d,ESBL,0.0,0,0.0
+OXA-280,OXA,class_d,Carbapenemase,1.0,0,
+OXA-281,OXA,class_d,Carbapenemase,1.0,0,
+OXA-282,OXA,class_d,Carbapenemase,1.0,0,
+OXA-283,OXA,class_d,Carbapenemase,1.0,0,
+OXA-284,OXA,class_d,Carbapenemase,1.0,0,
+OXA-285,OXA,class_d,Carbapenemase,1.0,0,
+OXA-286,OXA,class_d,Carbapenemase,1.0,0,
+OXA-287,OXA,class_d,Carbapenemase,1.0,0,
+OXA-288,OXA,class_d,Carbapenemase,1.0,0,
+OXA-291,OXA,class_d,Carbapenemase,1.0,0,
+OXA-292,OXA,class_d,Carbapenemase,1.0,0,
+OXA-293,OXA,class_d,Carbapenemase,1.0,0,
+OXA-300,OXA,class_d,Carbapenemase,1.0,0,
+OXA-301,OXA,class_d,Carbapenemase,1.0,0,
+OXA-302,OXA,class_d,Carbapenemase,1.0,0,
+OXA-303,OXA,class_d,Carbapenemase,1.0,0,
+OXA-304,OXA,class_d,Carbapenemase,1.0,0,
+OXA-305,OXA,class_d,Carbapenemase,1.0,0,
+OXA-306,OXA,class_d,Carbapenemase,1.0,0,
+OXA-307,OXA,class_d,Carbapenemase,1.0,0,
+OXA-309,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-31,OXA,class_d,ESBL,0.0,0,0.0
+OXA-312,OXA,class_d,Carbapenemase,1.0,0,
+OXA-313,OXA,class_d,Carbapenemase,1.0,0,
+OXA-314,OXA,class_d,Carbapenemase,1.0,0,
+OXA-315,OXA,class_d,Carbapenemase,1.0,0,
+OXA-316,OXA,class_d,Carbapenemase,1.0,0,
+OXA-317,OXA,class_d,Carbapenemase,1.0,0,
+OXA-322,OXA,class_d,Carbapenemase,1.0,0,
+OXA-323,OXA,class_d,Carbapenemase,1.0,0,
+OXA-324,OXA,class_d,Carbapenemase,1.0,0,
+OXA-325,OXA,class_d,Carbapenemase,1.0,0,
+OXA-326,OXA,class_d,Carbapenemase,1.0,0,
+OXA-327,OXA,class_d,Carbapenemase,1.0,0,
+OXA-328,OXA,class_d,Carbapenemase,1.0,0,
+OXA-329,OXA,class_d,Carbapenemase,1.0,0,
+OXA-330,OXA,class_d,Carbapenemase,1.0,0,
+OXA-331,OXA,class_d,Carbapenemase,1.0,0,
+OXA-332,OXA,class_d,Carbapenemase,1.0,0,
+OXA-333,OXA,class_d,Carbapenemase,1.0,0,
+OXA-334,OXA,class_d,Carbapenemase,1.0,0,
+OXA-335,OXA,class_d,Carbapenemase,1.0,0,
+OXA-336,OXA,class_d,Carbapenemase,1.0,0,
+OXA-337,OXA,class_d,Carbapenemase,1.0,0,
+OXA-338,OXA,class_d,Carbapenemase,1.0,0,
+OXA-339,OXA,class_d,Carbapenemase,1.0,0,
+OXA-340,OXA,class_d,Carbapenemase,1.0,0,
+OXA-341,OXA,class_d,Carbapenemase,1.0,0,
+OXA-342,OXA,class_d,Carbapenemase,1.0,0,
+OXA-343,OXA,class_d,Carbapenemase,1.0,0,
+OXA-344,OXA,class_d,Carbapenemase,1.0,0,
+OXA-345,OXA,class_d,Carbapenemase,1.0,0,
+OXA-346,OXA,class_d,Carbapenemase,1.0,0,
+OXA-348,OXA,class_d,Carbapenemase,1.0,0,
+OXA-349,OXA,class_d,Carbapenemase,1.0,0,
+OXA-35,OXA,class_d,ESBL,0.0,0,0.0
+OXA-350,OXA,class_d,Carbapenemase,1.0,0,
+OXA-351,OXA,class_d,Carbapenemase,1.0,0,
+OXA-352,OXA,class_d,Carbapenemase,1.0,0,
+OXA-353,OXA,class_d,Carbapenemase,1.0,0,
+OXA-354,OXA,class_d,Carbapenemase,1.0,0,
+OXA-355,OXA,class_d,Carbapenemase,1.0,0,
+OXA-356,OXA,class_d,Carbapenemase,1.0,0,
+OXA-357,OXA,class_d,Carbapenemase,1.0,0,
+OXA-358,OXA,class_d,Carbapenemase,1.0,0,
+OXA-359,OXA,class_d,Carbapenemase,1.0,0,
+OXA-360,OXA,class_d,Carbapenemase,1.0,0,
+OXA-361,OXA,class_d,Carbapenemase,1.0,0,
+OXA-362,OXA,class_d,Carbapenemase,1.0,0,
+OXA-363,OXA,class_d,Carbapenemase,1.0,0,
+OXA-365,OXA,class_d,Carbapenemase,1.0,0,
+OXA-366,OXA,class_d,Carbapenemase,1.0,1,
+OXA-371,OXA,class_d,Carbapenemase,1.0,0,
+OXA-372,OXA,class_d,Carbapenemase,1.0,1,
+OXA-373,OXA,class_d,Carbapenemase,1.0,0,
+OXA-374,OXA,class_d,Carbapenemase,1.0,0,
+OXA-375,OXA,class_d,Carbapenemase,1.0,0,
+OXA-376,OXA,class_d,Carbapenemase,1.0,0,
+OXA-377,OXA,class_d,Carbapenemase,1.0,0,
+OXA-378,OXA,class_d,Carbapenemase,1.0,0,
+OXA-379,OXA,class_d,Carbapenemase,1.0,0,
+OXA-380,OXA,class_d,Carbapenemase,1.0,0,
+OXA-381,OXA,class_d,Carbapenemase,1.0,0,
+OXA-382,OXA,class_d,Carbapenemase,1.0,0,
+OXA-383,OXA,class_d,Carbapenemase,1.0,0,
+OXA-384,OXA,class_d,Carbapenemase,1.0,0,
+OXA-385,OXA,class_d,Carbapenemase,1.0,0,
+OXA-386,OXA,class_d,Carbapenemase,1.0,0,
+OXA-387,OXA,class_d,Carbapenemase,1.0,0,
+OXA-388,OXA,class_d,Carbapenemase,1.0,0,
+OXA-389,OXA,class_d,Carbapenemase,1.0,0,
+OXA-390,OXA,class_d,Carbapenemase,1.0,0,
+OXA-391,OXA,class_d,Carbapenemase,1.0,0,
+OXA-397,OXA,class_d,Carbapenemase,1.0,1,
+OXA-398,OXA,class_d,Carbapenemase,1.0,1,
+OXA-4,OXA,class_d,narrow spectrum,0.0,0,0.0
+OXA-400,OXA,class_d,Carbapenemase,1.0,0,
+OXA-401,OXA,class_d,Carbapenemase,1.0,0,
+OXA-402,OXA,class_d,Carbapenemase,1.0,0,
+OXA-403,OXA,class_d,Carbapenemase,1.0,0,
+OXA-404,OXA,class_d,Carbapenemase,1.0,0,
+OXA-405,OXA,class_d,ESBL,0.0,1,
+OXA-406,OXA,class_d,Carbapenemase,1.0,0,
+OXA-407,OXA,class_d,Carbapenemase,1.0,0,
+OXA-408,OXA,class_d,Carbapenemase,1.0,0,
+OXA-409,OXA,class_d,Carbapenemase,1.0,0,
+OXA-411,OXA,class_d,Carbapenemase,1.0,0,
+OXA-412,OXA,class_d,Carbapenemase,1.0,0,
+OXA-413,OXA,class_d,Carbapenemase,1.0,0,
+OXA-414,OXA,class_d,Carbapenemase,1.0,0,
+OXA-417,OXA,class_d,Carbapenemase,1.0,0,
+OXA-418,OXA,class_d,Carbapenemase,1.0,0,
+OXA-420,OXA,class_d,Carbapenemase,1.0,1,
+OXA-421,OXA,class_d,Carbapenemase,1.0,0,
+OXA-422,OXA,class_d,Carbapenemase,1.0,1,
+OXA-423,OXA,class_d,Carbapenemase,1.0,1,
+OXA-424,OXA,class_d,Carbapenemase,1.0,0,
+OXA-425,OXA,class_d,Carbapenemase,1.0,0,
+OXA-426,OXA,class_d,Carbapenemase,1.0,0,
+OXA-427,OXA,class_d,Carbapenemase,1.0,1,
+OXA-429,OXA,class_d,Carbapenemase,1.0,0,
+OXA-430,OXA,class_d,Carbapenemase,1.0,0,
+OXA-431,OXA,class_d,Carbapenemase,1.0,0,
+OXA-432,OXA,class_d,Carbapenemase,1.0,0,
+OXA-433,OXA,class_d,Carbapenemase,1.0,0,
+OXA-435,OXA,class_d,Carbapenemase,1.0,1,
+OXA-437,OXA,class_d,Carbapenemase,1.0,1,
+OXA-440,OXA,class_d,Carbapenemase,1.0,1,
+OXA-441,OXA,class_d,Carbapenemase,1.0,0,
+OXA-442,OXA,class_d,Carbapenemase,1.0,0,
+OXA-444,OXA,class_d,Carbapenemase,1.0,0,
+OXA-45,OXA,class_d,ESBL,0.0,0,0.0
+OXA-47,OXA,class_d,Narrow,0.0,0,0.0
+OXA-480,OXA,class_d,Carbapenemase,1.0,0,
+OXA-482,OXA,class_d,Carbapenemase,1.0,1,
+OXA-483,OXA,class_d,Carbapenemase,1.0,1,
+OXA-49,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-496,OXA,class_d,Carbapenemase,1.0,0,
+OXA-497,OXA,class_d,Carbapenemase,1.0,0,
+OXA-498,OXA,class_d,Carbapenemase,1.0,0,
+OXA-499,OXA,class_d,Carbapenemase,1.0,1,
+OXA-500,OXA,class_d,Carbapenemase,1.0,0,
+OXA-501,OXA,class_d,Carbapenemase,1.0,0,
+OXA-502,OXA,class_d,Carbapenemase,1.0,0,
+OXA-503,OXA,class_d,Carbapenemase,1.0,0,
+OXA-506,OXA,class_d,Carbapenemase,1.0,0,
+OXA-507,OXA,class_d,Carbapenemase,1.0,0,
+OXA-508,OXA,class_d,Carbapenemase,1.0,0,
+OXA-509,OXA,class_d,Carbapenemase,1.0,0,
+OXA-51,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-510,OXA,class_d,Carbapenemase,1.0,0,
+OXA-511,OXA,class_d,Carbapenemase,1.0,0,
+OXA-512,OXA,class_d,Carbapenemase,1.0,1,
+OXA-514,OXA,class_d,Carbapenemase,1.0,1,
+OXA-515,OXA,class_d,Carbapenemase,1.0,1,
+OXA-516,OXA,class_d,Carbapenemase,1.0,0,
+OXA-517,OXA,class_d,Carbapenemase,1.0,1,
+OXA-521,OXA,class_d,Carbapenemase,1.0,0,
+OXA-522,OXA,class_d,Carbapenemase,1.0,0,
+OXA-523,OXA,class_d,Carbapenemase,1.0,0,
+OXA-524,OXA,class_d,Carbapenemase,1.0,0,
+OXA-525,OXA,class_d,Carbapenemase,1.0,0,
+OXA-526,OXA,class_d,Carbapenemase,1.0,0,
+OXA-527,OXA,class_d,Carbapenemase,1.0,0,
+OXA-528,OXA,class_d,Carbapenemase,1.0,0,
+OXA-529,OXA,class_d,Carbapenemase,1.0,0,
+OXA-53,OXA,class_d,ESBL,0.0,0,0.0
+OXA-530,OXA,class_d,Carbapenemase,1.0,0,
+OXA-531,OXA,class_d,Carbapenemase,1.0,0,
+OXA-532,OXA,class_d,Carbapenemase,1.0,0,
+OXA-533,OXA,class_d,Carbapenemase,1.0,0,
+OXA-535,OXA,class_d,Carbapenemase,1.0,1,
+OXA-536,OXA,class_d,Carbapenemase,1.0,0,
+OXA-537,OXA,class_d,Carbapenemase,1.0,0,
+OXA-542,OXA,class_d,Carbapenemase,1.0,0,
+OXA-545,OXA,class_d,Carbapenemase,1.0,0,
+OXA-55,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-554,OXA,class_d,Carbapenemase,1.0,0,
+OXA-555,OXA,class_d,Carbapenemase,1.0,0,
+OXA-556,OXA,class_d,Carbapenemase,1.0,0,
+OXA-557,OXA,class_d,Carbapenemase,1.0,0,
+OXA-558,OXA,class_d,Carbapenemase,1.0,0,
+OXA-559,OXA,class_d,Carbapenemase,1.0,0,
+OXA-560,OXA,class_d,Carbapenemase,1.0,0,
+OXA-561,OXA,class_d,Carbapenemase,1.0,0,
+OXA-562,OXA,class_d,Carbapenemase,1.0,0,
+OXA-563,OXA,class_d,Carbapenemase,1.0,0,
+OXA-564,OXA,class_d,Carbapenemase,1.0,0,
+OXA-565,OXA,class_d,Carbapenemase,1.0,1,
+OXA-575,OXA,class_d,Carbapenemase,1.0,0,
+OXA-58,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-60,OXA,class_d,Carbapenemase,1.0,0,0.0
+OXA-62,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-64,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-641,OXA,class_d,Carbapenemase,1.0,1,
+OXA-642,OXA,class_d,Carbapenemase,1.0,0,
+OXA-643,OXA,class_d,Carbapenemase,1.0,0,
+OXA-644,OXA,class_d,Carbapenemase,1.0,0,
+OXA-645,OXA,class_d,Carbapenemase,1.0,0,
+OXA-646,OXA,class_d,Carbapenemase,1.0,0,
+OXA-647,OXA,class_d,Carbapenemase,1.0,0,
+OXA-648,OXA,class_d,Carbapenemase,1.0,0,
+OXA-649,OXA,class_d,Carbapenemase,1.0,1,
+OXA-65,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-650,OXA,class_d,Carbapenemase,1.0,0,
+OXA-651,OXA,class_d,Carbapenemase,1.0,0,
+OXA-652,OXA,class_d,Carbapenemase,1.0,0,
+OXA-653,OXA,class_d,Carbapenemase,1.0,1,
+OXA-654,OXA,class_d,Carbapenemase,1.0,0,
+OXA-657,OXA,class_d,Carbapenemase,1.0,1,
+OXA-66,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-662,OXA,class_d,Carbapenemase,1.0,0,
+OXA-665,OXA,class_d,Carbapenemase,1.0,0,
+OXA-666,OXA,class_d,Carbapenemase,1.0,0,
+OXA-667,OXA,class_d,Carbapenemase,1.0,0,
+OXA-668,OXA,class_d,Carbapenemase,1.0,0,
+OXA-669,OXA,class_d,Carbapenemase,1.0,0,
+OXA-67,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-670,OXA,class_d,Carbapenemase,1.0,0,
+OXA-671,OXA,class_d,Carbapenemase,1.0,0,
+OXA-672,OXA,class_d,Carbapenemase,1.0,0,
+OXA-673,OXA,class_d,Carbapenemase,1.0,0,
+OXA-674,OXA,class_d,Carbapenemase,1.0,0,
+OXA-678,OXA,class_d,Carbapenemase,1.0,0,
+OXA-679,OXA,class_d,Carbapenemase,1.0,0,
+OXA-68,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-680,OXA,class_d,Carbapenemase,1.0,0,
+OXA-682,OXA,class_d,Carbapenemase,1.0,0,
+OXA-683,OXA,class_d,Carbapenemase,1.0,0,
+OXA-684,OXA,class_d,Carbapenemase,1.0,0,
+OXA-685,OXA,class_d,Carbapenemase,1.0,0,
+OXA-686,OXA,class_d,Carbapenemase,1.0,0,
+OXA-687,OXA,class_d,Carbapenemase,1.0,0,
+OXA-688,OXA,class_d,Carbapenemase,1.0,0,
+OXA-689,OXA,class_d,Carbapenemase,1.0,0,
+OXA-69,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-690,OXA,class_d,Carbapenemase,1.0,0,
+OXA-691,OXA,class_d,Carbapenemase,1.0,0,
+OXA-692,OXA,class_d,Carbapenemase,1.0,0,
+OXA-693,OXA,class_d,Carbapenemase,1.0,0,
+OXA-694,OXA,class_d,Carbapenemase,1.0,0,
+OXA-695,OXA,class_d,Carbapenemase,1.0,0,
+OXA-696,OXA,class_d,Carbapenemase,1.0,0,
+OXA-697,OXA,class_d,Carbapenemase,1.0,0,
+OXA-698,OXA,class_d,Carbapenemase,1.0,0,
+OXA-699,OXA,class_d,Carbapenemase,1.0,0,
+OXA-70,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-700,OXA,class_d,Carbapenemase,1.0,0,
+OXA-701,OXA,class_d,Carbapenemase,1.0,0,
+OXA-702,OXA,class_d,Carbapenemase,1.0,0,
+OXA-703,OXA,class_d,Carbapenemase,1.0,0,
+OXA-704,OXA,class_d,Carbapenemase,1.0,0,
+OXA-705,OXA,class_d,Carbapenemase,1.0,0,
+OXA-706,OXA,class_d,Carbapenemase,1.0,0,
+OXA-707,OXA,class_d,Carbapenemase,1.0,0,
+OXA-708,OXA,class_d,Carbapenemase,1.0,0,
+OXA-709,OXA,class_d,Carbapenemase,1.0,0,
+OXA-71,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-710,OXA,class_d,Carbapenemase,1.0,0,
+OXA-711,OXA,class_d,Carbapenemase,1.0,0,
+OXA-712,OXA,class_d,Carbapenemase,1.0,0,
+OXA-713,OXA,class_d,Carbapenemase,1.0,0,
+OXA-714,OXA,class_d,Carbapenemase,1.0,0,
+OXA-715,OXA,class_d,Carbapenemase,1.0,0,
+OXA-716,OXA,class_d,Carbapenemase,1.0,0,
+OXA-717,OXA,class_d,Carbapenemase,1.0,0,
+OXA-718,OXA,class_d,Carbapenemase,1.0,0,
+OXA-719,OXA,class_d,Carbapenemase,1.0,0,
+OXA-72,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-720,OXA,class_d,Carbapenemase,1.0,0,
+OXA-721,OXA,class_d,Carbapenemase,1.0,0,
+OXA-722,OXA,class_d,Carbapenemase,1.0,0,
+OXA-723,OXA,class_d,Carbapenemase,1.0,0,
+OXA-729,OXA,class_d,Carbapenemase,1.0,0,
+OXA-73,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-733,OXA,class_d,Carbapenemase,1.0,0,
+OXA-734,OXA,class_d,Carbapenemase,1.0,0,
+OXA-735,OXA,class_d,Carbapenemase,1.0,0,
+OXA-738,OXA,class_d,Carbapenemase,1.0,0,
+OXA-739,OXA,class_d,Carbapenemase,1.0,0,
+OXA-740,OXA,class_d,Carbapenemase,1.0,0,
+OXA-741,OXA,class_d,Carbapenemase,1.0,0,
+OXA-742,OXA,class_d,Carbapenemase,1.0,0,
+OXA-743,OXA,class_d,Carbapenemase,1.0,0,
+OXA-744,OXA,class_d,Carbapenemase,1.0,0,
+OXA-745,OXA,class_d,Carbapenemase,1.0,0,
+OXA-746,OXA,class_d,Carbapenemase,1.0,0,
+OXA-747,OXA,class_d,Carbapenemase,1.0,0,
+OXA-748,OXA,class_d,Carbapenemase,1.0,0,
+OXA-749,OXA,class_d,Carbapenemase,1.0,0,
+OXA-75,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-750,OXA,class_d,Carbapenemase,1.0,0,
+OXA-751,OXA,class_d,Carbapenemase,1.0,0,
+OXA-752,OXA,class_d,Carbapenemase,1.0,0,
+OXA-753,OXA,class_d,Carbapenemase,1.0,0,
+OXA-754,OXA,class_d,Carbapenemase,1.0,0,
+OXA-755,OXA,class_d,Carbapenemase,1.0,0,
+OXA-756,OXA,class_d,Carbapenemase,1.0,0,
+OXA-757,OXA,class_d,Carbapenemase,1.0,0,
+OXA-758,OXA,class_d,Carbapenemase,1.0,0,
+OXA-759,OXA,class_d,Carbapenemase,1.0,0,
+OXA-76,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-760,OXA,class_d,Carbapenemase,1.0,0,
+OXA-761,OXA,class_d,Carbapenemase,1.0,0,
+OXA-762,OXA,class_d,Carbapenemase,1.0,0,
+OXA-763,OXA,class_d,Carbapenemase,1.0,0,
+OXA-764,OXA,class_d,Carbapenemase,1.0,0,
+OXA-765,OXA,class_d,Carbapenemase,1.0,0,
+OXA-766,OXA,class_d,Carbapenemase,1.0,0,
+OXA-767,OXA,class_d,Carbapenemase,1.0,0,
+OXA-768,OXA,class_d,Carbapenemase,1.0,0,
+OXA-769,OXA,class_d,Carbapenemase,1.0,0,
+OXA-77,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-770,OXA,class_d,Carbapenemase,1.0,0,
+OXA-771,OXA,class_d,Carbapenemase,1.0,0,
+OXA-772,OXA,class_d,Carbapenemase,1.0,0,
+OXA-773,OXA,class_d,Carbapenemase,1.0,0,
+OXA-774,OXA,class_d,Carbapenemase,1.0,0,
+OXA-775,OXA,class_d,Carbapenemase,1.0,0,
+OXA-776,OXA,class_d,Carbapenemase,1.0,0,
+OXA-777,OXA,class_d,Carbapenemase,1.0,0,
+OXA-778,OXA,class_d,Carbapenemase,1.0,0,
+OXA-78,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-781,OXA,class_d,Carbapenemase,1.0,0,
+OXA-782,OXA,class_d,Carbapenemase,1.0,0,
+OXA-79,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-796,OXA,class_d,broad spectrum,0.0,0,
+OXA-797,OXA,class_d,Carbapenemase,1.0,0,
+OXA-798,OXA,class_d,Carbapenemase,1.0,0,
+OXA-799,OXA,class_d,Carbapenemase,1.0,0,
+OXA-80,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-800,OXA,class_d,Carbapenemase,1.0,0,
+OXA-801,OXA,class_d,Carbapenemase,1.0,0,
+OXA-802,OXA,class_d,Carbapenemase,1.0,0,
+OXA-803,OXA,class_d,Carbapenemase,1.0,0,
+OXA-804,OXA,class_d,Carbapenemase,1.0,0,
+OXA-805,OXA,class_d,Carbapenemase,1.0,0,
+OXA-806,OXA,class_d,Carbapenemase,1.0,1,
+OXA-807,OXA,class_d,Carbapenemase,1.0,1,
+OXA-808,OXA,class_d,Carbapenemase,1.0,1,
+OXA-809,OXA,class_d,Carbapenemase,1.0,1,
+OXA-810,OXA,class_d,Carbapenemase,1.0,1,
+OXA-811,OXA,class_d,Carbapenemase,1.0,1,
+OXA-812,OXA,class_d,Carbapenemase,1.0,1,
+OXA-813,OXA,class_d,Carbapenemase,1.0,1,
+OXA-814,OXA,class_d,Carbapenemase,1.0,1,
+OXA-815,OXA,class_d,Carbapenemase,1.0,1,
+OXA-816,OXA,class_d,Carbapenemase,1.0,1,
+OXA-817,OXA,class_d,Carbapenemase,1.0,1,
+OXA-818,OXA,class_d,Carbapenemase,1.0,1,
+OXA-819,OXA,class_d,Carbapenemase,1.0,0,
+OXA-82,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-820,OXA,class_d,Carbapenemase,1.0,0,
+OXA-821,OXA,class_d,Carbapenemase,1.0,0,
+OXA-822,OXA,class_d,Carbapenemase,1.0,0,
+OXA-825,OXA,class_d,Carbapenemase,1.0,1,
+OXA-826,OXA,class_d,Carbapenemase,1.0,0,
+OXA-828,OXA,class_d,Carbapenemase,1.0,0,
+OXA-829,OXA,class_d,Carbapenemase,1.0,0,
+OXA-83,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-831,OXA,class_d,Carbapenemase,1.0,0,
+OXA-832,OXA,class_d,Carbapenemase,1.0,0,
+OXA-834,OXA,class_d,Carbapenemase,1.0,0,
+OXA-836,OXA,class_d,ESBL,0.0,0,
+OXA-84,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-85,OXA,class_d,narrow spectrum,0.0,0,0.0
+OXA-86,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-87,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-88,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-89,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-895,OXA,class_d,Carbapenemase,1.0,0,
+OXA-897,OXA,class_d,Carbapenemase,1.0,1,
+OXA-898,OXA,class_d,Carbapenemase,1.0,0,
+OXA-90,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-909,OXA,class_d,Carbapenemase,1.0,0,
+OXA-91,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-910,OXA,class_d,Carbapenemase,1.0,0,
+OXA-911,OXA,class_d,Carbapenemase,1.0,1,
+OXA-915,OXA,class_d,Carbapenemase,1.0,0,
+OXA-916,OXA,class_d,Carbapenemase,1.0,0,
+OXA-92,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-927,OXA,class_d,Carbapenemase,1.0,0,
+OXA-93,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-935,OXA,class_d,ESBL,0.0,0,
+OXA-936,OXA,class_d,Carbapenemase,1.0,0,
+OXA-938,OXA,class_d,Carbapenemase,1.0,0,
+OXA-939,OXA,class_d,Carbapenemase,1.0,0,
+OXA-94,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-940,OXA,class_d,Carbapenemase,1.0,0,
+OXA-941,OXA,class_d,Carbapenemase,1.0,0,
+OXA-942,OXA,class_d,Carbapenemase,1.0,0,
+OXA-943,OXA,class_d,Carbapenemase,1.0,0,
+OXA-944,OXA,class_d,Carbapenemase,1.0,0,
+OXA-945,OXA,class_d,Carbapenemase,1.0,1,
+OXA-946,OXA,class_d,Carbapenemase,1.0,0,
+OXA-947,OXA,class_d,Carbapenemase,1.0,0,
+OXA-948,OXA,class_d,Carbapenemase,1.0,0,
+OXA-949,OXA,class_d,Carbapenemase,1.0,0,
+OXA-95,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-952,OXA,class_d,Carbapenemase,1.0,0,
+OXA-953,OXA,class_d,Carbapenemase,1.0,0,
+OXA-954,OXA,class_d,Carbapenemase,1.0,0,
+OXA-955,OXA,class_d,Carbapenemase,1.0,0,
+OXA-96,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-960,OXA,class_d,Carbapenemase,1.0,0,
+OXA-961,OXA,class_d,Carbapenemase,1.0,0,
+OXA-962,OXA,class_d,Carbapenemase,1.0,0,
+OXA-963,OXA,class_d,Carbapenemase,1.0,0,
+OXA-964,OXA,class_d,Carbapenemase,1.0,0,
+OXA-965,OXA,class_d,Carbapenemase,1.0,0,
+OXA-966,OXA,class_d,Carbapenemase,1.0,1,
+OXA-967,OXA,class_d,Carbapenemase,1.0,1,
+OXA-968,OXA,class_d,Carbapenemase,1.0,1,
+OXA-969,OXA,class_d,Carbapenemase,1.0,1,
+OXA-97,OXA,class_d,Carbapenemase,1.0,1,1.0
+OXA-970,OXA,class_d,Carbapenemase,1.0,0,
+OXA-971,OXA,class_d,Carbapenemase,1.0,0,
+OXA-972,OXA,class_d,Carbapenemase,1.0,0,
+OXA-973,OXA,class_d,Carbapenemase,1.0,0,
+OXA-974,OXA,class_d,Carbapenemase,1.0,0,
+OXA-975,OXA,class_d,Carbapenemase,1.0,0,
+OXA-976,OXA,class_d,Carbapenemase,1.0,0,
+OXA-977,OXA,class_d,Carbapenemase,1.0,0,
+OXA-978,OXA,class_d,Carbapenemase,1.0,0,
+OXA-979,OXA,class_d,Carbapenemase,1.0,0,
+OXA-98,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-980,OXA,class_d,Carbapenemase,1.0,0,
+OXA-983,OXA,class_d,Carbapenemase,1.0,0,
+OXA-985,OXA,class_d,Carbapenemase,1.0,0,
+OXA-986,OXA,class_d,Carbapenemase,1.0,0,
+OXA-987,OXA,class_d,Carbapenemase,1.0,0,
+OXA-988,OXA,class_d,Carbapenemase,1.0,0,
+OXA-989,OXA,class_d,Carbapenemase,1.0,0,
+OXA-99,OXA,class_d,Carbapenemase,1.0,0,1.0
+OXA-990,OXA,class_d,Carbapenemase,1.0,0,
+OXA-991,OXA,class_d,Carbapenemase,1.0,0,
+OXA-992,OXA,class_d,Carbapenemase,1.0,0,
+OXA-P4,OXA-P4,class_d,Carbapenemase,1.0,0,
+RAD-1,RAD,class_d,Carbapenemase,1.0,0,
+BlaB-33,BLAB,class_b1,Carbapenemase,1.0,1,
+CGB-1,CGB,class_b1,Carbapenemase,1.0,1,1.0
+DIM-1,DIM,class_b1,Carbapenemase,1.0,1,
+EBR-1,EBR,class_b1,Carbapenemase,1.0,1,1.0
+FIM-1,FIM,class_b1,Carbapenemase,1.0,1,
+GIM-1,GIM,class_b1,Carbapenemase,1.0,1,
+GIM-2,GIM,class_b1,Carbapenemase,1.0,1,
+GIM-3,GIM,class_b1,Carbapenemase,1.0,1,
+GRD23-1,GRD23,class_b1,Carbapenemase,1.0,1,
+IMP-10,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-100,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-11,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-12,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-13,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-14,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-15,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-16,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-17,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-18,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-19,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-2,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-20,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-21,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-22,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-23,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-24,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-25,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-26,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-27,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-28,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-29,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-3,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-30,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-31,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-32,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-33,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-34,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-35,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-37,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-38,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-39,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-4,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-40,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-41,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-42,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-43,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-44,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-45,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-46,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-48,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-49,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-5,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-51,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-52,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-53,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-54,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-55,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-56,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-58,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-59,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-6,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-60,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-61,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-62,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-63,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-64,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-65,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-66,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-67,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-68,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-69,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-7,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-70,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-71,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-73,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-74,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-75,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-76,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-77,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-78,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-79,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-8,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-80,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-81,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-82,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-83,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-84,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-85,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-86,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-87,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-88,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-89,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-9,IMP,class_b1,Carbapenemase,1.0,1,1.0
+IMP-90,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-91,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-92,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-93,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-94,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-95,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-96,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-97,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-98,IMP,class_b1,Carbapenemase,1.0,1,
+IMP-99,IMP,class_b1,Carbapenemase,1.0,1,
+NDM-10,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-11,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-12,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-13,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-14,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-15,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-16,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-16b,NDM-16B,class_b1,Carbapenemase,1.0,1,1.0
+NDM-17,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-18,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-19,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-2,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-20,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-21,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-22,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-23,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-24,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-25,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-26,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-27,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-28,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-29,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-3,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-30,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-31,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-33,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-34,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-35,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-36,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-37,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-38,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-39,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-4,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-40,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-41,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-42,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-43,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-44,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-45,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-46,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-47,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-48,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-49,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-5,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-50,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-51,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-52,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-53,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-54,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-55,NDM,class_b1,Carbapenemase,1.0,1,
+NDM-6,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-7,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-8,NDM,class_b1,Carbapenemase,1.0,1,1.0
+NDM-9,NDM,class_b1,Carbapenemase,1.0,1,1.0
+SIM-1,SIM,class_b1,Carbapenemase,1.0,1,
+SIM-2,SIM,class_b1,Carbapenemase,1.0,1,
+SPM-1,SPM,class_b1,Carbapenemase,1.0,1,1.0
+SPN79-1,SPN79,class_b1,Carbapenemase,1.0,1,
+TMB-1,TMB,class_b1,Carbapenemase,1.0,1,
+TMB-2,TMB,class_b1,Carbapenemase,1.0,1,
+VIM-1,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-10,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-11,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-12,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-13,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-14,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-15,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-16,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-17,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-18,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-19,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-20,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-23,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-24,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-25,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-26,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-27,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-28,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-29,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-3,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-30,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-31,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-32,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-33,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-34,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-35,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-36,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-37,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-38,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-39,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-4,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-40,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-41,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-42,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-43,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-44,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-45,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-46,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-47,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-48,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-49,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-5,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-50,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-51,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-52,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-53,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-54,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-55,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-56,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-57,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-58,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-59,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-6,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-60,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-61,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-62,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-63,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-64,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-65,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-66,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-67,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-68,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-69,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-7,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-70,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-71,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-72,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-73,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-74,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-75,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-76,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-77,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-78,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-79,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-8,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-80,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-81,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-82,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-83,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-84,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-85,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-86,VIM,class_b1,Carbapenemase,1.0,1,1.0
+VIM-9,VIM,class_b1,Carbapenemase,1.0,1,1.0
+SFH-1,SFH,class_b2,Carbapenemase,1.0,1,
+YEM-1,YEM,class_b2,Carbapenemase,1.0,1,
+ALG11-1,ALG11,class_b3,Carbapenemase,1.0,1,
+ALG11-2,ALG11,class_b3,Carbapenemase,1.0,1,
+ALG6-1,ALG6,class_b3,Carbapenemase,1.0,1,
+CRD3-1,CRD3,class_b3,Carbapenemase,1.0,1,
+DHT2-1,DHT2,class_b3,Carbapenemase,1.0,1,
+ESP-2,ESP,class_b3,Carbapenemase,1.0,1,
+PEDO-1,PEDO,class_b3,Carbapenemase,1.0,1,

@@ -1,0 +1,4 @@
+Split,Test n,Positives,3-mer logistic regression,3-mer 1-NN,ESM-2 logistic regression,ESM-2 random forest,Stratified dummy
+Random,2945,386,0.9993,0.9827,0.9995,0.9999,0.1336
+Cluster held out,4711,212,1.0,0.991,1.0,1.0,0.0458
+Family held out,4711,386,0.9967,0.9724,0.9989,0.9956,0.082

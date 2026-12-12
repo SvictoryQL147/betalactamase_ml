@@ -1,0 +1,11 @@
+{
+  "overlap": 798,
+  "discordant": 12,
+  "agreement_pct": 98.5,
+  "discordant_families": {
+    "GES": 10,
+    "SHV": 1,
+    "OXA": 1
+  },
+  "concordant_n": 2171
+}

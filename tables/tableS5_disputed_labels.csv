@@ -1,0 +1,13 @@
+Protein name,Family,BLDB functional annotation,Curated label,Bush-Jacoby label
+GES-10,GES,ESBL,0.0,1.0
+GES-13,GES,ESBL,0.0,1.0
+GES-17,GES,ESBL,0.0,1.0
+GES-19,GES,ESBL,0.0,1.0
+GES-22,GES,ESBL,0.0,1.0
+GES-23,GES,ESBL,0.0,1.0
+GES-3,GES,ESBL,0.0,1.0
+GES-7,GES,ESBL,0.0,1.0
+GES-8,GES,ESBL,0.0,1.0
+GES-9,GES,ESBL,0.0,1.0
+SHV-38,SHV,Carbapenemase,1.0,0.0
+OXA-60,OXA,Carbapenemase,1.0,0.0

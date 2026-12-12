@@ -1,0 +1,7 @@
+Representation,Architecture,Parameters,Dimensions
+3-mer composition,"none (TF-IDF, char 3-grams)",—,"sparse, refit per fold"
+ESM-1b,transformer,650M,1280
+ESM-2 650M,transformer,650M,1280
+ESM-2 3B,transformer,3B,2560
+ProtT5-XL-U50,encoder–decoder,3B,1024
+CARP-640M,convolutional,640M,1280

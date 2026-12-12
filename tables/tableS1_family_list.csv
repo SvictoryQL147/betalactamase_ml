@@ -1,0 +1,49 @@
+Family or variant,Assigned,Basis
+"Ambler class B (all: class_b1, class_b2, class_b3)",positive,Metallo-β-lactamases hydrolyse carbapenems as a class property
+KPC,positive,Characterised carbapenemase family
+SME,positive,Characterised carbapenemase family
+NMC,positive,Characterised carbapenemase family
+NMC-A,positive,Characterised carbapenemase family
+IMI,positive,Characterised carbapenemase family
+FRI,positive,Characterised carbapenemase family
+BKC,positive,Characterised carbapenemase family
+NDM,positive,Characterised carbapenemase family
+VIM,positive,Characterised carbapenemase family
+IMP,positive,Characterised carbapenemase family
+GIM,positive,Characterised carbapenemase family
+SPM,positive,Characterised carbapenemase family
+AIM,positive,Characterised carbapenemase family
+DIM,positive,Characterised carbapenemase family
+SIM,positive,Characterised carbapenemase family
+TMB,positive,Characterised carbapenemase family
+KHM,positive,Characterised carbapenemase family
+OXA-48,positive,Characterised carbapenemase family
+OXA-181,positive,Characterised carbapenemase family
+OXA-232,positive,Characterised carbapenemase family
+OXA-204,positive,Characterised carbapenemase family
+OXA-244,positive,Characterised carbapenemase family
+OXA-245,positive,Characterised carbapenemase family
+OXA-23,positive,Characterised carbapenemase family
+OXA-24,positive,Characterised carbapenemase family
+OXA-40,positive,Characterised carbapenemase family
+OXA-58,positive,Characterised carbapenemase family
+OXA-143,positive,Characterised carbapenemase family
+OXA-235,positive,Characterised carbapenemase family
+OXA-239,positive,Characterised carbapenemase family
+OXA-372,positive,Characterised carbapenemase family
+OXA-427,positive,Characterised carbapenemase family
+GES-2,positive,"Position-170 substitution confers carbapenem hydrolysis (refs 5, 6)"
+GES-4,positive,"Position-170 substitution confers carbapenem hydrolysis (refs 5, 6)"
+GES-5,positive,"Position-170 substitution confers carbapenem hydrolysis (refs 5, 6)"
+GES-6,positive,"Position-170 substitution confers carbapenem hydrolysis (refs 5, 6)"
+GES-11,positive,"Position-170 substitution confers carbapenem hydrolysis (refs 5, 6)"
+GES-14,positive,"Position-170 substitution confers carbapenem hydrolysis (refs 5, 6)"
+GES-18,positive,"Position-170 substitution confers carbapenem hydrolysis (refs 5, 6)"
+GES-20,positive,"Position-170 substitution confers carbapenem hydrolysis (refs 5, 6)"
+OXA-51,negative,"Weak, expression-dependent activity; excluded under the primary rule"
+OXA-66,negative,"Weak, expression-dependent activity; excluded under the primary rule"
+OXA-64,negative,"Weak, expression-dependent activity; excluded under the primary rule"
+OXA-65,negative,"Weak, expression-dependent activity; excluded under the primary rule"
+OXA-69,negative,"Weak, expression-dependent activity; excluded under the primary rule"
+OXA-71,negative,"Weak, expression-dependent activity; excluded under the primary rule"
+"GES, all other variants",negative,GES-1 (Gly170) does not appreciably hydrolyse carbapenems (ref 5)

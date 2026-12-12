@@ -1,0 +1,14 @@
+{
+  "n": 2183,
+  "n_pos": 1139,
+  "prevalence": 0.5218,
+  "n_families": 145,
+  "mixed_families": [
+    "GES",
+    "KPC",
+    "OXA",
+    "SHV"
+  ],
+  "n_in_mixed": 953,
+  "rule_overall_accuracy": 0.7155
+}

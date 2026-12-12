@@ -1,0 +1,475 @@
+{
+  "calibration": {
+    "target_identity": 0.9,
+    "threshold": 0.5,
+    "f1": 0.997,
+    "precision": 1.0,
+    "recall": 0.995,
+    "n_pairs": 1600,
+    "spearman": 0.723
+  },
+  "families": [
+    {
+      "family": "ACI",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "AST",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "BES",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "BLAA",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "BLAP",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CAD",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CGA",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CRP",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CSP",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CTX-M-P4",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CTX-M-P44",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CTX-M-P45",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CTX-M-P5",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CTX-M-P6",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CDIA",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "DES",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "ERP",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "FAR-P1",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "FLC",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "FPH",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "GES",
+      "n": 29,
+      "clusters": 1,
+      "largest_cluster": 29,
+      "singletons": 0,
+      "clusters_containing_both_classes": 1
+    },
+    {
+      "family": "GIL",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "GPC",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "KPC",
+      "n": 157,
+      "clusters": 1,
+      "largest_cluster": 157,
+      "singletons": 0,
+      "clusters_containing_both_classes": 1
+    },
+    {
+      "family": "L2-E",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "LAP",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "LEN-P5",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "LEN-P6",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "MFO",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "MIN",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "NMCA",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OHIO",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OIH",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OKP-B-P2",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OKP-C",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OKP-D",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "ORN",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OXY-10",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OXY-11",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OXY-7",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OXY-9",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PAD",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PC1",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PLA",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PLA-2A",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PME",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PENA",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PENE",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PENI",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PENJ",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PENO",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "RAA",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "RASA",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "REUT",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "ROB",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SCO",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SDA-A",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SED",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SGM",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SHV",
+      "n": 79,
+      "clusters": 1,
+      "largest_cluster": 79,
+      "singletons": 0,
+      "clusters_containing_both_classes": 1
+    },
+    {
+      "family": "SHV-2A",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SMO",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SEGACOPRA",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "TEM-P114",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "TEM-P116",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "TEM-P117",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "TEM-P118",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "TEM-P120",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "TLA2",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "VCC",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "VDA-A",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "OXA",
+      "n": 688,
+      "clusters": 37,
+      "largest_cluster": 334,
+      "singletons": 13,
+      "clusters_containing_both_classes": 2
+    },
+    {
+      "family": "OXA-P4",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "RAD",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "BLAB",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CGB",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "DIM",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "EBR",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "FIM",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "GRD23",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "NDM-16B",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SPM",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SPN79",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "SFH",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "YEM",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "ALG6",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "CRD3",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "DHT2",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "ESP",
+      "n": 1,
+      "clusters": 1
+    },
+    {
+      "family": "PEDO",
+      "n": 1,
+      "clusters": 1
+    }
+  ]
+}
