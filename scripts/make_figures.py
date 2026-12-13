@@ -7,8 +7,11 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-W=Path("/home/claude/work"); FIG=W/"figures"; TAB=W/"tables"
+W=Path(__file__).resolve().parent.parent      # repository root
+FIG=W/"figures"; TAB=W/"tables"; RES=W/"results"
 FIG.mkdir(exist_ok=True); TAB.mkdir(exist_ok=True)
+def res(name): return str(RES/name)            # inputs live in results/
+def have(*names): return all((RES/n).exists() for n in names)
 
 # validated categorical palette, fixed slot order
 PAL = {"none_3mer":"#0072B2","esm1b":"#D55E00","esm2_650m":"#009E73",
@@ -36,42 +39,45 @@ def save(fig,name):
         fig.savefig(FIG/f"{name}.{ext}")
     plt.close(fig); print(f"  {name}.png / .pdf")
 
-can=pd.read_csv("canonical.tsv",sep="\t")
+can=pd.read_csv(res("canonical.tsv"),sep="\t")
 rf=can[can.model=="randomforest"]
-lab=pd.read_parquet("labels.parquet")
-wf=pd.read_parquet("curated_wf.parquet")
-s2=json.load(open("stage2_stats.json")); wfs=json.load(open("wf_cluster_stats.json"))
-shapst=json.load(open("shap_curated_stats.json"))
+lab = pd.read_parquet(res("labels.parquet")) if have("labels.parquet") else None
+wf  = pd.read_parquet(res("curated_wf.parquet")) if have("curated_wf.parquet") else None
+s2=json.load(open(res("stage2_stats.json"))); wfs=json.load(open(res("wf_cluster_stats.json")))
+shapst=json.load(open(res("shap_curated_stats.json")))
 
 # ---------------------------------------------------------------- FIGURE 1
-print("Figure 1: label agreement")
-cur=lab[lab.label_func.notna()]
-rule=cur.label_v2.to_numpy().astype(int); func=cur.label_func.to_numpy().astype(int)
-M=np.array([[int(((rule==0)&(func==0)).sum()), int(((rule==0)&(func==1)).sum())],
-            [int(((rule==1)&(func==0)).sum()), int(((rule==1)&(func==1)).sum())]])
-fig,ax=plt.subplots(figsize=(4.0,3.4))
-ax.imshow(np.ones_like(M,dtype=float),cmap="Greys",vmin=0,vmax=6)
-for i in range(2):
-    for j in range(2):
-        agree = (i==j)
-        ax.add_patch(plt.Rectangle((j-.5,i-.5),1,1,
-            facecolor="#eef4f8" if agree else "#fdeee6",
-            edgecolor="white",linewidth=2,zorder=1))
-        ax.text(j,i-0.07,f"{M[i,j]:,}",ha="center",va="center",fontsize=15,
-                color=INK if agree else "#b24a12",zorder=3,
-                fontweight="semibold" if not agree else "normal")
-        ax.text(j,i+0.22,"agree" if agree else "disagree",ha="center",va="center",
-                fontsize=7.5,color=MUTED,zorder=3)
-ax.set_xticks([0,1]); ax.set_xticklabels(["non-carbapenemase","carbapenemase"])
-ax.set_yticks([0,1]); ax.set_yticklabels(["non-carbapenemase","carbapenemase"])
-ax.set_xlabel("BLDB curated functional annotation",labelpad=7)
-ax.set_ylabel("Family-membership rule",labelpad=7)
-ax.set_xlim(-.5,1.5); ax.set_ylim(1.5,-.5)
-for s in ax.spines.values(): s.set_visible(False)
-ax.tick_params(length=0)
-agree=M[0,0]+M[1,1]
-ax.set_title(f"{agree:,} of {M.sum():,} agree ({100*agree/M.sum():.1f}%)",pad=10,loc="left")
-save(fig,"fig1_label_agreement")
+if lab is not None:
+    print("Figure 1: label agreement")
+    cur=lab[lab.label_func.notna()]
+    rule=cur.label_v2.to_numpy().astype(int); func=cur.label_func.to_numpy().astype(int)
+    M=np.array([[int(((rule==0)&(func==0)).sum()), int(((rule==0)&(func==1)).sum())],
+                [int(((rule==1)&(func==0)).sum()), int(((rule==1)&(func==1)).sum())]])
+    fig,ax=plt.subplots(figsize=(4.0,3.4))
+    ax.imshow(np.ones_like(M,dtype=float),cmap="Greys",vmin=0,vmax=6)
+    for i in range(2):
+        for j in range(2):
+            agree = (i==j)
+            ax.add_patch(plt.Rectangle((j-.5,i-.5),1,1,
+                facecolor="#eef4f8" if agree else "#fdeee6",
+                edgecolor="white",linewidth=2,zorder=1))
+            ax.text(j,i-0.07,f"{M[i,j]:,}",ha="center",va="center",fontsize=15,
+                    color=INK if agree else "#b24a12",zorder=3,
+                    fontweight="semibold" if not agree else "normal")
+            ax.text(j,i+0.22,"agree" if agree else "disagree",ha="center",va="center",
+                    fontsize=7.5,color=MUTED,zorder=3)
+    ax.set_xticks([0,1]); ax.set_xticklabels(["non-carbapenemase","carbapenemase"])
+    ax.set_yticks([0,1]); ax.set_yticklabels(["non-carbapenemase","carbapenemase"])
+    ax.set_xlabel("BLDB curated functional annotation",labelpad=7)
+    ax.set_ylabel("Family-membership rule",labelpad=7)
+    ax.set_xlim(-.5,1.5); ax.set_ylim(1.5,-.5)
+    for s in ax.spines.values(): s.set_visible(False)
+    ax.tick_params(length=0)
+    agree=M[0,0]+M[1,1]
+    ax.set_title(f"{agree:,} of {M.sum():,} agree ({100*agree/M.sum():.1f}%)",pad=10,loc="left")
+    save(fig,"fig1_label_agreement")
+else:
+    print("Figure 1: skipped - results/labels.parquet not present (run stage1_label.py)")
 
 # ---------------------------------------------------------------- FIGURE 2
 print("Figure 2: representation x regime")
@@ -129,7 +135,7 @@ save(fig,"fig2_representations_by_regime")
 # ---------------------------------------------------------------- FIGURE 3
 print("Figure 3: within mixed families")
 det=pd.concat([pd.read_csv(f,sep="\t") for f in
-               glob.glob("canonical_detail_*_within_mixed_randomforest.tsv")],ignore_index=True)
+               glob.glob(res("canonical_detail_*_within_mixed_randomforest.tsv"))],ignore_index=True)
 fams=["OXA","KPC","GES","SHV"]
 fig,axes=plt.subplots(1,4,figsize=(7.6,3.0),sharey=True)
 for ax,f in zip(axes,fams):
@@ -160,7 +166,7 @@ save(fig,"fig3_within_family")
 # ---------------------------------------------------------------- FIGURE 4
 print("Figure 4: OXA cluster-held-out")
 oxa=pd.concat([pd.read_csv(f,sep="\t") for f in
-               glob.glob("canonical_detail_*_oxa_cluster_heldout_randomforest.tsv")],
+               glob.glob(res("canonical_detail_*_oxa_cluster_heldout_randomforest.tsv"))],
               ignore_index=True).set_index("representation")
 wm=det[det.family=="OXA"].set_index("representation")
 fig,axes=plt.subplots(1,2,figsize=(7.2,3.2))
@@ -196,50 +202,57 @@ ax.set_title("Classification accuracy does not",loc="left",pad=8)
 save(fig,"fig4_oxa_cluster_check")
 
 # ---------------------------------------------------------------- FIGURE S1
-print("Figure S1: length distribution")
-cl=lab[lab.label_func.notna()].copy(); cl["L"]=cl.seq.astype(str).str.len()
-fig,ax=plt.subplots(figsize=(4.6,2.9))
-bins=np.linspace(cl.L.quantile(.002),cl.L.quantile(.998),46)
-for v,c,nm in ((1,"#D55E00","carbapenemase"),(0,"#0072B2","non-carbapenemase")):
-    s=cl[cl.label_func==v].L
-    ax.hist(s,bins=bins,color=c,alpha=.55,label=f"{nm} ($n$={len(s)})",
-            edgecolor="white",linewidth=.4)
-ax.set_xlabel("Sequence length (residues)"); ax.set_ylabel("Sequences")
-ax.legend(loc="upper right"); ax.yaxis.grid(True,zorder=0); ax.set_axisbelow(True)
-ax.set_title("Length does not separate the curated classes",loc="left",pad=8)
-save(fig,"figS1_length_distribution")
+if lab is not None:
+    print("Figure S1: length distribution")
+    cl=lab[lab.label_func.notna()].copy(); cl["L"]=cl.seq.astype(str).str.len()
+    fig,ax=plt.subplots(figsize=(4.6,2.9))
+    bins=np.linspace(cl.L.quantile(.002),cl.L.quantile(.998),46)
+    for v,c,nm in ((1,"#D55E00","carbapenemase"),(0,"#0072B2","non-carbapenemase")):
+        s=cl[cl.label_func==v].L
+        ax.hist(s,bins=bins,color=c,alpha=.55,label=f"{nm} ($n$={len(s)})",
+                edgecolor="white",linewidth=.4)
+    ax.set_xlabel("Sequence length (residues)"); ax.set_ylabel("Sequences")
+    ax.legend(loc="upper right"); ax.yaxis.grid(True,zorder=0); ax.set_axisbelow(True)
+    ax.set_title("Length does not separate the curated classes",loc="left",pad=8)
+    save(fig,"figS1_length_distribution")
+else:
+    print("Figure S1: skipped - results/labels.parquet not present (run stage1_label.py)")
 
 # ---------------------------------------------------------------- FIGURE S2
-print("Figure S2: cluster sizes")
-fig,axes=plt.subplots(1,2,figsize=(7.0,2.9))
-sp=pd.read_parquet("splits.parquet")
-sz=sp.cluster_id.value_counts().to_numpy()
-ax=axes[0]
-ax.hist(sz,bins=np.logspace(0,np.log10(sz.max()),34),color="#0072B2",
-        alpha=.75,edgecolor="white",linewidth=.4)
-ax.set_xscale("log"); ax.set_yscale("log")
-ax.set_xlabel("Cluster size (sequences)"); ax.set_ylabel("Clusters")
-ax.set_title(f"Whole dataset, 70% identity\n{len(sz):,} clusters from 29,445 sequences",
-             loc="left",pad=6,fontsize=8.5)
-ax=axes[1]
-rows=[r for r in wfs["families"] if r.get("clusters_containing_both_classes") is not None]
-names=[r["family"] for r in rows]; nc=[r["clusters"] for r in rows]; nn=[r["n"] for r in rows]
-y=np.arange(len(names))[::-1]
-ax.barh(y,nn,color=GRID,height=.55,label="sequences in family")
-ax.barh(y,nc,color="#D55E00",height=.3,label="90%-identity clusters")
-for yy,c,n in zip(y,nc,nn):
-    ax.annotate(f"{c}",(c,yy),textcoords="offset points",xytext=(5,0),
-                va="center",fontsize=7.5,color="#b24a12")
-ax.set_yticks(y); ax.set_yticklabels(names); ax.set_xscale("log")
-ax.set_xlabel("Count (log scale)"); ax.legend(loc="lower right")
-ax.set_title("Within mixed families, 90% identity\nKPC, SHV and GES form one cluster each",
-             loc="left",pad=6,fontsize=8.5)
-ax.tick_params(axis="y",length=0)
-save(fig,"figS2_cluster_sizes")
+if have("splits.parquet"):
+    print("Figure S2: cluster sizes")
+    fig,axes=plt.subplots(1,2,figsize=(7.0,2.9))
+    sp=pd.read_parquet(res("splits.parquet"))
+    sz=sp.cluster_id.value_counts().to_numpy()
+    ax=axes[0]
+    ax.hist(sz,bins=np.logspace(0,np.log10(sz.max()),34),color="#0072B2",
+            alpha=.75,edgecolor="white",linewidth=.4)
+    ax.set_xscale("log"); ax.set_yscale("log")
+    ax.set_xlabel("Cluster size (sequences)"); ax.set_ylabel("Clusters")
+    ax.set_title(f"Whole dataset, 70% identity\n{len(sz):,} clusters from 29,445 sequences",
+                 loc="left",pad=6,fontsize=8.5)
+    ax=axes[1]
+    rows=[r for r in wfs["families"] if r.get("clusters_containing_both_classes") is not None]
+    names=[r["family"] for r in rows]; nc=[r["clusters"] for r in rows]; nn=[r["n"] for r in rows]
+    y=np.arange(len(names))[::-1]
+    ax.barh(y,nn,color=GRID,height=.55,label="sequences in family")
+    ax.barh(y,nc,color="#D55E00",height=.3,label="90%-identity clusters")
+    for yy,c,n in zip(y,nc,nn):
+        ax.annotate(f"{c}",(c,yy),textcoords="offset points",xytext=(5,0),
+                    va="center",fontsize=7.5,color="#b24a12")
+    ax.set_yticks(y); ax.set_yticklabels(names); ax.set_xscale("log")
+    ax.set_xlabel("Count (log scale)"); ax.legend(loc="upper right",framealpha=.95,
+              borderpad=.5,fontsize=7.5)
+    ax.set_title("Within mixed families, 90% identity\nKPC, SHV and GES form one cluster each",
+                 loc="left",pad=6,fontsize=8.5)
+    ax.tick_params(axis="y",length=0)
+    save(fig,"figS2_cluster_sizes")
+else:
+    print("Figure S2: skipped - results/splits.parquet not present (run stage2_splits.py)")
 
 # ---------------------------------------------------------------- FIGURE S3
 print("Figure S3: SHAP concentration")
-top=pd.read_csv("shap_curated_top50.tsv",sep="\t")
+top=pd.read_csv(res("shap_curated_top50.tsv"),sep="\t")
 fig,ax=plt.subplots(figsize=(4.6,2.9))
 n50=shapst["n_dims_for_50pct"]; n90=shapst["n_dims_for_90pct"]
 pts=[(5,shapst["top5_share_pct"]),(20,shapst["top20_share_pct"]),
@@ -251,8 +264,8 @@ for x,v in pts:
                 xytext=(7,-3),fontsize=7.5,color=INK)
 ax.axhline(50,color=MUTED,lw=.8,ls=(0,(3,3)))
 ax.axhline(90,color=MUTED,lw=.8,ls=(0,(3,3)))
-ax.annotate(f"50% needs {n50} of 1,280 dimensions",(1,51),fontsize=7.2,color=MUTED)
-ax.annotate(f"90% needs {n90} of 1,280 dimensions",(1,91),fontsize=7.2,color=MUTED)
+ax.annotate(f"50% needs {n50} of 1,280 dimensions",(3.4,52),fontsize=7.2,color=MUTED)
+ax.annotate(f"90% needs {n90} of 1,280 dimensions",(3.4,92),fontsize=7.2,color=MUTED)
 ax.set_xscale("log"); ax.set_xlim(3,1400); ax.set_ylim(0,100)
 ax.set_xlabel("Number of ESM-2 dimensions (ranked by mean |SHAP|)")
 ax.set_ylabel("Share of total importance (%)")

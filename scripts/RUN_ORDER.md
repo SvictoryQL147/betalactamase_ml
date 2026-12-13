@@ -1,56 +1,79 @@
-# Revision pipeline — run in this order
+# Reproduction order
 
-The numbered scripts replace the ad-hoc ones and produce every number the
-revised manuscript needs. Nothing in the revised draft should be typed from
-memory; each figure quotes a file in `results/`.
+Every number, table and figure in the manuscript comes from the scripts below,
+run in this order. Each writes to `results/`; `make_tables.py` and
+`make_figures.py` read only from there.
+
+The source dataset is not in this repository. Download it from
+doi:10.5281/zenodo.14743325 (CC BY 4.0) and place `bldb_dset.parquet` under
+`data/`. It is ~1.2 GB; the embedding matrices exported in step 2 add ~0.7 GB.
+
+## Pipeline
 
 ```bash
-# optional but strongly preferred — real identity clustering
-conda install -c bioconda mmseqs2 -y
+python scripts/10_export_slim.py           # 82 columns -> data/slim_for_analysis.parquet
+python scripts/12_export_all_embeddings.py # per-model embedding matrices -> data/emb_*.npy
 
-python scripts/00_audit_columns.py          # can the labels be grounded in function?
-python scripts/01_label_carbapenemase_v2.py # corrected labels + audit trail
-python scripts/02_build_splits.py           # random / cluster / family splits
-python scripts/03_benchmark.py              # baselines, PR-AUC, bootstrap CIs
-python scripts/04_shap_reported_model.py    # SHAP from the model actually reported
+python scripts/stage1_label.py             # both label sets      -> labels.parquet, X.npy
+python scripts/stage1b_family.py           # family column fam2   -> labels.parquet (in place)
+python scripts/stage2_splits.py            # 70% clusters, splits -> splits.parquet
+python scripts/stage5_curated.py           # curated descriptors  -> curated_meta.json
+python scripts/stage8_bj.py                # Bush-Jacoby labels   -> labels.parquet, bj_stats.json
+python scripts/stage9_concordance.py       # label robustness     -> concordance_sensitivity.tsv
+python scripts/stage10_withinfam_clusters.py  # 90% clusters      -> curated_wf.parquet
+python scripts/stage11_canonical.py        # the benchmark        -> canonical.tsv, canonical_detail_*.tsv
+python scripts/shap_curated.py             # SHAP                 -> shap_curated_stats.json
+
+for s in split_random split_cluster split_family; do
+  python scripts/full_split_benchmark.py $s   # full dataset      -> benchmark_full.tsv
+done
+
+python scripts/make_tables.py              # tables/*.csv
+python scripts/make_figures.py             # figures/*.png and *.pdf
 ```
 
-## What each output settles
+`stage1b_family.py` self-checks its output against the published curated set
+and exits non-zero if the family rule does not reproduce it.
 
-| Output | Manuscript claim it settles |
-|---|---|
-| `results/audit_columns.txt` | whether labels can come from measured hydrolysis instead of family names |
-| `results/label_diff_vs_v1.txt` | the exact number of labels that changed, for Methods |
-| `results/splits.parquet` | that near-duplicates were not split across train/test |
-| `results/benchmark.tsv` | whether ESM-2 beats a k-mer baseline, and by how much |
-| `results/benchmark_report.txt` | the three-split comparison that replaces the single 0.994 |
-| `results/shap_values_top50.tsv` | the real top dimensions and mean \|SHAP\| values |
+## Which script settles which claim
 
-## The decision point
+| Manuscript | Source file | Script |
+|---|---|---|
+| §3.1 label agreement, 71.6% | `pheno_stats.json` | `stage1_label.py` |
+| §3.1 label-set composition | `curated_meta.json` | `stage5_curated.py` |
+| §3.2 Table 2, mixed families | `labels.parquet` | `stage1b_family.py` |
+| §3.3 clustering, 94.3% leakage | `stage2_stats.json` | `stage2_splits.py` |
+| §3.4 Table 3, Figure 2 | `canonical.tsv` | `stage11_canonical.py` |
+| §3.5 Table 4, Figure 3 | `canonical_detail_*_within_mixed_*.tsv` | `stage11_canonical.py` |
+| §3.6 Table 5, Figure 4 | `canonical_detail_*_oxa_cluster_heldout_*.tsv` | `stage11_canonical.py` |
+| §3.6 within-family clusters | `wf_cluster_stats.json` | `stage10_withinfam_clusters.py` |
+| §3.7 Table 6, Table S5 | `concordance_sensitivity.tsv`, `concordance_stats.json` | `stage9_concordance.py` |
+| §3.7 Bush-Jacoby counts | `bj_stats.json` | `stage8_bj.py` |
+| §3.8 Table 7 | `benchmark_full.tsv` | `full_split_benchmark.py` |
+| §3.9 Figure S3, Table S6 | `shap_curated_stats.json`, `shap_curated_top50.tsv` | `shap_curated.py` |
 
-After `03_benchmark.py`, look at `split_family` and `split_cluster`:
+## Configurations
 
-- **Performance holds up.** You have a much stronger paper than the current
-  draft. Lead with the family-held-out result, because that is the one that
-  supports "detects divergent variants".
-- **Performance collapses.** That is still publishable and still interesting,
-  but it is a different paper: ESM-2 embeddings recover β-lactamase family
-  identity, and carbapenemase prediction on a random split is largely a
-  restatement of family membership. Say that. It is an honest negative
-  result and it is more useful to the field than an inflated 0.994.
+`stage11_canonical.py` is the reference configuration for the curated-label
+analyses: random forest with 500 trees, logistic regression with
+`max_iter=5000`, both `class_weight="balanced"`, five-fold cross-validation,
+2,000 bootstrap resamples, `random_state=42` throughout.
 
-Either way the revised draft is written so that the numbers slot in and the
-claims already match whichever outcome you get.
+Three analyses depart from it, as §2.4 of the manuscript states:
 
-## Things no script can fix
+- `stage9_concordance.py` (Table 6) uses 300 trees.
+- `shap_curated.py` (§3.9) uses 200 trees on a single stratified 80/20 split.
+- `full_split_benchmark.py` (§3.8) uses 100 trees, 500 bootstrap resamples and
+  a single train/validation/test partition, with `min_df=3` and
+  `max_iter=2000` for the 3-mer baseline.
 
-- The affiliation and ORCID placeholders.
-- Reference [12] carries an invented DOI (`10.1101/2026.05.23.123456`).
-  Remove it or replace it with the real identifier once the preprint is
-  actually posted. Do not submit anything with a fabricated DOI in it.
-- References [13]–[25] are not cited anywhere in the text.
-- The dataset's own paper (González Arias, Segovia & Garciarrubio, UNAM,
-  Zenodo 10.5281/zenodo.14743325) is not cited at all, only the Zenodo DOI
-  and the original BLDB paper. The ESM-2 embeddings you use are their work
-  and their paper covers adjacent ground, so it needs citing and
-  distinguishing.
+## Superseded scripts
+
+`00_audit_columns.py`, `01_label_carbapenemase_v2.py`, `02_build_splits.py`,
+`03_benchmark.py`, `04_shap_reported_model.py` and `stage7_all_embeddings.py`
+belong to earlier iterations and produce none of the reported numbers. They are
+kept for provenance. Do not run them to reproduce the paper.
+
+Figures were generated on Linux. Matplotlib's text metrics differ across
+platforms, so regenerating them elsewhere can change label placement even
+though the underlying numbers are identical.
