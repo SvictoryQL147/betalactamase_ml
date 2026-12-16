@@ -15,7 +15,9 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.model_selection import StratifiedKFold, StratifiedGroupKFold
 from sklearn.metrics import (average_precision_score, roc_auc_score,
                              balanced_accuracy_score, accuracy_score)
-W = Path("/home/claude/work"); U = Path("/mnt/user-data/uploads/betalactamase_ml/data")
+import os as _os
+_ROOT = Path(_os.environ.get("BLML_ROOT", Path(__file__).resolve().parent.parent))
+W = (_ROOT / "results"); U = (_ROOT / "data")
 SEED, NBOOT = 42, 2000
 
 lab = pd.read_parquet(W/"labels.parquet")

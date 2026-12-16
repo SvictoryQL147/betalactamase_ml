@@ -2,7 +2,9 @@
 import glob, json
 from pathlib import Path
 import numpy as np, pandas as pd
-W=Path("/home/claude/work"); TAB=W/"tables"; TAB.mkdir(exist_ok=True)
+import os as _os
+_ROOT = Path(_os.environ.get("BLML_ROOT", Path(__file__).resolve().parent.parent))
+W=(_ROOT / "results"); TAB=W/"tables"; TAB.mkdir(exist_ok=True)
 SHORT={"none_3mer":"3-mer composition","esm1b":"ESM-1b","esm2_650m":"ESM-2 650M",
        "esm2_3b":"ESM-2 3B","t5xlu50":"ProtT5-XL-U50","carp":"CARP-640M"}
 ORDER=["none_3mer","carp","esm1b","esm2_3b","t5xlu50","esm2_650m"]

@@ -13,8 +13,8 @@ It is used in preference to the `protein_family` field, which reads "Unknown"
 for 12,832 of 29,445 sequences and would otherwise form one pseudo-family
 covering 43.6% of the data.
 
-Self-checks against the published curated set (2,183 annotated sequences):
-145 families; exactly four of them mixed (GES, KPC, OXA, SHV) holding 953
+Self-checks against the published curated set (2,204 annotated sequences):
+145 families; exactly four of them mixed (GES, KPC, OXA, SHV) holding 971
 sequences; 15 uniformly carbapenemase and 40 uniformly not among families with
 more than one member; 86 singletons.
 """
@@ -51,7 +51,7 @@ def main() -> int:
         "curated sequences":  (len(cur),                                      2183),
         "families":           (int(cur.fam2.nunique()),                        145),
         "mixed families":     (mixed,                  ["GES", "KPC", "OXA", "SHV"]),
-        "sequences in mixed": (int(g.loc[mixed, "size"].sum()),                953),
+        "sequences in mixed": (int(g.loc[mixed, "size"].sum()),                971),
         "uniformly positive": (int(((g["size"] > 1) & (g["sum"] == g["size"])).sum()), 15),
         "uniformly negative": (int(((g["size"] > 1) & (g["sum"] == 0)).sum()),   40),
         "singletons":         (int((g["size"] == 1).sum()),                     86),

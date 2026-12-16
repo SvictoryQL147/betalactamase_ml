@@ -1,0 +1,5 @@
+regime	representation	model	family	n	n_pos	prevalence	majority_acc	accuracy	roc	roc_lo	roc_hi	roc_lo_cluster	roc_hi_cluster	bacc
+within_mixed	esm1b	logreg	GES	35	20	0.571	0.5714	0.3714	0.3933	0.2008	0.5909	0.3933	0.3933	0.375
+within_mixed	esm1b	logreg	KPC	158	142	0.899	0.8987	0.8987	0.463	0.3209	0.6171	0.463	0.463	0.5
+within_mixed	esm1b	logreg	OXA	699	664	0.95	0.9499	0.9557	0.9926	0.9846	0.9985	0.9615	0.9998	0.5842
+within_mixed	esm1b	logreg	SHV	79	1	0.013	0.9873	0.9873	0.0385	0.0	0.0789	0.0385	0.0385	0.5

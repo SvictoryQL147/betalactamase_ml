@@ -1,0 +1,45 @@
+{
+  "calibration": {
+    "target_identity": 0.9,
+    "threshold": 0.5,
+    "f1": 0.998,
+    "precision": 1.0,
+    "recall": 0.996,
+    "n_pairs": 1600,
+    "spearman": 0.736
+  },
+  "families": [
+    {
+      "family": "GES",
+      "n": 35,
+      "clusters": 1,
+      "largest_cluster": 35,
+      "singletons": 0,
+      "clusters_containing_both_classes": 1
+    },
+    {
+      "family": "KPC",
+      "n": 158,
+      "clusters": 1,
+      "largest_cluster": 158,
+      "singletons": 0,
+      "clusters_containing_both_classes": 1
+    },
+    {
+      "family": "SHV",
+      "n": 79,
+      "clusters": 1,
+      "largest_cluster": 79,
+      "singletons": 0,
+      "clusters_containing_both_classes": 1
+    },
+    {
+      "family": "OXA",
+      "n": 699,
+      "clusters": 39,
+      "largest_cluster": 334,
+      "singletons": 15,
+      "clusters_containing_both_classes": 2
+    }
+  ]
+}

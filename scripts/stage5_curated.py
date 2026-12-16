@@ -9,7 +9,9 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.model_selection import StratifiedKFold, GroupKFold
 from sklearn.metrics import (average_precision_score, roc_auc_score, precision_score,
                              recall_score, f1_score, accuracy_score, matthews_corrcoef)
-W = Path("/home/claude/work"); SEED, NBOOT = 42, 2000
+import os as _os
+_ROOT = Path(_os.environ.get("BLML_ROOT", Path(__file__).resolve().parent.parent))
+W = (_ROOT / "results"); SEED, NBOOT = 42, 2000
 rng = np.random.default_rng(SEED)
 
 lab = pd.read_parquet(W/"labels.parquet")

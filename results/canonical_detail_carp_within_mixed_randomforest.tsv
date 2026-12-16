@@ -1,0 +1,5 @@
+regime	representation	model	family	n	n_pos	prevalence	majority_acc	accuracy	roc	roc_lo	roc_hi	roc_lo_cluster	roc_hi_cluster	bacc
+within_mixed	carp	randomforest	GES	35	20	0.571	0.5714	0.9143	0.9817	0.9371	1.0	0.9817	0.9817	0.9
+within_mixed	carp	randomforest	KPC	158	142	0.899	0.8987	0.8924	0.6684	0.5173	0.8017	0.6684	0.6684	0.4965
+within_mixed	carp	randomforest	OXA	699	664	0.95	0.9499	0.9943	0.9932	0.9837	0.9998	0.9446	1.0	0.9699
+within_mixed	carp	randomforest	SHV	79	1	0.013	0.9873	0.9873	0.1026	0.0641	0.1474	0.1026	0.1026	0.5

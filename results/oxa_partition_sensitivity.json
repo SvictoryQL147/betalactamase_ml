@@ -1,0 +1,28 @@
+{
+  "esm2_650m": {
+    "n_partitions": 20,
+    "roc_min": 0.9747,
+    "roc_max": 0.9903,
+    "roc_median": 0.9822,
+    "roc_iqr": [
+      0.97925,
+      0.9846
+    ],
+    "bacc_min": 0.4985,
+    "bacc_max": 0.6271,
+    "bacc_median": 0.5143
+  },
+  "none_3mer": {
+    "n_partitions": 20,
+    "roc_min": 0.9554,
+    "roc_max": 0.987,
+    "roc_median": 0.9728,
+    "roc_iqr": [
+      0.966325,
+      0.9747
+    ],
+    "bacc_min": 0.5361,
+    "bacc_max": 0.7429,
+    "bacc_median": 0.7139
+  }
+}

@@ -7,7 +7,9 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.metrics import (average_precision_score, roc_auc_score, precision_score,
                              recall_score, f1_score, accuracy_score, balanced_accuracy_score)
-W=Path("/home/claude/work"); SEED, NBOOT = 42, 500
+import os as _os
+_ROOT = Path(_os.environ.get("BLML_ROOT", Path(__file__).resolve().parent.parent))
+W=(_ROOT / "results"); SEED, NBOOT = 42, 500
 OUT = W/"benchmark_full.tsv"
 SPLIT = sys.argv[1]
 X = np.load(W/"X.npy", mmap_mode="r")

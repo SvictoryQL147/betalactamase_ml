@@ -9,7 +9,9 @@ from scipy.sparse import coo_matrix
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 from Bio import Align
-W=Path("/home/claude/work"); SEED=42; TARGET=0.90
+import os as _os
+_ROOT = Path(_os.environ.get("BLML_ROOT", Path(__file__).resolve().parent.parent))
+W=(_ROOT / "results"); SEED=42; TARGET=0.90
 rng=np.random.default_rng(SEED)
 
 lab=pd.read_parquet(W/"labels.parquet")

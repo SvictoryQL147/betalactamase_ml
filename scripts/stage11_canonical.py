@@ -25,7 +25,9 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.model_selection import StratifiedKFold, StratifiedGroupKFold, GroupKFold
 from sklearn.metrics import (average_precision_score, roc_auc_score,
                              balanced_accuracy_score, accuracy_score)
-W=Path("/home/claude/work"); U=Path("/mnt/user-data/uploads/betalactamase_ml/data")
+import os as _os
+_ROOT = Path(_os.environ.get("BLML_ROOT", Path(__file__).resolve().parent.parent))
+W=(_ROOT / "results"); U=(_ROOT / "data")
 SEED, NBOOT, NTREES = 42, 2000, 500
 REP = sys.argv[1]
 OUT = W/"canonical.tsv"

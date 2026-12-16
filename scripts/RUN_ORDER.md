@@ -25,12 +25,25 @@ python scripts/stage11_canonical.py        # the benchmark        -> canonical.t
 python scripts/shap_curated.py             # SHAP                 -> shap_curated_stats.json
 
 for s in split_random split_cluster split_family; do
-  python scripts/full_split_benchmark.py $s   # full dataset      -> benchmark_full.tsv
+  python scripts/full_split_benchmark.py $s  # full dataset    -> benchmark_full.tsv
 done
+
+python scripts/oxa_partition_sensitivity.py   # 20 cluster-to-fold partitions
+                                           #   -> oxa_partition_sensitivity.tsv / .json
 
 python scripts/make_tables.py              # tables/*.csv
 python scripts/make_figures.py             # figures/*.png and *.pdf
+python build_documents.py                  # manuscript + supplement, .docx and .pdf
 ```
+
+`scripts/rerun_pipeline.py` reruns the whole curated-label analysis end to end in
+one process (`labels | clusters | splits | canonical <repr> | concordance | shap |
+table7`), resuming from whatever it already wrote. It is the script that produced
+the corrected results in `results/`, and it asserts that the family-membership
+rule reproduces the published counts on the full dataset before going further.
+`scripts/claims_ledger.py` extracts every number the manuscript quotes from those
+result files by named column, into `results/claims_ledger.json`, so each figure in
+the text can be traced to the file and column it came from.
 
 `stage1b_family.py` self-checks its output against the published curated set
 and exits non-zero if the family rule does not reproduce it.
@@ -39,16 +52,17 @@ and exits non-zero if the family rule does not reproduce it.
 
 | Manuscript | Source file | Script |
 |---|---|---|
-| §3.1 label agreement, 71.6% | `pheno_stats.json` | `stage1_label.py` |
-| §3.1 label-set composition | `curated_meta.json` | `stage5_curated.py` |
+| §3.1 label agreement, 71.7% | `stats_labels.json` | `rerun_pipeline.py labels` |
+| §3.1 label-set composition | `stats_labels.json` | `rerun_pipeline.py labels` |
 | §3.2 Table 2, mixed families | `labels.parquet` | `stage1b_family.py` |
 | §3.3 clustering, 94.3% leakage | `stage2_stats.json` | `stage2_splits.py` |
 | §3.4 Table 3, Figure 2 | `canonical.tsv` | `stage11_canonical.py` |
-| §3.5 Table 4, Figure 3 | `canonical_detail_*_within_mixed_*.tsv` | `stage11_canonical.py` |
-| §3.6 Table 5, Figure 4 | `canonical_detail_*_oxa_cluster_heldout_*.tsv` | `stage11_canonical.py` |
+| §3.5 Table 4, Figure 3 | `canonical_detail_*_within_mixed_*.tsv` | `stage11_canonical.py`, `make_detail_and_tables.py` |
+| §3.6 Table 5, Figure 4 | `canonical_detail_*_oxa_cluster_heldout_*.tsv` | `stage11_canonical.py`, `make_detail_and_tables.py` |
+| §3.6 Figure S4, partition sensitivity | `oxa_partition_sensitivity.tsv` | `oxa_partition_sensitivity.py` |
 | §3.6 within-family clusters | `wf_cluster_stats.json` | `stage10_withinfam_clusters.py` |
 | §3.7 Table 6, Table S5 | `concordance_sensitivity.tsv`, `concordance_stats.json` | `stage9_concordance.py` |
-| §3.7 Bush-Jacoby counts | `bj_stats.json` | `stage8_bj.py` |
+| §3.7 Bush-Jacoby counts | `stats_labels.json`, `concordance_stats.json` | `stage8_bj.py`, `rerun_pipeline.py concordance` |
 | §3.8 Table 7 | `benchmark_full.tsv` | `full_split_benchmark.py` |
 | §3.9 Figure S3, Table S6 | `shap_curated_stats.json`, `shap_curated_top50.tsv` | `shap_curated.py` |
 
@@ -63,9 +77,9 @@ Three analyses depart from it, as §2.4 of the manuscript states:
 
 - `stage9_concordance.py` (Table 6) uses 300 trees.
 - `shap_curated.py` (§3.9) uses 200 trees on a single stratified 80/20 split.
-- `full_split_benchmark.py` (§3.8) uses 100 trees, 500 bootstrap resamples and
-  a single train/validation/test partition, with `min_df=3` and
-  `max_iter=2000` for the 3-mer baseline.
+- `full_split_benchmark.py` (§3.8) uses 100 trees, 500 bootstrap resamples
+  and a single train/validation/test partition, with `min_df=3` for the 3-mer
+  baseline.
 
 ## Superseded scripts
 

@@ -1,0 +1,2 @@
+regime	representation	model	family	n	n_pos	prevalence	majority_acc	accuracy	roc	roc_lo	roc_hi	roc_lo_cluster	roc_hi_cluster	bacc
+oxa_cluster_heldout	esm2_3b	randomforest	OXA	699	664	0.95	0.9499	0.9642	0.992	0.9854	0.9968	0.9603	0.9993	0.6699

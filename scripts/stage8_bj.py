@@ -2,7 +2,9 @@
 import json
 from pathlib import Path
 import numpy as np, pandas as pd
-W=Path("/home/claude/work"); U=Path("/mnt/user-data/uploads/betalactamase_ml/data")
+import os as _os
+_ROOT = Path(_os.environ.get("BLML_ROOT", Path(__file__).resolve().parent.parent))
+W=(_ROOT / "results"); U=(_ROOT / "data")
 meta=pd.read_csv(U/"meta_extra.csv.gz")
 print("meta cols:", list(meta.columns)); print("rows:", len(meta))
 lab=pd.read_parquet(W/"labels.parquet")

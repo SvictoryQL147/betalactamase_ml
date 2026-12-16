@@ -7,8 +7,10 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.neighbors import NearestNeighbors
 from sklearn.model_selection import train_test_split
 from Bio import Align
+import os as _os
+_ROOT = Path(_os.environ.get("BLML_ROOT", Path(__file__).resolve().parent.parent))
 
-W = Path("/home/claude/work")
+W = (_ROOT / "results")
 SEED, TARGET_ID = 42, 0.70
 rng = np.random.default_rng(SEED)
 

@@ -3,9 +3,10 @@ import json, re, sys
 from pathlib import Path
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 
-SRC = Path(sys.argv[1] if len(sys.argv) > 1 else
-           "/mnt/user-data/uploads/betalactamase_ml/data/slim_for_analysis.parquet")
-W = Path("/home/claude/work"); W.mkdir(exist_ok=True)
+ROOT = Path(__file__).resolve().parent.parent
+SRC = Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "data" / "slim_for_analysis.parquet")
+W = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "results"
+W.mkdir(parents=True, exist_ok=True)
 
 pf = pq.ParquetFile(SRC)
 print("columns:", pf.schema_arrow.names)
@@ -188,10 +189,10 @@ if "label_func" in df.columns:
         print(fn[[c for c in ("protein_name","functional_info") if c in fn.columns]]
               .head(15).to_string())
 
-(Path("/home/claude/work")/"pheno_stats.json").write_text(json.dumps(pheno, indent=2))
+(W / "pheno_stats.json").write_text(json.dumps(pheno, indent=2))
 
 keep2 = [c for c in ["seq","family","label_v1","label_v2","label_v2_oxa51pos",
                      "label_func","label_bj","functional_info","phenotype",
                      "protein_name","bla_class"] if c in df.columns]
-df[keep2].to_parquet(Path("/home/claude/work")/"labels.parquet", index=False)
+df[keep2].to_parquet(W / "labels.parquet", index=False)
 print("\nRe-saved labels.parquet with phenotype-grounded labels")

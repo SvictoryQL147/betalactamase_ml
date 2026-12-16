@@ -1,0 +1,14 @@
+{
+ "n_total": 29445,
+ "n_curated": 2204,
+ "n_pos": 1151,
+ "n_neg": 1053,
+ "prevalence": 0.5222,
+ "n_families": 145,
+ "rule_positives_all": 3861,
+ "rule_agree_curated": 1581,
+ "rule_agree_pct": 71.7,
+ "rule_misses": 604,
+ "rule_false_positives": 19,
+ "bj_labelled": 1180
+}
