@@ -1,0 +1,19 @@
+{
+ "proxy": {
+  "clusters": 39,
+  "largest": 334,
+  "singletons": 15,
+  "label_mixed": 2,
+  "clusters_with_negative": 9,
+  "negatives_in_top3": 28
+ },
+ "mmseqs": {
+  "clusters": 47,
+  "largest": 334,
+  "singletons": 20,
+  "label_mixed": 2,
+  "clusters_with_negative": 9,
+  "negatives_in_top3": 28
+ },
+ "adjusted_rand": 0.9950338640905143
+}

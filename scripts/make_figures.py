@@ -1,4 +1,21 @@
 """Generate every figure and table for the manuscript from the canonical results."""
+# --- SUPERSEDED ---------------------------------------------------------
+# This script predates the three no-pretraining baselines (3-mer frequency,
+# 20-D amino-acid composition), the cluster-held-out regimes, the alignment
+# comparator and the multiplicity-adjusted comparisons. Run as-is it produces
+# the six-representation figures of the first submission, which the current
+# manuscript does not use, and it still carries the old "3-mer composition"
+# label for what is a 3-mer TF-IDF vectoriser.
+#
+# Current figures come from: make_figure2.py for Figure 2; Figures 1, 3 and 4 are unchanged from this
+#   script and can be produced with BLML_ALLOW_SUPERSEDED=1.
+# It is kept for provenance. To run it anyway: BLML_ALLOW_SUPERSEDED=1
+import os as _os, sys as _sys
+if not _os.environ.get("BLML_ALLOW_SUPERSEDED"):
+    _sys.exit(__doc__.strip().splitlines()[0] +
+              "\n[superseded] see the note at the top of this file; "
+              "set BLML_ALLOW_SUPERSEDED=1 to run it anyway.")
+# ------------------------------------------------------------------------
 import json, glob
 from pathlib import Path
 import numpy as np, pandas as pd

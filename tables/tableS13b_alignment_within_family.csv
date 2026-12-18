@@ -1,0 +1,5 @@
+regime,n,pos,neg,no_hit,roc_auc,AP,sensitivity,specificity,balanced_accuracy,accuracy,majority_acc,negatives_found,negatives_total
+OXA,699,664,35,0,0.999,1.0,0.997,0.943,0.97,0.994,0.95,33,35
+KPC,158,142,16,0,0.38,0.885,0.944,0.0,0.472,0.848,0.899,0,16
+GES,35,20,15,0,0.987,0.983,0.95,0.933,0.942,0.943,0.571,14,15
+OXA_clust,699,664,35,0,0.975,0.999,0.961,0.4,0.68,0.933,0.95,14,35

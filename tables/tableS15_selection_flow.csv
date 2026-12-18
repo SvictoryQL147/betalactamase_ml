@@ -1,0 +1,8 @@
+step,n
+All sequences in the source release,29445
+Carrying a BLDB functional-annotation string,7556
+Annotation maps to carbapenemase or non-carbapenemase (curated set),2204
+  of which carbapenemase,1151
+  of which non-carbapenemase,1053
+Excluded: no functional annotation,21889
+Excluded: annotation present but not mappable,5352

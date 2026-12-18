@@ -1,0 +1,169 @@
+regime	metric	rep_a	rep_b	diff	ci_lo	ci_hi	p_raw	p_holm	p_bh	sig_raw	sig_holm	sig_bh
+family_heldout	AP	20-D composition	3-mer frequency	-0.1839	-0.4096	-0.048	0.0005	0.014	0.0047	True	True	True
+family_heldout	AP	20-D composition	3-mer TF-IDF	-0.1922	-0.3905	-0.0397	0.001	0.025	0.0056	True	True	True
+family_heldout	AP	20-D composition	CARP-640M	-0.1786	-0.4225	-0.0461	0.0005	0.014	0.0047	True	True	True
+family_heldout	AP	20-D composition	ESM-1b	-0.1932	-0.4042	-0.0453	0.001	0.025	0.0056	True	True	True
+family_heldout	AP	20-D composition	ESM-2 3B	-0.1547	-0.3652	-0.0216	0.013	0.273	0.0455	True	False	True
+family_heldout	AP	20-D composition	ProtT5-XL	-0.1612	-0.3436	-0.0269	0.007	0.161	0.028	True	False	True
+family_heldout	AP	20-D composition	ESM-2 650M	-0.1431	-0.3495	0.0047	0.07	1.0	0.196	False	False	False
+family_heldout	AP	3-mer frequency	3-mer TF-IDF	-0.0083	-0.0317	0.0647	0.706	1.0	0.7436	False	False	False
+family_heldout	AP	3-mer frequency	CARP-640M	0.0052	-0.0453	0.0497	0.69	1.0	0.7436	False	False	False
+family_heldout	AP	3-mer frequency	ESM-1b	-0.0094	-0.0348	0.0633	0.653	1.0	0.7436	False	False	False
+family_heldout	AP	3-mer frequency	ESM-2 3B	0.0292	-0.0402	0.1607	0.249	1.0	0.406	False	False	False
+family_heldout	AP	3-mer frequency	ProtT5-XL	0.0226	-0.0109	0.1398	0.116	1.0	0.2953	False	False	False
+family_heldout	AP	3-mer frequency	ESM-2 650M	0.0407	-0.03	0.2155	0.173	1.0	0.346	False	False	False
+family_heldout	AP	3-mer TF-IDF	CARP-640M	0.0135	-0.0879	0.0782	0.717	1.0	0.7436	False	False	False
+family_heldout	AP	3-mer TF-IDF	ESM-1b	-0.0011	-0.0995	0.0485	0.811	1.0	0.811	False	False	False
+family_heldout	AP	3-mer TF-IDF	ESM-2 3B	0.0375	-0.1062	0.1425	0.29	1.0	0.406	False	False	False
+family_heldout	AP	3-mer TF-IDF	ProtT5-XL	0.0309	-0.0574	0.1243	0.244	1.0	0.406	False	False	False
+family_heldout	AP	3-mer TF-IDF	ESM-2 650M	0.049	-0.0908	0.1995	0.263	1.0	0.406	False	False	False
+family_heldout	AP	CARP-640M	ESM-1b	-0.0146	-0.0455	0.0667	0.524	1.0	0.6669	False	False	False
+family_heldout	AP	CARP-640M	ESM-2 3B	0.024	-0.0211	0.1739	0.284	1.0	0.406	False	False	False
+family_heldout	AP	CARP-640M	ProtT5-XL	0.0174	-0.0036	0.1471	0.141	1.0	0.3058	False	False	False
+family_heldout	AP	CARP-640M	ESM-2 650M	0.0355	-0.0104	0.2243	0.142	1.0	0.3058	False	False	False
+family_heldout	AP	ESM-1b	ESM-2 3B	0.0385	-0.0122	0.123	0.261	1.0	0.406	False	False	False
+family_heldout	AP	ESM-1b	ProtT5-XL	0.032	0.0082	0.1	0.0005	0.014	0.0047	True	True	True
+family_heldout	AP	ESM-1b	ESM-2 650M	0.0501	-0.0002	0.1726	0.054	1.0	0.168	False	False	False
+family_heldout	AP	ESM-2 3B	ProtT5-XL	-0.0066	-0.0443	0.0643	0.695	1.0	0.7436	False	False	False
+family_heldout	AP	ESM-2 3B	ESM-2 650M	0.0116	0.0022	0.0573	0.007	0.161	0.028	True	False	True
+family_heldout	AP	ProtT5-XL	ESM-2 650M	0.0181	-0.042	0.0832	0.364	1.0	0.4853	False	False	False
+family_heldout	ROC-AUC	20-D composition	3-mer frequency	-0.1464	-0.3073	-0.0249	0.001	0.025	0.007	True	True	True
+family_heldout	ROC-AUC	20-D composition	3-mer TF-IDF	-0.1507	-0.3274	-0.0194	0.002	0.048	0.0112	True	True	True
+family_heldout	ROC-AUC	20-D composition	CARP-640M	-0.1423	-0.3067	-0.0268	0.0005	0.014	0.0047	True	True	True
+family_heldout	ROC-AUC	20-D composition	ESM-1b	-0.151	-0.3183	-0.0213	0.0005	0.014	0.0047	True	True	True
+family_heldout	ROC-AUC	20-D composition	ESM-2 3B	-0.121	-0.2737	-0.0023	0.039	0.78	0.1213	True	False	False
+family_heldout	ROC-AUC	20-D composition	ProtT5-XL	-0.1271	-0.278	-0.0094	0.012	0.276	0.048	True	False	True
+family_heldout	ROC-AUC	20-D composition	ESM-2 650M	-0.1083	-0.261	0.0265	0.181	1.0	0.362	False	False	False
+family_heldout	ROC-AUC	3-mer frequency	3-mer TF-IDF	-0.0043	-0.0412	0.0271	0.788	1.0	0.8172	False	False	False
+family_heldout	ROC-AUC	3-mer frequency	CARP-640M	0.0041	-0.0313	0.0404	0.715	1.0	0.8008	False	False	False
+family_heldout	ROC-AUC	3-mer frequency	ESM-1b	-0.0046	-0.0269	0.0219	0.597	1.0	0.7268	False	False	False
+family_heldout	ROC-AUC	3-mer frequency	ESM-2 3B	0.0254	-0.0285	0.1018	0.24	1.0	0.3936	False	False	False
+family_heldout	ROC-AUC	3-mer frequency	ProtT5-XL	0.0193	-0.0124	0.0705	0.125	1.0	0.3182	False	False	False
+family_heldout	ROC-AUC	3-mer frequency	ESM-2 650M	0.0381	-0.0213	0.1491	0.171	1.0	0.362	False	False	False
+family_heldout	ROC-AUC	3-mer TF-IDF	CARP-640M	0.0083	-0.0532	0.0816	0.783	1.0	0.8172	False	False	False
+family_heldout	ROC-AUC	3-mer TF-IDF	ESM-1b	-0.0004	-0.0475	0.0389	0.88	1.0	0.88	False	False	False
+family_heldout	ROC-AUC	3-mer TF-IDF	ESM-2 3B	0.0297	-0.0508	0.1143	0.276	1.0	0.4067	False	False	False
+family_heldout	ROC-AUC	3-mer TF-IDF	ProtT5-XL	0.0236	-0.0301	0.092	0.241	1.0	0.3936	False	False	False
+family_heldout	ROC-AUC	3-mer TF-IDF	ESM-2 650M	0.0424	-0.0404	0.1495	0.253	1.0	0.3936	False	False	False
+family_heldout	ROC-AUC	CARP-640M	ESM-1b	-0.0087	-0.0463	0.0297	0.542	1.0	0.6898	False	False	False
+family_heldout	ROC-AUC	CARP-640M	ESM-2 3B	0.0214	-0.0077	0.1073	0.31	1.0	0.434	False	False	False
+family_heldout	ROC-AUC	CARP-640M	ProtT5-XL	0.0152	-0.005	0.0787	0.142	1.0	0.3313	False	False	False
+family_heldout	ROC-AUC	CARP-640M	ESM-2 650M	0.0341	-0.0021	0.1576	0.111	1.0	0.3108	False	False	False
+family_heldout	ROC-AUC	ESM-1b	ESM-2 3B	0.0301	-0.0045	0.0956	0.239	1.0	0.3936	False	False	False
+family_heldout	ROC-AUC	ESM-1b	ProtT5-XL	0.0239	0.0044	0.0658	0.0005	0.014	0.0047	True	True	True
+family_heldout	ROC-AUC	ESM-1b	ESM-2 650M	0.0428	0.0009	0.1392	0.017	0.357	0.0595	True	False	False
+family_heldout	ROC-AUC	ESM-2 3B	ProtT5-XL	-0.0061	-0.0417	0.0249	0.686	1.0	0.8003	False	False	False
+family_heldout	ROC-AUC	ESM-2 3B	ESM-2 650M	0.0127	0.0013	0.051	0.012	0.276	0.048	True	False	True
+family_heldout	ROC-AUC	ProtT5-XL	ESM-2 650M	0.0188	-0.0152	0.0831	0.377	1.0	0.5027	False	False	False
+curated_cluster_heldout	AP	20-D composition	3-mer frequency	-0.075	-0.2665	-0.0068	0.004	0.104	0.0373	True	False	True
+curated_cluster_heldout	AP	20-D composition	3-mer TF-IDF	-0.0645	-0.2365	-0.0008	0.043	0.989	0.2007	True	False	False
+curated_cluster_heldout	AP	20-D composition	CARP-640M	-0.0908	-0.3275	-0.013	0.0005	0.014	0.014	True	True	True
+curated_cluster_heldout	AP	20-D composition	ESM-1b	-0.0442	-0.2239	0.012	0.136	1.0	0.312	False	False	False
+curated_cluster_heldout	AP	20-D composition	ESM-2 3B	-0.0354	-0.2118	0.0206	0.189	1.0	0.336	False	False	False
+curated_cluster_heldout	AP	20-D composition	ProtT5-XL	-0.0502	-0.2487	0.0068	0.09	1.0	0.28	False	False	False
+curated_cluster_heldout	AP	20-D composition	ESM-2 650M	-0.0349	-0.216	0.0241	0.226	1.0	0.3722	False	False	False
+curated_cluster_heldout	AP	3-mer frequency	3-mer TF-IDF	0.0106	0.0004	0.0506	0.039	0.936	0.2007	True	False	False
+curated_cluster_heldout	AP	3-mer frequency	CARP-640M	-0.0157	-0.0826	-0.0011	0.019	0.475	0.133	True	False	False
+curated_cluster_heldout	AP	3-mer frequency	ESM-1b	0.0308	-0.0514	0.1469	0.783	1.0	0.943	False	False	False
+curated_cluster_heldout	AP	3-mer frequency	ESM-2 3B	0.0397	-0.0493	0.1682	0.761	1.0	0.943	False	False	False
+curated_cluster_heldout	AP	3-mer frequency	ProtT5-XL	0.0249	-0.064	0.1342	0.842	1.0	0.943	False	False	False
+curated_cluster_heldout	AP	3-mer frequency	ESM-2 650M	0.0401	-0.0518	0.1694	0.767	1.0	0.943	False	False	False
+curated_cluster_heldout	AP	3-mer TF-IDF	CARP-640M	-0.0263	-0.1237	-0.0037	0.003	0.081	0.0373	True	False	True
+curated_cluster_heldout	AP	3-mer TF-IDF	ESM-1b	0.0202	-0.0875	0.1289	0.898	1.0	0.9671	False	False	False
+curated_cluster_heldout	AP	3-mer TF-IDF	ESM-2 3B	0.0291	-0.0868	0.1482	0.816	1.0	0.943	False	False	False
+curated_cluster_heldout	AP	3-mer TF-IDF	ProtT5-XL	0.0143	-0.1043	0.1153	1.0	1.0	1.0	False	False	False
+curated_cluster_heldout	AP	3-mer TF-IDF	ESM-2 650M	0.0295	-0.0892	0.1503	0.807	1.0	0.943	False	False	False
+curated_cluster_heldout	AP	CARP-640M	ESM-1b	0.0466	-0.0014	0.1798	0.133	1.0	0.312	False	False	False
+curated_cluster_heldout	AP	CARP-640M	ESM-2 3B	0.0554	-0.0005	0.1971	0.064	1.0	0.256	False	False	False
+curated_cluster_heldout	AP	CARP-640M	ProtT5-XL	0.0406	-0.0019	0.1617	0.192	1.0	0.336	False	False	False
+curated_cluster_heldout	AP	CARP-640M	ESM-2 650M	0.0558	-0.002	0.1983	0.156	1.0	0.312	False	False	False
+curated_cluster_heldout	AP	ESM-1b	ESM-2 3B	0.0089	-0.0057	0.0402	0.335	1.0	0.5211	False	False	False
+curated_cluster_heldout	AP	ESM-1b	ProtT5-XL	-0.0059	-0.0273	0.0006	0.124	1.0	0.312	False	False	False
+curated_cluster_heldout	AP	ESM-1b	ESM-2 650M	0.0093	-0.0054	0.0392	0.448	1.0	0.6602	False	False	False
+curated_cluster_heldout	AP	ESM-2 3B	ProtT5-XL	-0.0148	-0.0591	0.0008	0.078	1.0	0.273	False	False	False
+curated_cluster_heldout	AP	ESM-2 3B	ESM-2 650M	0.0004	-0.0121	0.0115	0.998	1.0	1.0	False	False	False
+curated_cluster_heldout	AP	ProtT5-XL	ESM-2 650M	0.0152	-0.001	0.0565	0.147	1.0	0.312	False	False	False
+curated_cluster_heldout	ROC-AUC	20-D composition	3-mer frequency	-0.103	-0.2994	-0.0107	0.005	0.13	0.0467	True	False	True
+curated_cluster_heldout	ROC-AUC	20-D composition	3-mer TF-IDF	-0.0897	-0.2766	0.0016	0.055	1.0	0.1925	False	False	False
+curated_cluster_heldout	ROC-AUC	20-D composition	CARP-640M	-0.1191	-0.3269	-0.0224	0.0005	0.014	0.014	True	True	True
+curated_cluster_heldout	ROC-AUC	20-D composition	ESM-1b	-0.0414	-0.2239	0.0813	0.36	1.0	0.63	False	False	False
+curated_cluster_heldout	ROC-AUC	20-D composition	ESM-2 3B	-0.0163	-0.1819	0.1184	0.571	1.0	0.8712	False	False	False
+curated_cluster_heldout	ROC-AUC	20-D composition	ProtT5-XL	-0.0511	-0.2402	0.0566	0.29	1.0	0.5413	False	False	False
+curated_cluster_heldout	ROC-AUC	20-D composition	ESM-2 650M	-0.0128	-0.187	0.1354	0.637	1.0	0.8712	False	False	False
+curated_cluster_heldout	ROC-AUC	3-mer frequency	3-mer TF-IDF	0.0133	0.0	0.0434	0.05	1.0	0.1925	False	False	False
+curated_cluster_heldout	ROC-AUC	3-mer frequency	CARP-640M	-0.0161	-0.0573	-0.002	0.021	0.525	0.147	True	False	False
+curated_cluster_heldout	ROC-AUC	3-mer frequency	ESM-1b	0.0616	-0.0355	0.2271	0.751	1.0	0.8712	False	False	False
+curated_cluster_heldout	ROC-AUC	3-mer frequency	ESM-2 3B	0.0866	-0.0326	0.283	0.706	1.0	0.8712	False	False	False
+curated_cluster_heldout	ROC-AUC	3-mer frequency	ProtT5-XL	0.0519	-0.0431	0.2034	0.781	1.0	0.8712	False	False	False
+curated_cluster_heldout	ROC-AUC	3-mer frequency	ESM-2 650M	0.0902	-0.0364	0.294	0.747	1.0	0.8712	False	False	False
+curated_cluster_heldout	ROC-AUC	3-mer TF-IDF	CARP-640M	-0.0294	-0.0923	-0.0061	0.004	0.108	0.0467	True	False	True
+curated_cluster_heldout	ROC-AUC	3-mer TF-IDF	ESM-1b	0.0483	-0.0634	0.2081	0.809	1.0	0.8712	False	False	False
+curated_cluster_heldout	ROC-AUC	3-mer TF-IDF	ESM-2 3B	0.0734	-0.0592	0.2669	0.766	1.0	0.8712	False	False	False
+curated_cluster_heldout	ROC-AUC	3-mer TF-IDF	ProtT5-XL	0.0387	-0.0713	0.1838	0.857	1.0	0.8887	False	False	False
+curated_cluster_heldout	ROC-AUC	3-mer TF-IDF	ESM-2 650M	0.0769	-0.0629	0.274	0.768	1.0	0.8712	False	False	False
+curated_cluster_heldout	ROC-AUC	CARP-640M	ESM-1b	0.0777	-0.0014	0.2442	0.132	1.0	0.336	False	False	False
+curated_cluster_heldout	ROC-AUC	CARP-640M	ESM-2 3B	0.1027	-0.0002	0.2992	0.054	1.0	0.1925	False	False	False
+curated_cluster_heldout	ROC-AUC	CARP-640M	ProtT5-XL	0.068	-0.0019	0.2205	0.179	1.0	0.36	False	False	False
+curated_cluster_heldout	ROC-AUC	CARP-640M	ESM-2 650M	0.1063	-0.002	0.3098	0.146	1.0	0.3407	False	False	False
+curated_cluster_heldout	ROC-AUC	ESM-1b	ESM-2 3B	0.025	-0.0023	0.0994	0.18	1.0	0.36	False	False	False
+curated_cluster_heldout	ROC-AUC	ESM-1b	ProtT5-XL	-0.0097	-0.0289	0.0006	0.117	1.0	0.336	False	False	False
+curated_cluster_heldout	ROC-AUC	ESM-1b	ESM-2 650M	0.0286	-0.0026	0.1094	0.388	1.0	0.6391	False	False	False
+curated_cluster_heldout	ROC-AUC	ESM-2 3B	ProtT5-XL	-0.0347	-0.1234	0.0001	0.055	1.0	0.1925	False	False	False
+curated_cluster_heldout	ROC-AUC	ESM-2 3B	ESM-2 650M	0.0035	-0.0128	0.0356	0.974	1.0	0.974	False	False	False
+curated_cluster_heldout	ROC-AUC	ProtT5-XL	ESM-2 650M	0.0382	-0.0009	0.1355	0.128	1.0	0.336	False	False	False
+mmseqs_cluster_heldout	AP	20-D composition	3-mer frequency	-0.0629	-0.2129	-0.0025	0.021	0.483	0.098	True	False	False
+mmseqs_cluster_heldout	AP	20-D composition	3-mer TF-IDF	-0.0568	-0.1842	0.001	0.06	1.0	0.1867	False	False	False
+mmseqs_cluster_heldout	AP	20-D composition	CARP-640M	-0.0799	-0.2757	-0.0087	0.004	0.112	0.098	True	False	False
+mmseqs_cluster_heldout	AP	20-D composition	ESM-1b	-0.0429	-0.2074	0.035	0.234	1.0	0.546	False	False	False
+mmseqs_cluster_heldout	AP	20-D composition	ESM-2 3B	-0.0305	-0.1695	0.068	0.369	1.0	0.6703	False	False	False
+mmseqs_cluster_heldout	AP	20-D composition	ProtT5-XL	-0.0389	-0.1663	-0.0014	0.037	0.814	0.148	True	False	False
+mmseqs_cluster_heldout	AP	20-D composition	ESM-2 650M	-0.0282	-0.1626	0.0708	0.381	1.0	0.6703	False	False	False
+mmseqs_cluster_heldout	AP	3-mer frequency	3-mer TF-IDF	0.006	-0.0033	0.0508	0.295	1.0	0.6354	False	False	False
+mmseqs_cluster_heldout	AP	3-mer frequency	CARP-640M	-0.017	-0.0947	-0.0018	0.013	0.338	0.098	True	False	False
+mmseqs_cluster_heldout	AP	3-mer frequency	ESM-1b	0.02	-0.0711	0.1459	0.876	1.0	0.9084	False	False	False
+mmseqs_cluster_heldout	AP	3-mer frequency	ESM-2 3B	0.0324	-0.0462	0.1861	0.76	1.0	0.9084	False	False	False
+mmseqs_cluster_heldout	AP	3-mer frequency	ProtT5-XL	0.0239	-0.047	0.1146	0.505	1.0	0.7856	False	False	False
+mmseqs_cluster_heldout	AP	3-mer frequency	ESM-2 650M	0.0347	-0.039	0.1912	0.717	1.0	0.9084	False	False	False
+mmseqs_cluster_heldout	AP	3-mer TF-IDF	CARP-640M	-0.0231	-0.1339	-0.0014	0.02	0.48	0.098	True	False	False
+mmseqs_cluster_heldout	AP	3-mer TF-IDF	ESM-1b	0.0139	-0.1026	0.1223	0.997	1.0	0.997	False	False	False
+mmseqs_cluster_heldout	AP	3-mer TF-IDF	ESM-2 3B	0.0264	-0.0751	0.1616	0.851	1.0	0.9084	False	False	False
+mmseqs_cluster_heldout	AP	3-mer TF-IDF	ProtT5-XL	0.0179	-0.078	0.0935	0.7	1.0	0.9084	False	False	False
+mmseqs_cluster_heldout	AP	3-mer TF-IDF	ESM-2 650M	0.0286	-0.0673	0.1636	0.794	1.0	0.9084	False	False	False
+mmseqs_cluster_heldout	AP	CARP-640M	ESM-1b	0.037	-0.0057	0.1857	0.383	1.0	0.6703	False	False	False
+mmseqs_cluster_heldout	AP	CARP-640M	ESM-2 3B	0.0494	-0.0015	0.2248	0.132	1.0	0.336	False	False	False
+mmseqs_cluster_heldout	AP	CARP-640M	ProtT5-XL	0.041	-0.001	0.1589	0.1	1.0	0.28	False	False	False
+mmseqs_cluster_heldout	AP	CARP-640M	ESM-2 650M	0.0517	0.0001	0.2304	0.044	0.924	0.154	True	False	False
+mmseqs_cluster_heldout	AP	ESM-1b	ESM-2 3B	0.0125	0.0005	0.0518	0.018	0.45	0.098	True	False	False
+mmseqs_cluster_heldout	AP	ESM-1b	ProtT5-XL	0.004	-0.0628	0.0604	0.644	1.0	0.9084	False	False	False
+mmseqs_cluster_heldout	AP	ESM-1b	ESM-2 650M	0.0147	0.0012	0.0587	0.012	0.324	0.098	True	False	False
+mmseqs_cluster_heldout	AP	ESM-2 3B	ProtT5-XL	-0.0085	-0.0987	0.0363	0.874	1.0	0.9084	False	False	False
+mmseqs_cluster_heldout	AP	ESM-2 3B	ESM-2 650M	0.0023	-0.0076	0.0177	0.476	1.0	0.784	False	False	False
+mmseqs_cluster_heldout	AP	ProtT5-XL	ESM-2 650M	0.0107	-0.0336	0.1044	0.731	1.0	0.9084	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	20-D composition	3-mer frequency	-0.0454	-0.1763	-0.0058	0.008	0.2	0.056	True	False	False
+mmseqs_cluster_heldout	ROC-AUC	20-D composition	3-mer TF-IDF	-0.038	-0.1496	0.0007	0.059	1.0	0.1898	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	20-D composition	CARP-640M	-0.0613	-0.2228	-0.0139	0.0005	0.014	0.014	True	True	True
+mmseqs_cluster_heldout	ROC-AUC	20-D composition	ESM-1b	-0.0002	-0.1304	0.1291	0.685	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	20-D composition	ESM-2 3B	0.0196	-0.1137	0.1953	0.83	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	20-D composition	ProtT5-XL	-0.0211	-0.1061	0.0076	0.136	1.0	0.3462	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	20-D composition	ESM-2 650M	0.0207	-0.1072	0.1937	0.828	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	3-mer frequency	3-mer TF-IDF	0.0074	-0.0029	0.0485	0.188	1.0	0.4387	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	3-mer frequency	CARP-640M	-0.0159	-0.071	-0.0034	0.001	0.027	0.014	True	True	True
+mmseqs_cluster_heldout	ROC-AUC	3-mer frequency	ESM-1b	0.0452	-0.0453	0.2127	0.776	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	3-mer frequency	ESM-2 3B	0.065	-0.0379	0.2725	0.75	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	3-mer frequency	ProtT5-XL	0.0243	-0.0314	0.1355	0.617	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	3-mer frequency	ESM-2 650M	0.0661	-0.0318	0.2663	0.683	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	3-mer TF-IDF	CARP-640M	-0.0232	-0.1174	-0.004	0.005	0.13	0.0467	True	False	True
+mmseqs_cluster_heldout	ROC-AUC	3-mer TF-IDF	ESM-1b	0.0378	-0.0704	0.1959	0.847	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	3-mer TF-IDF	ESM-2 3B	0.0576	-0.063	0.2584	0.798	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	3-mer TF-IDF	ProtT5-XL	0.0169	-0.0596	0.1152	0.76	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	3-mer TF-IDF	ESM-2 650M	0.0587	-0.0559	0.2588	0.751	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	CARP-640M	ESM-1b	0.0611	-0.0032	0.2346	0.36	1.0	0.7754	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	CARP-640M	ESM-2 3B	0.0809	-0.0008	0.2944	0.109	1.0	0.3052	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	CARP-640M	ProtT5-XL	0.0402	-0.0002	0.1716	0.061	1.0	0.1898	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	CARP-640M	ESM-2 650M	0.082	0.0004	0.2909	0.038	0.836	0.152	True	False	False
+mmseqs_cluster_heldout	ROC-AUC	ESM-1b	ESM-2 3B	0.0198	0.0004	0.0712	0.029	0.667	0.1353	True	False	False
+mmseqs_cluster_heldout	ROC-AUC	ESM-1b	ProtT5-XL	-0.0209	-0.1258	0.0358	0.941	1.0	0.941	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	ESM-1b	ESM-2 650M	0.0209	0.0013	0.0681	0.013	0.312	0.0728	True	False	False
+mmseqs_cluster_heldout	ROC-AUC	ESM-2 3B	ProtT5-XL	-0.0407	-0.1971	0.0238	0.761	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	ESM-2 3B	ESM-2 650M	0.0011	-0.0082	0.0146	0.794	1.0	0.8784	False	False	False
+mmseqs_cluster_heldout	ROC-AUC	ProtT5-XL	ESM-2 650M	0.0418	-0.0198	0.1959	0.528	1.0	0.8784	False	False	False

@@ -1,4 +1,23 @@
 """Generate every manuscript table from the canonical results."""
+# --- SUPERSEDED ---------------------------------------------------------
+# This script predates the three no-pretraining baselines (3-mer frequency,
+# 20-D amino-acid composition), the cluster-held-out regimes, the alignment
+# comparator and the multiplicity-adjusted comparisons. Run as-is it produces
+# the six-representation tables of the first submission, which the current
+# manuscript does not use, and it still carries the old "3-mer composition"
+# label for what is a 3-mer TF-IDF vectoriser.
+#
+# Current tables come from: make_figure2.py for Figure 2, and the analysis scripts
+#   (alignment_baseline.py, pairwise_multiplicity.py, classB_and_selection.py,
+#   threshold_and_calibration.py, mmseqs_clustering.py, mmseqs_cluster_cv.py)
+#   whose results/*.tsv the manuscript tables are built from.
+# It is kept for provenance. To run it anyway: BLML_ALLOW_SUPERSEDED=1
+import os as _os, sys as _sys
+if not _os.environ.get("BLML_ALLOW_SUPERSEDED"):
+    _sys.exit(__doc__.strip().splitlines()[0] +
+              "\n[superseded] see the note at the top of this file; "
+              "set BLML_ALLOW_SUPERSEDED=1 to run it anyway.")
+# ------------------------------------------------------------------------
 import glob, json
 from pathlib import Path
 import numpy as np, pandas as pd

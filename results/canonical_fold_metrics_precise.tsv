@@ -1,0 +1,25 @@
+regime	representation	ap_fold_mean	ap_fold_sd	bacc_fold_mean
+family_heldout	20-D composition	0.853922	0.15724	0.626748
+family_heldout	3-mer frequency	0.953825	0.042605	0.900858
+family_heldout	3-mer TF-IDF	0.964086	0.041712	0.848471
+family_heldout	CARP-640M	0.943259	0.069268	0.81691
+family_heldout	ESM-1b	0.930784	0.108599	0.808794
+family_heldout	ESM-2 3B	0.89852	0.146704	0.719336
+family_heldout	ProtT5-XL	0.896705	0.151909	0.722192
+family_heldout	ESM-2 650M	0.881473	0.17822	0.720392
+curated_cluster_heldout	20-D composition	0.890828	0.158473	0.700656
+curated_cluster_heldout	3-mer frequency	0.943293	0.108859	0.891076
+curated_cluster_heldout	3-mer TF-IDF	0.921988	0.113204	0.867868
+curated_cluster_heldout	CARP-640M	0.947065	0.115425	0.882447
+curated_cluster_heldout	ESM-1b	0.927979	0.146226	0.872795
+curated_cluster_heldout	ESM-2 3B	0.930101	0.13805	0.873586
+curated_cluster_heldout	ProtT5-XL	0.930796	0.14065	0.879172
+curated_cluster_heldout	ESM-2 650M	0.922663	0.154831	0.885706
+mmseqs_cluster_heldout	20-D composition	0.879637	0.235264	0.762677
+mmseqs_cluster_heldout	3-mer frequency	0.930535	0.143075	0.897714
+mmseqs_cluster_heldout	3-mer TF-IDF	0.923779	0.162719	0.834716
+mmseqs_cluster_heldout	CARP-640M	0.937002	0.137159	0.924634
+mmseqs_cluster_heldout	ESM-1b	0.895237	0.230402	0.86518
+mmseqs_cluster_heldout	ESM-2 3B	0.897755	0.224455	0.865313
+mmseqs_cluster_heldout	ProtT5-XL	0.892906	0.226141	0.85543
+mmseqs_cluster_heldout	ESM-2 650M	0.894863	0.222153	0.864049

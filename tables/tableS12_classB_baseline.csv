@@ -1,0 +1,16 @@
+metric,value
+n,29445.0
+positives,3861.0
+class_B,3468.0
+TP,3468.0
+FP,0.0
+FN,393.0
+TN,25584.0
+precision,1.0
+recall,0.8982
+specificity,1.0
+balanced_accuracy,0.9491
+accuracy,0.9867
+average_precision,0.9116
+roc_auc,0.9491
+prevalence,0.1311

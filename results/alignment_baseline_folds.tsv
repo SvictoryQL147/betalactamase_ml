@@ -1,0 +1,9 @@
+tool	regime	ap_fold_mean	ap_fold_sd	roc_fold_mean	bacc_fold_mean	n_folds
+BLASTP	random_cv	0.9894	0.0078	0.994	0.9815	5
+BLASTP	family_heldout	0.9879	0.0161	0.9918	0.9527	5
+BLASTP	curated_cluster_heldout	0.9869	0.0241	0.9846	0.9527	5
+BLASTP	mmseqs_cluster_heldout	0.9849	0.0306	0.9806	0.943	5
+DIAMOND	random_cv	0.9909	0.006	0.995	0.9798	5
+DIAMOND	family_heldout	0.9859	0.0189	0.991	0.9504	5
+DIAMOND	curated_cluster_heldout	0.9872	0.0232	0.9849	0.9525	5
+DIAMOND	mmseqs_cluster_heldout	0.9853	0.0308	0.9808	0.9333	5

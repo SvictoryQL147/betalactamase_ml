@@ -1,0 +1,17 @@
+regime,representation,brier,ece,mean_pred,prevalence
+family_heldout,3-mer TF-IDF,0.1168,0.1888,0.3819,0.5222
+family_heldout,3-mer frequency,0.1221,0.226,0.3699,0.5222
+family_heldout,20-D composition,0.223,0.2269,0.3037,0.5222
+family_heldout,CARP-640M,0.1251,0.1943,0.3589,0.5222
+family_heldout,ESM-1b,0.1129,0.1778,0.3662,0.5222
+family_heldout,ESM-2 3B,0.1656,0.2262,0.318,0.5222
+family_heldout,ProtT5-XL,0.1634,0.2168,0.3204,0.5222
+family_heldout,ESM-2 650M,0.1766,0.23,0.3099,0.5222
+curated_cluster_heldout,3-mer TF-IDF,0.1121,0.1622,0.5139,0.5222
+curated_cluster_heldout,3-mer frequency,0.1031,0.1971,0.5174,0.5222
+curated_cluster_heldout,20-D composition,0.1408,0.1276,0.5091,0.5222
+curated_cluster_heldout,CARP-640M,0.0558,0.0979,0.5144,0.5222
+curated_cluster_heldout,ESM-1b,0.0958,0.1032,0.5091,0.5222
+curated_cluster_heldout,ESM-2 3B,0.115,0.1809,0.5315,0.5222
+curated_cluster_heldout,ProtT5-XL,0.0937,0.1061,0.5071,0.5222
+curated_cluster_heldout,ESM-2 650M,0.1119,0.1686,0.5074,0.5222

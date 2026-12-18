@@ -1,0 +1,9 @@
+{
+ "proxy_clusters": 3045,
+ "mmseqs70_clusters": 3216,
+ "adjusted_rand": 0.7775366062047976,
+ "adjusted_mi": 0.9434635638580051,
+ "pair_agreement_pct": 99.38451466361147,
+ "proxy_grouped_mmseqs_split": 1480,
+ "mmseqs_grouped_proxy_split": 16984
+}

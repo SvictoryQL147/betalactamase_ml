@@ -1,0 +1,33 @@
+regime,representation,pooled_ap,pooled_roc
+random_cv,3-mer TF-IDF,0.9962,0.996
+random_cv,3-mer frequency,0.9957,0.9959
+random_cv,20-D composition,0.9957,0.9956
+random_cv,CARP-640M,0.9974,0.9972
+random_cv,ESM-1b,0.9969,0.9967
+random_cv,ESM-2 3B,0.9972,0.997
+random_cv,ProtT5-XL,0.9967,0.9965
+random_cv,ESM-2 650M,0.9966,0.9964
+family_heldout,3-mer TF-IDF,0.9644,0.9711
+family_heldout,3-mer frequency,0.9561,0.9668
+family_heldout,20-D composition,0.7722,0.8204
+family_heldout,CARP-640M,0.9509,0.9628
+family_heldout,ESM-1b,0.9655,0.9715
+family_heldout,ESM-2 3B,0.9269,0.9414
+family_heldout,ProtT5-XL,0.9335,0.9476
+family_heldout,ESM-2 650M,0.9154,0.9287
+curated_cluster_heldout,3-mer TF-IDF,0.9612,0.9569
+curated_cluster_heldout,3-mer frequency,0.9717,0.9701
+curated_cluster_heldout,20-D composition,0.8967,0.8671
+curated_cluster_heldout,CARP-640M,0.9875,0.9862
+curated_cluster_heldout,ESM-1b,0.9409,0.9085
+curated_cluster_heldout,ESM-2 3B,0.9321,0.8835
+curated_cluster_heldout,ProtT5-XL,0.9469,0.9182
+curated_cluster_heldout,ESM-2 650M,0.9316,0.8799
+mmseqs_cluster_heldout,3-mer TF-IDF,0.9635,0.9636
+mmseqs_cluster_heldout,3-mer frequency,0.9696,0.971
+mmseqs_cluster_heldout,20-D composition,0.9067,0.9256
+mmseqs_cluster_heldout,CARP-640M,0.9866,0.9868
+mmseqs_cluster_heldout,ESM-1b,0.9496,0.9258
+mmseqs_cluster_heldout,ESM-2 3B,0.9372,0.906
+mmseqs_cluster_heldout,ProtT5-XL,0.9456,0.9467
+mmseqs_cluster_heldout,ESM-2 650M,0.9349,0.9049
