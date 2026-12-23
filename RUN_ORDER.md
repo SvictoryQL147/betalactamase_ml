@@ -31,8 +31,10 @@ done
 python scripts/oxa_partition_sensitivity.py   # 20 cluster-to-fold partitions
                                            #   -> oxa_partition_sensitivity.tsv / .json
 
-python scripts/make_tables.py              # tables/*.csv
-python scripts/make_figures.py             # figures/*.png and *.pdf
+python scripts/make_tables.py              # tables 1-8 and S1-S6 (superseded: see below)
+python scripts/make_figures.py             # figures/*.png and *.pdf (superseded: see below)
+python scripts/make_figure2.py             # Figure 2, from the six-decimal fold metrics
+python scripts/make_supplementary_tables.py # tables S7-S16, from results/
 python build_documents.py                  # manuscript + supplement, .docx and .pdf
 ```
 
@@ -97,6 +99,15 @@ read. Each takes `BLML_ROOT` to point at a repository checkout.
 | `classB_and_selection.py` | `classB_direct_baseline.json`, `crosstab_class_by_label.tsv`, `nonB_positives_by_family.tsv`, `curated_selection_flow.tsv`, `curated_vs_excluded_by_class.tsv` | none |
 | `threshold_and_calibration.py` | `oxa_threshold_sweep.tsv`, `calibration.tsv`, `pooled_oof.tsv` | none |
 | `make_figure2.py` | `figures/fig2_representations_by_regime.{png,pdf}` | none |
+| `nonB_recovery.py` | `nonB_recovery.tsv`, `nonB_recovery_by_family.tsv` — how many of the 393 non-class-B positives each Table 8 configuration recovers, by split. Reproduces Table 8's average precision as a check | none |
+| `make_supplementary_tables.py` | `tables/tableS7`–`tableS17` from the files in `results/`. Run it after the scripts above, since it only copies and reshapes what they write | none |
+
+To rebuild every figure, table and document from `results/` in one command, without
+re-running any analysis:
+
+```bash
+bash scripts/reproduce_outputs.sh
+```
 
 `canonical_fold_metrics_precise.tsv` recomputes every fold mean and standard
 deviation from the stored out-of-fold predictions at six decimal places.

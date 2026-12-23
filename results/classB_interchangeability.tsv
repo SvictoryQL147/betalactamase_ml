@@ -1,0 +1,5 @@
+split	model	n_test	carb_pos	clsB_pos	A_on_carb_AP	A_on_carb_ROC	B_on_clsB_AP	B_on_clsB_ROC	B_predicting_carb_AP	B_predicting_carb_ROC	A_predicting_clsB_AP	label_agreement	prob_pearson	prob_spearman
+split_cluster	randomforest	4711	212	212	1.0	1.0	1.0	1.0	1.0	1.0	1.0	1.0	0.9967	0.4824
+split_cluster	logreg	4711	212	212	1.0	1.0	1.0	1.0	1.0	1.0	1.0	0.9998	0.9944	-0.0812
+split_family	randomforest	4711	386	381	0.9956	0.9998	1.0	1.0	0.9881	0.9926	0.9934	0.9981	0.9879	0.5944
+split_family	logreg	4711	386	381	0.9989	0.9999	1.0	1.0	0.9895	0.9933	0.9999	0.9964	0.9777	0.1466

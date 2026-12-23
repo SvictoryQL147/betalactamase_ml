@@ -1,0 +1,6 @@
+regime	n	n_pos	prevalence	n_groups	cluster_resamples_kept	cluster_resamples_discarded	cluster_pct_discarded	sequence_resamples_kept	sequence_resamples_discarded
+random_cv	2204	1151	0.5222	145	2000	0	0.0	2000	0
+family_heldout	2204	1151	0.5222	145	2000	0	0.0	2000	0
+within_mixed	971	827	0.8517	42	2000	0	0.0	2000	0
+oxa_cluster_heldout	699	664	0.9499	39	2000	0	0.0	2000	0
+curated_cluster_heldout	2204	1151	0.5222	111	2000	0	0.0	2000	0

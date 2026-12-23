@@ -1,0 +1,11 @@
+{
+ "n_sequences": 2204,
+ "n_families": 145,
+ "n_clusters": 111,
+ "families_spanning_multiple_clusters": 3,
+ "clusters_spanning_multiple_families": 16,
+ "max_clusters_in_one_family": 24,
+ "max_families_in_one_cluster": 28,
+ "sequences_in_multi_family_clusters": 985,
+ "pct_sequences_in_multi_family_clusters": 44.7
+}
